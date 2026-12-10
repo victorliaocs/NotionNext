@@ -7,7 +7,7 @@ window.MITS_CONTENT["c08-t02"] = {
         "zh": "正态分布"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4",
       "description": {
         "en": "The normal distribution · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "正态分布 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
