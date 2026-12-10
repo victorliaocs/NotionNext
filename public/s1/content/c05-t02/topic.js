@@ -324,133 +324,60 @@ window.MITS_CONTENT["c05-t02"] = {
   ],
   "pastpapers": [
     {
-      "id": "c05-t02-QB-H59",
       "title": {
-        "en": "Permutations",
-        "zh": "排列"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q59 · p. 4 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第59题 · PDF第4页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c05-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t02-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Count the distinct arrangements of the letters abc and aab.</p>",
-        "zh": "<p>分别求 abc 和 aab 的不同排列数。</p>"
+        "en": "<div><b>(a)</b> <p>Choose and arrange 3 of 12 distinct objects. How many ordered selections?</p></div><div><b>(b)</b> <p>How many distinct arrangements of 15 letters if exactly two are identical and all others distinct?</p></div>",
+        "zh": "<div><b>(a)</b> <p>从 12 个互异物体中选3个并排列，有多少种？</p></div><div><b>(b)</b> <p>15 个字母中恰有两个相同，其余互异，有多少不同排列？</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>abc: 3! = 6. aab: divide by 2! for the identical letters: 3!/2! = 3.</p>",
-        "zh": "<p>abc：3!=6。aab：两个 a 不可区分，故 3!/2!=3。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 59,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c05-t02"
+        "en": "<div><b>(a)</b> <p>12×11×10 = 1320.</p><p><strong>Answer: 1320</strong></p></div><div><b>(b)</b> <p>15!/2! = 653837184000.</p><p><strong>Answer: 653837184000</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>12×11×10 = 1320。</p><p><strong>答案：1320</strong></p></div><div><b>(b)</b> <p>15!/2! = 653837184000。</p><p><strong>答案：653837184000</strong></p></div>"
       }
     },
     {
-      "id": "c05-t02-QB-H158",
       "title": {
-        "en": "Permutations",
-        "zh": "排列"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q158 · p. 8 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第158题 · PDF第8页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c05-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>The four letters of WORD are rearranged uniformly at random. Find the probability of getting WORD again.</p>",
-        "zh": "<p>WORD 的四个字母等可能地重新排列，求仍得到 WORD 的概率。</p>"
+        "en": "<div><b>(a)</b> <p>How many distinct arrangements of 13 letters if exactly two are identical and all others distinct?</p></div><div><b>(b)</b> <p>16 distinct people sit in a row. Two specified people must sit together. How many arrangements?</p></div>",
+        "zh": "<div><b>(a)</b> <p>13 个字母中恰有两个相同，其余互异，有多少不同排列？</p></div><div><b>(b)</b> <p>16 个互异人排成一行，指定两人必须相邻，有多少种？</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>All four letters are distinct: 4!=24 equally likely arrangements. Exactly one is WORD, so P=1/24.</p>",
-        "zh": "<p>四个字母各不相同，4!=24种等可能排列，仅一种为 WORD，因此概率1/24。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 158,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c05-t02"
+        "en": "<div><b>(a)</b> <p>13!/2! = 3113510400.</p><p><strong>Answer: 3113510400</strong></p></div><div><b>(b)</b> <p>2!×15! = 2615348736000.</p><p><strong>Answer: 2615348736000</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>13!/2! = 3113510400。</p><p><strong>答案：3113510400</strong></p></div><div><b>(b)</b> <p>2!×15! = 2615348736000。</p><p><strong>答案：2615348736000</strong></p></div>"
       }
     },
     {
-      "id": "c05-t02-QB-O1",
       "title": {
-        "en": "Permutations",
-        "zh": "排列"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c05-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>How many ordered arrangements of 3 distinct objects can be selected from 6 distinct objects?</p>",
-        "zh": "<p>从6个不同物体中选择3个并排序，共多少种？</p>"
+        "en": "<div><b>(a)</b> <p>14 distinct people sit in a row. Two specified people must sit together. How many arrangements?</p></div><div><b>(b)</b> <p>Choose and arrange 3 of 17 distinct objects. How many ordered selections?</p></div>",
+        "zh": "<div><b>(a)</b> <p>14 个互异人排成一行，指定两人必须相邻，有多少种？</p></div><div><b>(b)</b> <p>从 17 个互异物体中选3个并排列，有多少种？</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Choices in order: 6, 5, 4. Product=120.</p>",
-        "zh": "<p>依次有6、5、4种选择，乘积=120。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t02"
-      }
-    },
-    {
-      "id": "c05-t02-QB-O2",
-      "title": {
-        "en": "Permutations",
-        "zh": "排列"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>How many ordered arrangements of 3 distinct objects can be selected from 7 distinct objects?</p>",
-        "zh": "<p>从7个不同物体中选择3个并排序，共多少种？</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Choices in order: 7, 6, 5. Product=210.</p>",
-        "zh": "<p>依次有7、6、5种选择，乘积=210。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t02"
-      }
-    },
-    {
-      "id": "c05-t02-QB-O3",
-      "title": {
-        "en": "Permutations",
-        "zh": "排列"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>How many ordered arrangements of 3 distinct objects can be selected from 8 distinct objects?</p>",
-        "zh": "<p>从8个不同物体中选择3个并排序，共多少种？</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Choices in order: 8, 7, 6. Product=336.</p>",
-        "zh": "<p>依次有8、7、6种选择，乘积=336。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t02"
+        "en": "<div><b>(a)</b> <p>2!×13! = 12454041600.</p><p><strong>Answer: 12454041600</strong></p></div><div><b>(b)</b> <p>17×16×15 = 4080.</p><p><strong>Answer: 4080</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>2!×13! = 12454041600。</p><p><strong>答案：12454041600</strong></p></div><div><b>(b)</b> <p>17×16×15 = 4080。</p><p><strong>答案：4080</strong></p></div>"
       }
     }
   ],

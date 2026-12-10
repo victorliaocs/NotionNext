@@ -324,133 +324,60 @@ window.MITS_CONTENT["c08-t03"] = {
   ],
   "pastpapers": [
     {
-      "id": "c08-t03-QB-H1956",
       "title": {
-        "en": "Modelling with the normal distribution",
-        "zh": "正态分布建模"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q1956 · p. 117 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第1956题 · PDF第117页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c08-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>A normal variable Y satisfies P(Y&lt;0)=P(Y&gt;4)=0.2. Find its mean and standard deviation.</p>",
-        "zh": "<p>正态变量Y满足P(Y&lt;0)=P(Y&gt;4)=0.2，求均值和标准差。</p>"
+        "en": "<div><b>(a)</b> <p>X ~ N(74, 81). Find the 90th percentile (3 s.f.).</p></div><div><b>(b)</b> <p>X is normal with mean 80. P(X&lt;89)≈0.8413. Estimate σ.</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ N(74, 81)。求第90百分位数（3位有效数字）。</p></div><div><b>(b)</b> <p>X 正态分布，均值 80，P(X&lt;89)≈0.8413。估计 σ。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>By symmetry, μ=2. Φ⁻¹(0.8)=0.841621. Hence (4−2)/σ=0.841621, giving σ≈2.3764.</p>",
-        "zh": "<p>由对称性 μ=2。标准正态80%分位数约0.841621，因此(4−2)/σ=0.841621，得σ≈2.3764。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 1956,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c08-t03"
+        "en": "<div><b>(a)</b> <p>74+9×Φ⁻¹(0.9) ≈ 85.5.</p><p><strong>Answer: 85.5</strong></p></div><div><b>(b)</b> <p>(89−80)/1 = 9.</p><p><strong>Answer: 9</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>74+9×Φ⁻¹(0.9) ≈ 85.5。</p><p><strong>答案：85.5</strong></p></div><div><b>(b)</b> <p>(89−80)/1 = 9。</p><p><strong>答案：9</strong></p></div>"
       }
     },
     {
-      "id": "c08-t03-QB-O1",
       "title": {
-        "en": "Modelling with the normal distribution",
-        "zh": "正态分布建模"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>The mass of a product is normally distributed with mean 60 g and standard deviation 5 g. Estimate the proportion exceeding 70 g.</p>",
-        "zh": "<p>产品质量服从正态分布，均值60克，标准差5克。估计超过70克的比例。</p>"
+        "en": "<div><b>(a)</b> <p>X is normal with mean 76. P(X&lt;86)≈0.8413. Estimate σ.</p></div><div><b>(b)</b> <p>X is normal with σ=10. P(X&lt;72)≈0.1587. Estimate μ.</p></div>",
+        "zh": "<div><b>(a)</b> <p>X 正态分布，均值 76，P(X&lt;86)≈0.8413。估计 σ。</p></div><div><b>(b)</b> <p>X 正态分布，σ=10，P(X&lt;72)≈0.1587。估计 μ。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Standardise: z=(70−60)/5=2. Take 1−Φ(z)=0.022750.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.018</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.036</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.054</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.071</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.089</text><polyline points=\"50.00,175.96 53.62,175.94 57.25,175.91 60.88,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.62,174.94 86.25,174.56 89.88,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.62,166.81 115.25,164.49 118.88,161.73 122.50,158.48 126.12,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.88,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.62,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.12,52.23 187.75,49.10 191.38,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.88,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.38,74.67 224.00,81.99 227.62,89.65 231.25,97.48 234.88,105.30 238.50,112.98 242.12,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.38,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.12,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">40</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">60</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">80</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>",
-        "zh": "<p>标准化 z=(70−60)/5=2。求右尾1−Φ(z)=0.022750。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.018</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.036</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.054</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.071</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.089</text><polyline points=\"50.00,175.96 53.62,175.94 57.25,175.91 60.88,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.62,174.94 86.25,174.56 89.88,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.62,166.81 115.25,164.49 118.88,161.73 122.50,158.48 126.12,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.88,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.62,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.12,52.23 187.75,49.10 191.38,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.88,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.38,74.67 224.00,81.99 227.62,89.65 231.25,97.48 234.88,105.30 238.50,112.98 242.12,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.38,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.12,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">40</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">60</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">80</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t03"
+        "en": "<div><b>(a)</b> <p>(86−76)/1 = 10.</p><p><strong>Answer: 10</strong></p></div><div><b>(b)</b> <p>72−(−1)×10 = 82.</p><p><strong>Answer: 82</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(86−76)/1 = 10。</p><p><strong>答案：10</strong></p></div><div><b>(b)</b> <p>72−(−1)×10 = 82。</p><p><strong>答案：82</strong></p></div>"
       }
     },
     {
-      "id": "c08-t03-QB-O2",
       "title": {
-        "en": "Modelling with the normal distribution",
-        "zh": "正态分布建模"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>The mass of a product is normally distributed with mean 65 g and standard deviation 6 g. Estimate the proportion exceeding 71 g.</p>",
-        "zh": "<p>产品质量服从正态分布，均值65克，标准差6克。估计超过71克的比例。</p>"
+        "en": "<div><b>(a)</b> <p>X is normal with σ=8. P(X&lt;70)≈0.1587. Estimate μ.</p></div><div><b>(b)</b> <p>X ~ N(84, 64). Find the 90th percentile (3 s.f.).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X 正态分布，σ=8，P(X&lt;70)≈0.1587。估计 μ。</p></div><div><b>(b)</b> <p>X ~ N(84, 64)。求第90百分位数（3位有效数字）。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Standardise: z=(71−65)/6=1. Take 1−Φ(z)=0.158655.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.015</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.03</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.045</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.06</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.074</text><polyline points=\"50.00,175.96 53.63,175.94 57.25,175.91 60.87,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.62,174.94 86.25,174.56 89.88,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.63,166.81 115.25,164.49 118.87,161.73 122.50,158.48 126.13,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.88,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.62,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.13,52.23 187.75,49.10 191.38,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.87,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.38,74.67 224.00,81.99 227.63,89.65 231.25,97.48 234.87,105.30 238.50,112.98 242.12,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.37,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.12,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">41</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">65</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">89</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>",
-        "zh": "<p>标准化 z=(71−65)/6=1。求右尾1−Φ(z)=0.158655。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.015</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.03</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.045</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.06</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.074</text><polyline points=\"50.00,175.96 53.63,175.94 57.25,175.91 60.87,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.62,174.94 86.25,174.56 89.88,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.63,166.81 115.25,164.49 118.87,161.73 122.50,158.48 126.13,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.88,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.62,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.13,52.23 187.75,49.10 191.38,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.87,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.38,74.67 224.00,81.99 227.63,89.65 231.25,97.48 234.87,105.30 238.50,112.98 242.12,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.37,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.12,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">41</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">65</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">89</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t03"
-      }
-    },
-    {
-      "id": "c08-t03-QB-O3",
-      "title": {
-        "en": "Modelling with the normal distribution",
-        "zh": "正态分布建模"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>The mass of a product is normally distributed with mean 70 g and standard deviation 7 g. Estimate the proportion exceeding 84 g.</p>",
-        "zh": "<p>产品质量服从正态分布，均值70克，标准差7克。估计超过84克的比例。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Standardise: z=(84−70)/7=2. Take 1−Φ(z)=0.022750.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.013</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.026</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.038</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.051</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.064</text><polyline points=\"50.00,175.96 53.63,175.94 57.25,175.91 60.88,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.62,174.94 86.25,174.56 89.88,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.62,166.81 115.25,164.49 118.87,161.73 122.50,158.48 126.13,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.88,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.62,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.13,52.23 187.75,49.10 191.37,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.87,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.38,74.67 224.00,81.99 227.62,89.65 231.25,97.48 234.88,105.30 238.50,112.98 242.12,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.38,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.13,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">42</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">70</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">98</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>",
-        "zh": "<p>标准化 z=(84−70)/7=2。求右尾1−Φ(z)=0.022750。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.013</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.026</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.038</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.051</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.064</text><polyline points=\"50.00,175.96 53.63,175.94 57.25,175.91 60.88,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.62,174.94 86.25,174.56 89.88,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.62,166.81 115.25,164.49 118.87,161.73 122.50,158.48 126.13,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.88,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.62,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.13,52.23 187.75,49.10 191.37,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.87,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.38,74.67 224.00,81.99 227.62,89.65 231.25,97.48 234.88,105.30 238.50,112.98 242.12,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.38,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.13,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">42</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">70</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">98</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t03"
-      }
-    },
-    {
-      "id": "c08-t03-QB-O4",
-      "title": {
-        "en": "Modelling with the normal distribution",
-        "zh": "正态分布建模"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>The mass of a product is normally distributed with mean 75 g and standard deviation 8 g. Estimate the proportion exceeding 83 g.</p>",
-        "zh": "<p>产品质量服从正态分布，均值75克，标准差8克。估计超过83克的比例。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Standardise: z=(83−75)/8=1. Take 1−Φ(z)=0.158655.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.011</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.022</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.034</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.045</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.056</text><polyline points=\"50.00,175.96 53.62,175.94 57.25,175.91 60.87,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.63,174.94 86.25,174.56 89.87,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.62,166.81 115.25,164.49 118.88,161.73 122.50,158.48 126.12,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.87,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.63,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.12,52.23 187.75,49.10 191.38,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.88,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.37,74.67 224.00,81.99 227.62,89.65 231.25,97.48 234.88,105.30 238.50,112.98 242.13,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.38,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.12,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">43</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">75</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">107</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>",
-        "zh": "<p>标准化 z=(83−75)/8=1。求右尾1−Φ(z)=0.158655。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Density / 密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.011</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.022</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.034</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.045</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.056</text><polyline points=\"50.00,175.96 53.62,175.94 57.25,175.91 60.87,175.86 64.50,175.80 68.12,175.72 71.75,175.60 75.38,175.44 79.00,175.23 82.63,174.94 86.25,174.56 89.87,174.07 93.50,173.43 97.12,172.62 100.75,171.59 104.38,170.31 108.00,168.73 111.62,166.81 115.25,164.49 118.88,161.73 122.50,158.48 126.12,154.71 129.75,150.38 133.38,145.48 137.00,140.00 140.62,133.97 144.25,127.41 147.87,120.39 151.50,112.98 155.12,105.30 158.75,97.48 162.38,89.65 166.00,81.99 169.63,74.67 173.25,67.86 176.88,61.75 180.50,56.49 184.12,52.23 187.75,49.10 191.38,47.18 195.00,46.54 198.62,47.18 202.25,49.10 205.88,52.23 209.50,56.49 213.12,61.75 216.75,67.86 220.37,74.67 224.00,81.99 227.62,89.65 231.25,97.48 234.88,105.30 238.50,112.98 242.13,120.39 245.75,127.41 249.38,133.97 253.00,140.00 256.62,145.48 260.25,150.38 263.88,154.71 267.50,158.48 271.12,161.73 274.75,164.49 278.38,166.81 282.00,168.73 285.62,170.31 289.25,171.59 292.88,172.62 296.50,173.43 300.12,174.07 303.75,174.56 307.38,174.94 311.00,175.23 314.62,175.44 318.25,175.60 321.88,175.72 325.50,175.80 329.12,175.86 332.75,175.91 336.38,175.94 340.00,175.96\" fill=\"none\" stroke=\"#266da5\" stroke-width=\"2.5\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">43</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">75</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">107</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Density / 密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t03"
+        "en": "<div><b>(a)</b> <p>70−(−1)×8 = 78.</p><p><strong>Answer: 78</strong></p></div><div><b>(b)</b> <p>84+8×Φ⁻¹(0.9) ≈ 94.3.</p><p><strong>Answer: 94.3</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>70−(−1)×8 = 78。</p><p><strong>答案：78</strong></p></div><div><b>(b)</b> <p>84+8×Φ⁻¹(0.9) ≈ 94.3。</p><p><strong>答案：94.3</strong></p></div>"
       }
     }
   ],

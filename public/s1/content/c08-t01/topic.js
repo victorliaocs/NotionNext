@@ -324,133 +324,60 @@ window.MITS_CONTENT["c08-t01"] = {
   ],
   "pastpapers": [
     {
-      "id": "c08-t01-QB-H1975",
       "title": {
-        "en": "Continuous random variables",
-        "zh": "连续随机变量"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q1975 · p. 117 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第1975题 · PDF第117页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c08-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Explain two limitations of modelling adult maximum running speeds by a normal distribution.</p>",
-        "zh": "<p>说明用正态分布模拟成年人最大跑步速度的两个局限。</p>"
+        "en": "<div><b>(a)</b> <p>X is uniformly distributed on [9, 19] (a simple continuous model). Find P(X=11).</p></div><div><b>(b)</b> <p>X is uniformly distributed on [12, 22] (a simple continuous model). Find P(14&lt;X&lt;19).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X 在 [9, 19] 上均匀分布（简单连续模型）。求 P(X=11)。</p></div><div><b>(b)</b> <p>X 在 [12, 22] 上均匀分布（简单连续模型）。求 P(14&lt;X&lt;19)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>A normal model assigns positive probability to negative speeds, which are impossible. It is symmetric and unbounded, while a mixture of differently trained adults may be asymmetric and human speeds are physically bounded.</p>",
-        "zh": "<p>正态模型给负速度分配非零概率，但负速度不可能。模型对称且无界，而不同训练水平人群的混合可能不对称，人体速度也有物理限制。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 1975,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c08-t01"
+        "en": "<div><b>(a)</b> <p>A point has zero area / 单点面积为0 = 0.</p><p><strong>Answer: 0</strong></p></div><div><b>(b)</b> <p>(19−14)/10 = 0.5.</p><p><strong>Answer: 0.5</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>A point has zero area / 单点面积为0 = 0。</p><p><strong>答案：0</strong></p></div><div><b>(b)</b> <p>(19−14)/10 = 0.5。</p><p><strong>答案：0.5</strong></p></div>"
       }
     },
     {
-      "id": "c08-t01-QB-O1",
       "title": {
-        "en": "Continuous random variables",
-        "zh": "连续随机变量"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>X is the exact waiting time in minutes, between 0 and 12. Explain why X is continuous and why P(X=2)=0 for a continuous distribution.</p>",
-        "zh": "<p>X为0到12分钟内的精确等待时间。说明为何X是连续变量，以及连续分布下为何P(X=2)=0。</p>"
+        "en": "<div><b>(a)</b> <p>X is uniformly distributed on [10, 20] (a simple continuous model). Find P(12&lt;X&lt;18).</p></div><div><b>(b)</b> <p>X is uniformly distributed on [13, 23] (a simple continuous model). Find P(X&gt;21).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X 在 [10, 20] 上均匀分布（简单连续模型）。求 P(12&lt;X&lt;18)。</p></div><div><b>(b)</b> <p>X 在 [13, 23] 上均匀分布（简单连续模型）。求 P(X&gt;21)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Waiting time can vary continuously. The probability at one exact point is zero for a continuous distribution; probabilities are assigned to intervals.</p>",
-        "zh": "<p>等待时间可连续变化。连续分布的单点概率为0，概率由区间而非单点获得。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t01"
+        "en": "<div><b>(a)</b> <p>(18−12)/10 = 0.6.</p><p><strong>Answer: 0.6</strong></p></div><div><b>(b)</b> <p>(23−21)/10 = 0.2.</p><p><strong>Answer: 0.2</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(18−12)/10 = 0.6。</p><p><strong>答案：0.6</strong></p></div><div><b>(b)</b> <p>(23−21)/10 = 0.2。</p><p><strong>答案：0.2</strong></p></div>"
       }
     },
     {
-      "id": "c08-t01-QB-O2",
       "title": {
-        "en": "Continuous random variables",
-        "zh": "连续随机变量"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>X is the exact waiting time in minutes, between 0 and 13. Explain why X is continuous and why P(X=3)=0 for a continuous distribution.</p>",
-        "zh": "<p>X为0到13分钟内的精确等待时间。说明为何X是连续变量，以及连续分布下为何P(X=3)=0。</p>"
+        "en": "<div><b>(a)</b> <p>X is uniformly distributed on [11, 21] (a simple continuous model). Find P(X&gt;17).</p></div><div><b>(b)</b> <p>X is uniformly distributed on [14, 24] (a simple continuous model). Find P(X=16).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X 在 [11, 21] 上均匀分布（简单连续模型）。求 P(X&gt;17)。</p></div><div><b>(b)</b> <p>X 在 [14, 24] 上均匀分布（简单连续模型）。求 P(X=16)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Waiting time can vary continuously. The probability at one exact point is zero for a continuous distribution; probabilities are assigned to intervals.</p>",
-        "zh": "<p>等待时间可连续变化。连续分布的单点概率为0，概率由区间而非单点获得。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t01"
-      }
-    },
-    {
-      "id": "c08-t01-QB-O3",
-      "title": {
-        "en": "Continuous random variables",
-        "zh": "连续随机变量"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>X is the exact waiting time in minutes, between 0 and 14. Explain why X is continuous and why P(X=4)=0 for a continuous distribution.</p>",
-        "zh": "<p>X为0到14分钟内的精确等待时间。说明为何X是连续变量，以及连续分布下为何P(X=4)=0。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Waiting time can vary continuously. The probability at one exact point is zero for a continuous distribution; probabilities are assigned to intervals.</p>",
-        "zh": "<p>等待时间可连续变化。连续分布的单点概率为0，概率由区间而非单点获得。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t01"
-      }
-    },
-    {
-      "id": "c08-t01-QB-O4",
-      "title": {
-        "en": "Continuous random variables",
-        "zh": "连续随机变量"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>X is the exact waiting time in minutes, between 0 and 15. Explain why X is continuous and why P(X=5)=0 for a continuous distribution.</p>",
-        "zh": "<p>X为0到15分钟内的精确等待时间。说明为何X是连续变量，以及连续分布下为何P(X=5)=0。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Waiting time can vary continuously. The probability at one exact point is zero for a continuous distribution; probabilities are assigned to intervals.</p>",
-        "zh": "<p>等待时间可连续变化。连续分布的单点概率为0，概率由区间而非单点获得。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t01"
+        "en": "<div><b>(a)</b> <p>(21−17)/10 = 0.4.</p><p><strong>Answer: 0.4</strong></p></div><div><b>(b)</b> <p>A point has zero area / 单点面积为0 = 0.</p><p><strong>Answer: 0</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(21−17)/10 = 0.4。</p><p><strong>答案：0.4</strong></p></div><div><b>(b)</b> <p>A point has zero area / 单点面积为0 = 0。</p><p><strong>答案：0</strong></p></div>"
       }
     }
   ],

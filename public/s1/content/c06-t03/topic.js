@@ -324,133 +324,60 @@ window.MITS_CONTENT["c06-t03"] = {
   ],
   "pastpapers": [
     {
-      "id": "c06-t03-QB-O1",
       "title": {
-        "en": "Expectation and variance of a discrete random variable",
-        "zh": "离散随机变量的期望与方差"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c06-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Find E(X) and Var(X).</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">13/20</td></tr></table>",
-        "zh": "<p>求 E(X) 与 Var(X)。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">13/20</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.24, 0.4, 0.36. Find E(X).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.3, 0.4, 0.3. Find E(X²).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.24, 0.4, 0.36。求 E(X)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.3, 0.4, 0.3。求 E(X²)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Weighted sums: E(X)=31/20; E(X²)=57/20. Var(X)=E(X²)−E(X)²=179/400.</p>",
-        "zh": "<p>加权求和得 E(X)=31/20、E(X²)=57/20；方差=179/400。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t03"
+        "en": "<div><b>(a)</b> <p>0×0.24+1×0.4+3×0.36 = 1.48.</p><p><strong>Answer: 1.48</strong></p></div><div><b>(b)</b> <p>0²×0.3+1²×0.4+3²×0.3 = 3.1.</p><p><strong>Answer: 3.1</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0×0.24+1×0.4+3×0.36 = 1.48。</p><p><strong>答案：1.48</strong></p></div><div><b>(b)</b> <p>0²×0.3+1²×0.4+3²×0.3 = 3.1。</p><p><strong>答案：3.1</strong></p></div>"
       }
     },
     {
-      "id": "c06-t03-QB-O2",
       "title": {
-        "en": "Expectation and variance of a discrete random variable",
-        "zh": "离散随机变量的期望与方差"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c06-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Find E(X) and Var(X).</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/20</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/5</td></tr></table>",
-        "zh": "<p>求 E(X) 与 Var(X)。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/20</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/5</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.26, 0.4, 0.34. Find E(X²).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.32, 0.4, 0.28. Find Var(X).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.26, 0.4, 0.34。求 E(X²)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.32, 0.4, 0.28。求 Var(X)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Weighted sums: E(X)=29/20; E(X²)=53/20. Var(X)=E(X²)−E(X)²=219/400.</p>",
-        "zh": "<p>加权求和得 E(X)=29/20、E(X²)=53/20；方差=219/400。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t03"
+        "en": "<div><b>(a)</b> <p>0²×0.26+1²×0.4+3²×0.34 = 3.46.</p><p><strong>Answer: 3.46</strong></p></div><div><b>(b)</b> <p>2.92−1.24² = 1.3824.</p><p><strong>Answer: 1.3824</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0²×0.26+1²×0.4+3²×0.34 = 3.46。</p><p><strong>答案：3.46</strong></p></div><div><b>(b)</b> <p>2.92−1.24² = 1.3824。</p><p><strong>答案：1.3824</strong></p></div>"
       }
     },
     {
-      "id": "c06-t03-QB-O3",
       "title": {
-        "en": "Expectation and variance of a discrete random variable",
-        "zh": "离散随机变量的期望与方差"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c06-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Find E(X) and Var(X).</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">11/20</td></tr></table>",
-        "zh": "<p>求 E(X) 与 Var(X)。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">11/20</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.28, 0.4, 0.32. Find Var(X).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.34, 0.4, 0.26. Find E(X).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.28, 0.4, 0.32。求 Var(X)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.34, 0.4, 0.26。求 E(X)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Weighted sums: E(X)=27/20; E(X²)=49/20. Var(X)=E(X²)−E(X)²=251/400.</p>",
-        "zh": "<p>加权求和得 E(X)=27/20、E(X²)=49/20；方差=251/400。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t03"
-      }
-    },
-    {
-      "id": "c06-t03-QB-O4",
-      "title": {
-        "en": "Expectation and variance of a discrete random variable",
-        "zh": "离散随机变量的期望与方差"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>Find E(X) and Var(X).</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/2</td></tr></table>",
-        "zh": "<p>求 E(X) 与 Var(X)。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/2</td></tr></table>"
-      },
-      "solutionHtml": {
-        "en": "<p>Weighted sums: E(X)=5/4; E(X²)=9/4. Var(X)=E(X²)−E(X)²=11/16.</p>",
-        "zh": "<p>加权求和得 E(X)=5/4、E(X²)=9/4；方差=11/16。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t03"
-      }
-    },
-    {
-      "id": "c06-t03-QB-O5",
-      "title": {
-        "en": "Expectation and variance of a discrete random variable",
-        "zh": "离散随机变量的期望与方差"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>Find E(X) and Var(X).</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">9/20</td></tr></table>",
-        "zh": "<p>求 E(X) 与 Var(X)。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">9/20</td></tr></table>"
-      },
-      "solutionHtml": {
-        "en": "<p>Weighted sums: E(X)=23/20; E(X²)=41/20. Var(X)=E(X²)−E(X)²=291/400.</p>",
-        "zh": "<p>加权求和得 E(X)=23/20、E(X²)=41/20；方差=291/400。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t03"
+        "en": "<div><b>(a)</b> <p>3.28−1.36² = 1.4304.</p><p><strong>Answer: 1.4304</strong></p></div><div><b>(b)</b> <p>0×0.34+1×0.4+3×0.26 = 1.18.</p><p><strong>Answer: 1.18</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>3.28−1.36² = 1.4304。</p><p><strong>答案：1.4304</strong></p></div><div><b>(b)</b> <p>0×0.34+1×0.4+3×0.26 = 1.18。</p><p><strong>答案：1.18</strong></p></div>"
       }
     }
   ],

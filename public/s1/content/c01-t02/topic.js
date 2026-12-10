@@ -324,133 +324,79 @@ window.MITS_CONTENT["c01-t02"] = {
   ],
   "pastpapers": [
     {
-      "id": "c01-t02-QB-O1",
       "title": {
-        "en": "Representation of discrete data: stem-and-leaf diagrams",
-        "zh": "离散数据的表示：茎叶图"
+        "en": "Cambridge Past Paper · 2020 May/June · Paper 52 · Q3",
+        "zh": "Cambridge 真题 · 2020年5/6月 · 52卷 · 第3题"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "9709/52/M/J/20 · Question 3 · pp. 4–5 · UCLES 2020",
+        "zh": "9709/52/M/J/20 · 第3题 · 原卷第4–5页 · UCLES 2020"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<p>The following nine scores are recorded: 12, 15, 15, 22, 26, 31, 33, 39, 44. Draw an ordered stem-and-leaf diagram and find the median.</p>",
-        "zh": "<p>记录九个成绩：12, 15, 15, 22, 26, 31, 33, 39, 44。绘制有序茎叶图并求中位数。</p>"
+        "en": "<p>Use your authorised copy of 9709/52/M/J/20, Question 3 (pages 4–5).</p><p>Skills: back-to-back stem-and-leaf diagrams, quartiles, box plots and comparison of distributions.</p><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past-paper resources</a></p>",
+        "zh": "<p>请使用合法取得的 9709/52/M/J/20 第3题（原卷第4–5页）。</p><p>考点：背靠背茎叶图、四分位数、箱线图与数据分布比较。</p><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方真题资源入口</a></p>"
       },
       "solutionHtml": {
-        "en": "<p>Arrange by tens and units. The fifth value is 26. Key: 2 | 3 means 23.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 5 5</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1 3 9</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td></tr></table>",
-        "zh": "<p>按十位分茎、个位分叶。第5个数为26。键：2 | 3 表示23。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 5 5</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1 3 9</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td></tr></table>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t02"
+        "en": "<h4>(a) Median and IQR</h4><p>For A, n = 19. Reading the left-hand leaves from right to left within each stem, the 5th, 10th and 15th observations give Q1 = 0.231 m, median = 0.238 m and Q3 = 0.245 m. IQR = 0.245 − 0.231 = <strong>0.014 m</strong>.</p><h4>(b) Box plots</h4><p>Use the same horizontal scale in metres. The five-number summaries (minimum, Q1, median, Q3, maximum) are:</p><p>A: 0.220, 0.231, 0.238, 0.245, 0.254.</p><p>B: 0.211, 0.224, 0.232, 0.243, 0.256.</p><p>Draw each box from Q1 to Q3, a median line inside it and whiskers to the minimum and maximum.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 185\" role=\"img\" aria-label=\"Box plots for machines A and B\" style=\"width:100%;max-width:680px;height:auto;background:#fff;border:1px solid #dce5ef;border-radius:8px\"><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"50\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.21</text><line x1=\"150\" y1=\"15\" x2=\"150\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.22</text><line x1=\"250\" y1=\"15\" x2=\"250\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"250\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.23</text><line x1=\"350\" y1=\"15\" x2=\"350\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"350\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.24</text><line x1=\"450\" y1=\"15\" x2=\"450\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"450\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.25</text><line x1=\"550\" y1=\"15\" x2=\"550\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"550\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.26</text><text x=\"20\" y=\"53\" font-size=\"15\" fill=\"#334155\" font-weight=\"bold\">A</text><path d=\"M150.00000000000009 48 H490.0000000000001 M150.00000000000009 38 V58 M490.0000000000001 38 V58\" stroke=\"#2563eb\" stroke-width=\"2\" fill=\"none\"/><rect x=\"260.0000000000002\" y=\"32\" width=\"139.99999999999983\" height=\"32\" fill=\"#e7effa\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M329.99999999999994 32 V64\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"20\" y=\"112\" font-size=\"15\" fill=\"#334155\" font-weight=\"bold\">B</text><path d=\"M60.00000000000001 107 H510.0000000000001 M60.00000000000001 97 V117 M510.0000000000001 97 V117\" stroke=\"#0f766e\" stroke-width=\"2\" fill=\"none\"/><rect x=\"190.0000000000001\" y=\"91\" width=\"189.9999999999999\" height=\"32\" fill=\"#e7effa\" stroke=\"#0f766e\" stroke-width=\"2\"/><path d=\"M270.0000000000002 91 V123\" stroke=\"#0f766e\" stroke-width=\"2\"/><path d=\"M50 144 H550\" stroke=\"#334155\" fill=\"none\"/><text x=\"300\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Length (m)</text></svg><h4>(c) Comparison</h4><p>A has a greater median (0.238 vs 0.232 m), so its rods are typically longer. A has a smaller IQR (0.014 vs 0.019 m), so the middle 50% of its rod lengths are less spread out.</p><p><small>Independent worked solution by Math1234567; not the official mark scheme.</small></p>",
+        "zh": "<h4>(a) 中位数与四分位距</h4><p>A 有19个数据。左侧每行叶子从右向左读取；第5、10、15个数据分别为下四分位数0.231 m、中位数0.238 m、上四分位数0.245 m。四分位距 = 0.245 − 0.231 = <strong>0.014 m</strong>。</p><h4>(b) 箱线图</h4><p>使用相同的横轴刻度（单位 m）。五数概括（最小值、下四分位数、中位数、上四分位数、最大值）：</p><p>A：0.220，0.231，0.238，0.245，0.254。</p><p>B：0.211，0.224，0.232，0.243，0.256。</p><p>从下四分位数到上四分位数画箱体，在中位数处画线，两侧须分别延伸至最小值和最大值。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 185\" role=\"img\" aria-label=\"Box plots for machines A and B\" style=\"width:100%;max-width:680px;height:auto;background:#fff;border:1px solid #dce5ef;border-radius:8px\"><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"50\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.21</text><line x1=\"150\" y1=\"15\" x2=\"150\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.22</text><line x1=\"250\" y1=\"15\" x2=\"250\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"250\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.23</text><line x1=\"350\" y1=\"15\" x2=\"350\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"350\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.24</text><line x1=\"450\" y1=\"15\" x2=\"450\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"450\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.25</text><line x1=\"550\" y1=\"15\" x2=\"550\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"550\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">0.26</text><text x=\"20\" y=\"53\" font-size=\"15\" fill=\"#334155\" font-weight=\"bold\">A</text><path d=\"M150.00000000000009 48 H490.0000000000001 M150.00000000000009 38 V58 M490.0000000000001 38 V58\" stroke=\"#2563eb\" stroke-width=\"2\" fill=\"none\"/><rect x=\"260.0000000000002\" y=\"32\" width=\"139.99999999999983\" height=\"32\" fill=\"#e7effa\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M329.99999999999994 32 V64\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"20\" y=\"112\" font-size=\"15\" fill=\"#334155\" font-weight=\"bold\">B</text><path d=\"M60.00000000000001 107 H510.0000000000001 M60.00000000000001 97 V117 M510.0000000000001 97 V117\" stroke=\"#0f766e\" stroke-width=\"2\" fill=\"none\"/><rect x=\"190.0000000000001\" y=\"91\" width=\"189.9999999999999\" height=\"32\" fill=\"#e7effa\" stroke=\"#0f766e\" stroke-width=\"2\"/><path d=\"M270.0000000000002 91 V123\" stroke=\"#0f766e\" stroke-width=\"2\"/><path d=\"M50 144 H550\" stroke=\"#334155\" fill=\"none\"/><text x=\"300\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Length (m)</text></svg><h4>(c) 比较</h4><p>A 的中位数较大（0.238 与 0.232 m），因此其金属棒通常更长。A 的四分位距较小（0.014 与 0.019 m），因此中间50%的长度更集中。</p><p><small>Math1234567 独立编写的解析，非官方评分标准。</small></p>"
       }
     },
     {
-      "id": "c01-t02-QB-O2",
       "title": {
-        "en": "Representation of discrete data: stem-and-leaf diagrams",
-        "zh": "离散数据的表示：茎叶图"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c01-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t02-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>The following nine scores are recorded: 13, 16, 16, 23, 27, 32, 34, 40, 45. Draw an ordered stem-and-leaf diagram and find the median.</p>",
-        "zh": "<p>记录九个成绩：13, 16, 16, 23, 27, 32, 34, 40, 45。绘制有序茎叶图并求中位数。</p>"
+        "en": "<div><b>(a)</b> <p>Stem-and-leaf (key 2|4 = 24): 1 | 7; 2 | 0, 0, 7; 3 | 1, 4, 8; 5 | 2. How many values are there?</p></div><div><b>(b)</b> <p>Stem-and-leaf (key 2|4 = 24): 2 | 0, 3, 3; 3 | 0, 4, 7; 4 | 1; 5 | 8. Find the range.</p></div>",
+        "zh": "<div><b>(a)</b> <p>茎叶图（键 2|4 = 24）：1 | 7; 2 | 0, 0, 7; 3 | 1, 4, 8; 5 | 2。共有多少数据？</p></div><div><b>(b)</b> <p>茎叶图（键 2|4 = 24）：2 | 0, 3, 3; 3 | 0, 4, 7; 4 | 1; 5 | 8。求极差。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Arrange by tens and units. The fifth value is 27. Key: 2 | 3 means 23.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 6 6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 7</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 4</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 5</td></tr></table>",
-        "zh": "<p>按十位分茎、个位分叶。第5个数为27。键：2 | 3 表示23。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 6 6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 7</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 4</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 5</td></tr></table>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t02"
+        "en": "<div><b>(a)</b> <p>Count all 8 leaves = 8.</p><p><strong>Answer: 8</strong></p></div><div><b>(b)</b> <p>58 − 20 = 38.</p><p><strong>Answer: 38</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>Count all 8 leaves = 8。</p><p><strong>答案：8</strong></p></div><div><b>(b)</b> <p>58 − 20 = 38。</p><p><strong>答案：38</strong></p></div>"
       }
     },
     {
-      "id": "c01-t02-QB-O3",
       "title": {
-        "en": "Representation of discrete data: stem-and-leaf diagrams",
-        "zh": "离散数据的表示：茎叶图"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c01-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t02-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>The following nine scores are recorded: 14, 17, 17, 24, 28, 33, 35, 41, 46. Draw an ordered stem-and-leaf diagram and find the median.</p>",
-        "zh": "<p>记录九个成绩：14, 17, 17, 24, 28, 33, 35, 41, 46。绘制有序茎叶图并求中位数。</p>"
+        "en": "<div><b>(a)</b> <p>Stem-and-leaf (key 2|4 = 24): 1 | 8; 2 | 1, 1, 8; 3 | 2, 5, 9; 5 | 4. Find the range.</p></div><div><b>(b)</b> <p>Stem-and-leaf (key 2|4 = 24): 2 | 1, 4, 4; 3 | 1, 5, 8; 4 | 2; 6 | 0. Find the median.</p></div>",
+        "zh": "<div><b>(a)</b> <p>茎叶图（键 2|4 = 24）：1 | 8; 2 | 1, 1, 8; 3 | 2, 5, 9; 5 | 4。求极差。</p></div><div><b>(b)</b> <p>茎叶图（键 2|4 = 24）：2 | 1, 4, 4; 3 | 1, 5, 8; 4 | 2; 6 | 0。求中位数。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Arrange by tens and units. The fifth value is 28. Key: 2 | 3 means 23.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4 7 7</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4 8</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 5</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1 6</td></tr></table>",
-        "zh": "<p>按十位分茎、个位分叶。第5个数为28。键：2 | 3 表示23。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4 7 7</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4 8</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 5</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1 6</td></tr></table>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t02"
+        "en": "<div><b>(a)</b> <p>54 − 18 = 36.</p><p><strong>Answer: 36</strong></p></div><div><b>(b)</b> <p>(31 + 35)/2 = 33.</p><p><strong>Answer: 33</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>54 − 18 = 36。</p><p><strong>答案：36</strong></p></div><div><b>(b)</b> <p>(31 + 35)/2 = 33。</p><p><strong>答案：33</strong></p></div>"
       }
     },
     {
-      "id": "c01-t02-QB-O4",
       "title": {
-        "en": "Representation of discrete data: stem-and-leaf diagrams",
-        "zh": "离散数据的表示：茎叶图"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c01-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t02-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>The following nine scores are recorded: 15, 18, 18, 25, 29, 34, 36, 42, 47. Draw an ordered stem-and-leaf diagram and find the median.</p>",
-        "zh": "<p>记录九个成绩：15, 18, 18, 25, 29, 34, 36, 42, 47。绘制有序茎叶图并求中位数。</p>"
+        "en": "<div><b>(a)</b> <p>Stem-and-leaf (key 2|4 = 24): 1 | 9; 2 | 2, 2, 9; 3 | 3, 6; 4 | 0; 5 | 6. Find the median.</p></div><div><b>(b)</b> <p>Stem-and-leaf (key 2|4 = 24): 2 | 2, 5, 5; 3 | 2, 6, 9; 4 | 3; 6 | 2. How many values are there?</p></div>",
+        "zh": "<div><b>(a)</b> <p>茎叶图（键 2|4 = 24）：1 | 9; 2 | 2, 2, 9; 3 | 3, 6; 4 | 0; 5 | 6。求中位数。</p></div><div><b>(b)</b> <p>茎叶图（键 2|4 = 24）：2 | 2, 5, 5; 3 | 2, 6, 9; 4 | 3; 6 | 2。共有多少数据？</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Arrange by tens and units. The fifth value is 29. Key: 2 | 3 means 23.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 8 8</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 9</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4 6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 7</td></tr></table>",
-        "zh": "<p>按十位分茎、个位分叶。第5个数为29。键：2 | 3 表示23。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 8 8</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 9</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4 6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2 7</td></tr></table>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t02"
-      }
-    },
-    {
-      "id": "c01-t02-QB-O5",
-      "title": {
-        "en": "Representation of discrete data: stem-and-leaf diagrams",
-        "zh": "离散数据的表示：茎叶图"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>The following nine scores are recorded: 16, 19, 19, 26, 30, 35, 37, 43, 48. Draw an ordered stem-and-leaf diagram and find the median.</p>",
-        "zh": "<p>记录九个成绩：16, 19, 19, 26, 30, 35, 37, 43, 48。绘制有序茎叶图并求中位数。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Arrange by tens and units. The fifth value is 30. Key: 2 | 3 means 23.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">6 9 9</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 5 7</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 8</td></tr></table>",
-        "zh": "<p>按十位分茎、个位分叶。第5个数为30。键：2 | 3 表示23。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Stem / 茎</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Leaves / 叶</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">6 9 9</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">6</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 5 7</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3 8</td></tr></table>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t02"
+        "en": "<div><b>(a)</b> <p>(29 + 33)/2 = 31.</p><p><strong>Answer: 31</strong></p></div><div><b>(b)</b> <p>Count all 8 leaves = 8.</p><p><strong>Answer: 8</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(29 + 33)/2 = 31。</p><p><strong>答案：31</strong></p></div><div><b>(b)</b> <p>Count all 8 leaves = 8。</p><p><strong>答案：8</strong></p></div>"
       }
     }
   ],

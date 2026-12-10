@@ -324,133 +324,60 @@ window.MITS_CONTENT["c04-t02"] = {
   ],
   "pastpapers": [
     {
-      "id": "c04-t02-QB-H209",
       "title": {
-        "en": "Mutually exclusive events and the addition law",
-        "zh": "互斥事件与加法法则"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q209 · p. 11 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第209题 · PDF第11页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c04-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Mutually exclusive events have probabilities p₁ and p₂. Can their sum be 4/5, 1, or 5/4? Name the relationship when the sum is 1.</p>",
-        "zh": "<p>互斥事件概率为 p₁、p₂。其和能否为4/5、1、5/4？当和为1时说明两事件的关系。</p>"
+        "en": "<div><b>(a)</b> <p>A and B are mutually exclusive, P(A)=0.34, P(B)=0.35. Find P(A∪B).</p></div><div><b>(b)</b> <p>P(A)=0.4, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>A与B互斥，P(A)=0.34，P(B)=0.35。求 P(A∪B)。</p></div><div><b>(b)</b> <p>P(A)=0.4，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Their union has probability p₁+p₂≤1. The first two sums are possible; 5/4 is impossible. When the sum is 1, the events are exhaustive up to probability zero.</p>",
-        "zh": "<p>并集概率等于两者之和且不超过1。前两种可行，5/4不可行。和为1时两事件以概率1覆盖样本空间。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 209,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t02"
+        "en": "<div><b>(a)</b> <p>0.34+0.35 = 0.69.</p><p><strong>Answer: 0.69</strong></p></div><div><b>(b)</b> <p>0.4+0.35−0.1 = 0.65.</p><p><strong>Answer: 0.65</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.34+0.35 = 0.69。</p><p><strong>答案：0.69</strong></p></div><div><b>(b)</b> <p>0.4+0.35−0.1 = 0.65。</p><p><strong>答案：0.65</strong></p></div>"
       }
     },
     {
-      "id": "c04-t02-QB-H338",
       "title": {
-        "en": "Mutually exclusive events and the addition law",
-        "zh": "互斥事件与加法法则"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q338 · p. 17 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第338题 · PDF第17页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c04-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Explain the addition rule for three pairwise mutually exclusive events A, B and C.</p>",
-        "zh": "<p>解释三个两两互斥事件 A、B、C 的概率加法公式。</p>"
+        "en": "<div><b>(a)</b> <p>P(A)=0.36, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p></div><div><b>(b)</b> <p>P(A)=0.42, P(B)=0.35, P(A∪B)=0.67. Find P(A∩B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>P(A)=0.36，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p></div><div><b>(b)</b> <p>P(A)=0.42，P(B)=0.35，P(A∪B)=0.67。求 P(A∩B)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>No pair overlaps, so no outcome is counted twice. P(A ∪ B ∪ C)=P(A)+P(B)+P(C).</p>",
-        "zh": "<p>任意两事件均无交集，没有重复计数。因此并集概率等于三个概率之和。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 338,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t02"
+        "en": "<div><b>(a)</b> <p>0.36+0.35−0.1 = 0.61.</p><p><strong>Answer: 0.61</strong></p></div><div><b>(b)</b> <p>0.42+0.35−0.67 = 0.1.</p><p><strong>Answer: 0.1</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.36+0.35−0.1 = 0.61。</p><p><strong>答案：0.61</strong></p></div><div><b>(b)</b> <p>0.42+0.35−0.67 = 0.1。</p><p><strong>答案：0.1</strong></p></div>"
       }
     },
     {
-      "id": "c04-t02-QB-O1",
       "title": {
-        "en": "Mutually exclusive events and the addition law",
-        "zh": "互斥事件与加法法则"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c04-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Mutually exclusive events A,B satisfy P(A)=1/10, P(B)=7/20. Find P(A ∪ B) and P(neither).</p>",
-        "zh": "<p>互斥事件A、B的概率分别为1/10、7/20。求并集与两者均不发生的概率。</p>"
+        "en": "<div><b>(a)</b> <p>P(A)=0.38, P(B)=0.35, P(A∪B)=0.63. Find P(A∩B).</p></div><div><b>(b)</b> <p>A and B are mutually exclusive, P(A)=0.44, P(B)=0.35. Find P(A∪B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>P(A)=0.38，P(B)=0.35，P(A∪B)=0.63。求 P(A∩B)。</p></div><div><b>(b)</b> <p>A与B互斥，P(A)=0.44，P(B)=0.35。求 P(A∪B)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>P(A ∩ B)=0; union=1/10+7/20=9/20. Complement=11/20.</p>",
-        "zh": "<p>交集概率0；并集=1/10+7/20=9/20；补集=11/20。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t02"
-      }
-    },
-    {
-      "id": "c04-t02-QB-O2",
-      "title": {
-        "en": "Mutually exclusive events and the addition law",
-        "zh": "互斥事件与加法法则"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Mutually exclusive events A,B satisfy P(A)=3/20, P(B)=7/20. Find P(A ∪ B) and P(neither).</p>",
-        "zh": "<p>互斥事件A、B的概率分别为3/20、7/20。求并集与两者均不发生的概率。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>P(A ∩ B)=0; union=3/20+7/20=1/2. Complement=1/2.</p>",
-        "zh": "<p>交集概率0；并集=3/20+7/20=1/2；补集=1/2。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t02"
-      }
-    },
-    {
-      "id": "c04-t02-QB-O3",
-      "title": {
-        "en": "Mutually exclusive events and the addition law",
-        "zh": "互斥事件与加法法则"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Mutually exclusive events A,B satisfy P(A)=1/5, P(B)=7/20. Find P(A ∪ B) and P(neither).</p>",
-        "zh": "<p>互斥事件A、B的概率分别为1/5、7/20。求并集与两者均不发生的概率。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>P(A ∩ B)=0; union=1/5+7/20=11/20. Complement=9/20.</p>",
-        "zh": "<p>交集概率0；并集=1/5+7/20=11/20；补集=9/20。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t02"
+        "en": "<div><b>(a)</b> <p>0.38+0.35−0.63 = 0.1.</p><p><strong>Answer: 0.1</strong></p></div><div><b>(b)</b> <p>0.44+0.35 = 0.79.</p><p><strong>Answer: 0.79</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.38+0.35−0.63 = 0.1。</p><p><strong>答案：0.1</strong></p></div><div><b>(b)</b> <p>0.44+0.35 = 0.79。</p><p><strong>答案：0.79</strong></p></div>"
       }
     }
   ],

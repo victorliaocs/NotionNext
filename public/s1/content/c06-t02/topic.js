@@ -324,133 +324,60 @@ window.MITS_CONTENT["c06-t02"] = {
   ],
   "pastpapers": [
     {
-      "id": "c06-t02-QB-O1",
       "title": {
-        "en": "Probability distributions",
-        "zh": "概率分布"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c06-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t02-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Determine k and find P(X≥1). Draw the probability distribution.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>",
-        "zh": "<p>求k与P(X≥1)，并绘制概率分布图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>X takes values 0, 1, 2 with probabilities 0.31, 0.3, k. Find k.</p></div><div><b>(b)</b> <p>X takes values 0, 1, 2 with probabilities 0.4, 0.3, k. Find P(X≥1).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、2，概率依次为 0.31、0.3、k。求 k。</p></div><div><b>(b)</b> <p>X取0、1、2，概率依次为 0.4、0.3、k。求 P(X≥1)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Probabilities sum to 1. k=13/20; P(X≥1)=1−P(X=0)=9/10.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.15</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.29</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.44</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.58</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.73</text><path d=\"M50.00 176V156.08\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V126.21\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>",
-        "zh": "<p>概率和为1，k=13/20，P(X≥1)=9/10。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.15</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.29</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.44</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.58</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.73</text><path d=\"M50.00 176V156.08\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V126.21\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t02"
+        "en": "<div><b>(a)</b> <p>1−0.31−0.3 = 0.39.</p><p><strong>Answer: 0.39</strong></p></div><div><b>(b)</b> <p>1−0.4 = 0.6.</p><p><strong>Answer: 0.6</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−0.31−0.3 = 0.39。</p><p><strong>答案：0.39</strong></p></div><div><b>(b)</b> <p>1−0.4 = 0.6。</p><p><strong>答案：0.6</strong></p></div>"
       }
     },
     {
-      "id": "c06-t02-QB-O2",
       "title": {
-        "en": "Probability distributions",
-        "zh": "概率分布"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c06-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Determine k and find P(X≥1). Draw the probability distribution.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/20</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>",
-        "zh": "<p>求k与P(X≥1)，并绘制概率分布图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/20</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>X takes values 0, 1, 2 with probabilities 0.34, 0.3, k. Find P(X≥1).</p></div><div><b>(b)</b> <p>X takes values 0, 1, 2 with probabilities 0.43, 0.3, k. Find P(X≤1).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、2，概率依次为 0.34、0.3、k。求 P(X≥1)。</p></div><div><b>(b)</b> <p>X取0、1、2，概率依次为 0.43、0.3、k。求 P(X≤1)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Probabilities sum to 1. k=3/5; P(X≥1)=1−P(X=0)=17/20.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.13</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.27</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.4</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.54</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.67</text><path d=\"M50.00 176V143.63\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V122.06\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>",
-        "zh": "<p>概率和为1，k=3/5，P(X≥1)=17/20。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.13</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.27</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.4</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.54</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.67</text><path d=\"M50.00 176V143.63\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V122.06\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t02"
+        "en": "<div><b>(a)</b> <p>1−0.34 = 0.66.</p><p><strong>Answer: 0.66</strong></p></div><div><b>(b)</b> <p>0.43+0.3 = 0.73.</p><p><strong>Answer: 0.73</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−0.34 = 0.66。</p><p><strong>答案：0.66</strong></p></div><div><b>(b)</b> <p>0.43+0.3 = 0.73。</p><p><strong>答案：0.73</strong></p></div>"
       }
     },
     {
-      "id": "c06-t02-QB-O3",
       "title": {
-        "en": "Probability distributions",
-        "zh": "概率分布"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c06-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Determine k and find P(X≥1). Draw the probability distribution.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>",
-        "zh": "<p>求k与P(X≥1)，并绘制概率分布图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>X takes values 0, 1, 2 with probabilities 0.37, 0.3, k. Find P(X≤1).</p></div><div><b>(b)</b> <p>X takes values 0, 1, 2 with probabilities 0.46, 0.3, k. Find k.</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、2，概率依次为 0.37、0.3、k。求 P(X≤1)。</p></div><div><b>(b)</b> <p>X取0、1、2，概率依次为 0.46、0.3、k。求 k。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Probabilities sum to 1. k=11/20; P(X≥1)=1−P(X=0)=4/5.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.12</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.25</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.37</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.49</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.62</text><path d=\"M50.00 176V128.92\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V117.15\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>",
-        "zh": "<p>概率和为1，k=11/20，P(X≥1)=4/5。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.12</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.25</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.37</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.49</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.62</text><path d=\"M50.00 176V128.92\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V117.15\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t02"
-      }
-    },
-    {
-      "id": "c06-t02-QB-O4",
-      "title": {
-        "en": "Probability distributions",
-        "zh": "概率分布"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Determine k and find P(X≥1). Draw the probability distribution.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>",
-        "zh": "<p>求k与P(X≥1)，并绘制概率分布图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>"
-      },
-      "solutionHtml": {
-        "en": "<p>Probabilities sum to 1. k=1/2; P(X≥1)=1−P(X=0)=3/4.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.11</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.22</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.34</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.45</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.56</text><path d=\"M50.00 176V111.27\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V111.27\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>",
-        "zh": "<p>概率和为1，k=1/2，P(X≥1)=3/4。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.11</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.22</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.34</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.45</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.56</text><path d=\"M50.00 176V111.27\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V111.27\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t02"
-      }
-    },
-    {
-      "id": "c06-t02-QB-O5",
-      "title": {
-        "en": "Probability distributions",
-        "zh": "概率分布"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Determine k and find P(X≥1). Draw the probability distribution.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>",
-        "zh": "<p>求k与P(X≥1)，并绘制概率分布图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">P(X=x)</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3/10</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1/4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">k</td></tr></table>"
-      },
-      "solutionHtml": {
-        "en": "<p>Probabilities sum to 1. k=9/20; P(X≥1)=1−P(X=0)=7/10.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.1</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.2</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.3</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.4</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.5</text><path d=\"M50.00 176V89.69\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V104.08\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>",
-        "zh": "<p>概率和为1，k=9/20，P(X≥1)=7/10。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"P(X=x)\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.1</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.2</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.3</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.4</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.5</text><path d=\"M50.00 176V89.69\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M195.00 176V104.08\" stroke=\"#397bb7\" stroke-width=\"9\"/><path d=\"M340.00 176V46.54\" stroke=\"#397bb7\" stroke-width=\"9\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">1</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">2</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">P(X=x)</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c06-t02"
+        "en": "<div><b>(a)</b> <p>0.37+0.3 = 0.67.</p><p><strong>Answer: 0.67</strong></p></div><div><b>(b)</b> <p>1−0.46−0.3 = 0.24.</p><p><strong>Answer: 0.24</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.37+0.3 = 0.67。</p><p><strong>答案：0.67</strong></p></div><div><b>(b)</b> <p>1−0.46−0.3 = 0.24。</p><p><strong>答案：0.24</strong></p></div>"
       }
     }
   ],

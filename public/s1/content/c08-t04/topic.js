@@ -324,133 +324,60 @@ window.MITS_CONTENT["c08-t04"] = {
   ],
   "pastpapers": [
     {
-      "id": "c08-t04-QB-O1",
       "title": {
-        "en": "The normal approximation to the binomial distribution",
-        "zh": "二项分布的正态近似"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t04-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t04-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>X~B(120,0.4). Use a normal approximation to estimate P(X≤52).</p>",
-        "zh": "<p>设 X~B(120,0.4)，用正态近似估计 P(X≤52)。</p>"
+        "en": "<div><b>(a)</b> <p>X ~ B(150, 0.4). Use a normal approximation with continuity correction to estimate P(X≤62). (3 s.f.).</p></div><div><b>(b)</b> <p>X ~ B(180, 0.4). Use a normal approximation with continuity correction to estimate P(X≥74). (3 s.f.).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ B(150, 0.4)。用带连续性修正的正态近似估计 P(X≤62)。（3位有效数字）。</p></div><div><b>(b)</b> <p>X ~ B(180, 0.4)。用带连续性修正的正态近似估计 P(X≥74)。（3位有效数字）。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>np=48, n(1−p)=72, both large. Y~N(48,28.8). Continuity correction: P(Y≤52.5). z=(52.5−48)/5.36656≈0.838525. Probability≈0.799132.</p>",
-        "zh": "<p>np=48、n(1−p)=72均较大。近似 Y~N(48,28.8)。连续性修正使用52.5，标准化后概率约0.799132。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t04"
+        "en": "<div><b>(a)</b> <p>Φ((62.5−60)/√36) ≈ 0.662. Exact binomial probability for comparison: 0.66315.</p><p><strong>Answer: 0.662</strong></p></div><div><b>(b)</b> <p>1−Φ((73.5−72)/√43.2) ≈ 0.41. Exact binomial probability for comparison: 0.407907.</p><p><strong>Answer: 0.41</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>Φ((62.5−60)/√36) ≈ 0.662。 精确二项概率（对照）：0.66315。</p><p><strong>答案：0.662</strong></p></div><div><b>(b)</b> <p>1−Φ((73.5−72)/√43.2) ≈ 0.41。 精确二项概率（对照）：0.407907。</p><p><strong>答案：0.41</strong></p></div>"
       }
     },
     {
-      "id": "c08-t04-QB-O2",
       "title": {
-        "en": "The normal approximation to the binomial distribution",
-        "zh": "二项分布的正态近似"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t04-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t04-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>X~B(130,0.4). Use a normal approximation to estimate P(X≤56).</p>",
-        "zh": "<p>设 X~B(130,0.4)，用正态近似估计 P(X≤56)。</p>"
+        "en": "<div><b>(a)</b> <p>X ~ B(160, 0.4). Use a normal approximation with continuity correction to estimate P(X≥66). (3 s.f.).</p></div><div><b>(b)</b> <p>X ~ B(190, 0.4). Use a normal approximation with continuity correction to estimate P(73≤X≤78). (3 s.f.).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ B(160, 0.4)。用带连续性修正的正态近似估计 P(X≥66)。（3位有效数字）。</p></div><div><b>(b)</b> <p>X ~ B(190, 0.4)。用带连续性修正的正态近似估计 P(73≤X≤78)。（3位有效数字）。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>np=52, n(1−p)=78, both large. Y~N(52,31.2). Continuity correction: P(Y≤56.5). z=(56.5−52)/5.5857≈0.805629. Probability≈0.789772.</p>",
-        "zh": "<p>np=52、n(1−p)=78均较大。近似 Y~N(52,31.2)。连续性修正使用56.5，标准化后概率约0.789772。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t04"
+        "en": "<div><b>(a)</b> <p>1−Φ((65.5−64)/√38.4) ≈ 0.404. Exact binomial probability for comparison: 0.402448.</p><p><strong>Answer: 0.404</strong></p></div><div><b>(b)</b> <p>Φ((78.5−76)/√45.6)−Φ((72.5−76)/√45.6) ≈ 0.342. Exact binomial probability for comparison: 0.342478.</p><p><strong>Answer: 0.342</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−Φ((65.5−64)/√38.4) ≈ 0.404。 精确二项概率（对照）：0.402448。</p><p><strong>答案：0.404</strong></p></div><div><b>(b)</b> <p>Φ((78.5−76)/√45.6)−Φ((72.5−76)/√45.6) ≈ 0.342。 精确二项概率（对照）：0.342478。</p><p><strong>答案：0.342</strong></p></div>"
       }
     },
     {
-      "id": "c08-t04-QB-O3",
       "title": {
-        "en": "The normal approximation to the binomial distribution",
-        "zh": "二项分布的正态近似"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c08-t04-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t04-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>X~B(140,0.4). Use a normal approximation to estimate P(X≤60).</p>",
-        "zh": "<p>设 X~B(140,0.4)，用正态近似估计 P(X≤60)。</p>"
+        "en": "<div><b>(a)</b> <p>X ~ B(170, 0.4). Use a normal approximation with continuity correction to estimate P(65≤X≤70). (3 s.f.).</p></div><div><b>(b)</b> <p>X ~ B(200, 0.4). Use a normal approximation with continuity correction to estimate P(X≤82). (3 s.f.).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ B(170, 0.4)。用带连续性修正的正态近似估计 P(65≤X≤70)。（3位有效数字）。</p></div><div><b>(b)</b> <p>X ~ B(200, 0.4)。用带连续性修正的正态近似估计 P(X≤82)。（3位有效数字）。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>np=56, n(1−p)=84, both large. Y~N(56,33.6). Continuity correction: P(Y≤60.5). z=(60.5−56)/5.79655≈0.776324. Probability≈0.781221.</p>",
-        "zh": "<p>np=56、n(1−p)=84均较大。近似 Y~N(56,33.6)。连续性修正使用60.5，标准化后概率约0.781221。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t04"
-      }
-    },
-    {
-      "id": "c08-t04-QB-O4",
-      "title": {
-        "en": "The normal approximation to the binomial distribution",
-        "zh": "二项分布的正态近似"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>X~B(150,0.4). Use a normal approximation to estimate P(X≤64).</p>",
-        "zh": "<p>设 X~B(150,0.4)，用正态近似估计 P(X≤64)。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>np=60, n(1−p)=90, both large. Y~N(60,36). Continuity correction: P(Y≤64.5). z=(64.5−60)/6≈0.75. Probability≈0.773373.</p>",
-        "zh": "<p>np=60、n(1−p)=90均较大。近似 Y~N(60,36)。连续性修正使用64.5，标准化后概率约0.773373。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t04"
-      }
-    },
-    {
-      "id": "c08-t04-QB-O5",
-      "title": {
-        "en": "The normal approximation to the binomial distribution",
-        "zh": "二项分布的正态近似"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>X~B(160,0.4). Use a normal approximation to estimate P(X≤68).</p>",
-        "zh": "<p>设 X~B(160,0.4)，用正态近似估计 P(X≤68)。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>np=64, n(1−p)=96, both large. Y~N(64,38.4). Continuity correction: P(Y≤68.5). z=(68.5−64)/6.19677≈0.726184. Probability≈0.766137.</p>",
-        "zh": "<p>np=64、n(1−p)=96均较大。近似 Y~N(64,38.4)。连续性修正使用68.5，标准化后概率约0.766137。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c08-t04"
+        "en": "<div><b>(a)</b> <p>Φ((70.5−68)/√40.8)−Φ((64.5−68)/√40.8) ≈ 0.36. Exact binomial probability for comparison: 0.360628.</p><p><strong>Answer: 0.36</strong></p></div><div><b>(b)</b> <p>Φ((82.5−80)/√48) ≈ 0.641. Exact binomial probability for comparison: 0.642408.</p><p><strong>Answer: 0.641</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>Φ((70.5−68)/√40.8)−Φ((64.5−68)/√40.8) ≈ 0.36。 精确二项概率（对照）：0.360628。</p><p><strong>答案：0.36</strong></p></div><div><b>(b)</b> <p>Φ((82.5−80)/√48) ≈ 0.641。 精确二项概率（对照）：0.642408。</p><p><strong>答案：0.641</strong></p></div>"
       }
     }
   ],

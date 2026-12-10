@@ -324,133 +324,60 @@ window.MITS_CONTENT["c04-t03"] = {
   ],
   "pastpapers": [
     {
-      "id": "c04-t03-QB-H8",
       "title": {
-        "en": "Independent events and the multiplication law",
-        "zh": "独立事件与乘法法则"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q8 · p. 1 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第8题 · PDF第1页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c04-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Independent events A and B have probabilities 0.4 and 0.1. Find P(A ∪ B) and P(A ∩ B).</p>",
-        "zh": "<p>独立事件 A、B 的概率分别为 0.4 和 0.1。求 P(A ∪ B) 和 P(A ∩ B)。</p>"
+        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.55 and P(B)=0.4. Find P(A∩B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.7 and P(B)=0.4. Find P(Aᶜ∩B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.55、P(B)=0.4。求 P(A∩B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.7、P(B)=0.4。求 P(Aᶜ∩B)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Independence: P(A ∩ B)=0.4×0.1=0.04. Addition: 0.4+0.1−0.04=0.46.</p>",
-        "zh": "<p>独立性给出交集概率 0.04；加法公式给出并集 0.46。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 8,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t03"
+        "en": "<div><b>(a)</b> <p>0.55×0.4 = 0.22.</p><p><strong>Answer: 0.22</strong></p></div><div><b>(b)</b> <p>(1−0.7)×0.4 = 0.12.</p><p><strong>Answer: 0.12</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.55×0.4 = 0.22。</p><p><strong>答案：0.22</strong></p></div><div><b>(b)</b> <p>(1−0.7)×0.4 = 0.12。</p><p><strong>答案：0.12</strong></p></div>"
       }
     },
     {
-      "id": "c04-t03-QB-H84",
       "title": {
-        "en": "Independent events and the multiplication law",
-        "zh": "独立事件与乘法法则"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q84 · p. 5 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第84题 · PDF第5页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c04-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>A fair coin is tossed three times. Find the probability that all results agree.</p>",
-        "zh": "<p>公平硬币抛三次，求三次结果完全相同的概率。</p>"
+        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.6 and P(B)=0.4. Find P(Aᶜ∩B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.75 and P(B)=0.4. Find P(A∪B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.6、P(B)=0.4。求 P(Aᶜ∩B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.75、P(B)=0.4。求 P(A∪B)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>HHH and TTT each have probability (1/2)³. Sum = 1/4.</p>",
-        "zh": "<p>HHH 与 TTT 的概率各为 (1/2)³，合计 1/4。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 84,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t03"
+        "en": "<div><b>(a)</b> <p>(1−0.6)×0.4 = 0.16.</p><p><strong>Answer: 0.16</strong></p></div><div><b>(b)</b> <p>1−(1−0.75)×0.6 = 0.85.</p><p><strong>Answer: 0.85</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(1−0.6)×0.4 = 0.16。</p><p><strong>答案：0.16</strong></p></div><div><b>(b)</b> <p>1−(1−0.75)×0.6 = 0.85。</p><p><strong>答案：0.85</strong></p></div>"
       }
     },
     {
-      "id": "c04-t03-QB-H1303",
       "title": {
-        "en": "Independent events and the multiplication law",
-        "zh": "独立事件与乘法法则"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q1303 · p. 78 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第1303题 · PDF第78页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c04-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Show that two events with positive probabilities cannot be both independent and mutually exclusive.</p>",
-        "zh": "<p>证明两个概率均为正的事件不能同时独立且互斥。</p>"
+        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.65 and P(B)=0.4. Find P(A∪B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.8 and P(B)=0.4. Find P(A∩B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.65、P(B)=0.4。求 P(A∪B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.8、P(B)=0.4。求 P(A∩B)。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Mutual exclusion requires P(A ∩ B)=0. Independence requires P(A ∩ B)=P(A)P(B)>0. Contradiction.</p>",
-        "zh": "<p>互斥要求交集概率为0；独立要求交集概率等于两个正概率之积，大于0。矛盾。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 1303,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t03"
-      }
-    },
-    {
-      "id": "c04-t03-QB-H2453",
-      "title": {
-        "en": "Independent events and the multiplication law",
-        "zh": "独立事件与乘法法则"
-      },
-      "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q2453 · p. 148 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第2453题 · PDF第148页 · 题意改写"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Five independent observations are randomly sampled from a continuous population. Find the probability that at least one exceeds its upper quartile.</p>",
-        "zh": "<p>从连续总体中独立随机抽取五个观测值，求至少一个大于总体上四分位数的概率。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Each observation has probability 3/4 of not exceeding Q₃. By independence, the complement has probability (3/4)^5=243/1024. The answer is 781/1024.</p>",
-        "zh": "<p>单个观测值不超过Q₃的概率为3/4。独立性给出补事件概率(3/4)^5=243/1024，因此答案781/1024。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 2453,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t03"
-      }
-    },
-    {
-      "id": "c04-t03-QB-O1",
-      "title": {
-        "en": "Independent events and the multiplication law",
-        "zh": "独立事件与乘法法则"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Independent A,B have P(A)=1/5, P(B)=2/5. Find P(both) and P(at least one).</p>",
-        "zh": "<p>独立事件A、B的概率为1/5、2/5。求两者均发生和至少一个发生的概率。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Product=2/25. Union=1/5+2/5−2/25=13/25.</p>",
-        "zh": "<p>乘法公式得交集2/25；加法公式得并集13/25。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t03"
+        "en": "<div><b>(a)</b> <p>1−(1−0.65)×0.6 = 0.79.</p><p><strong>Answer: 0.79</strong></p></div><div><b>(b)</b> <p>0.8×0.4 = 0.32.</p><p><strong>Answer: 0.32</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−(1−0.65)×0.6 = 0.79。</p><p><strong>答案：0.79</strong></p></div><div><b>(b)</b> <p>0.8×0.4 = 0.32。</p><p><strong>答案：0.32</strong></p></div>"
       }
     }
   ],

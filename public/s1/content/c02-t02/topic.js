@@ -324,133 +324,60 @@ window.MITS_CONTENT["c02-t02"] = {
   ],
   "pastpapers": [
     {
-      "id": "c02-t02-QB-H97",
       "title": {
-        "en": "The mean",
-        "zh": "平均数"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q97 · p. 5 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第97题 · PDF第5页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c02-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t02-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Two groups contain n₁ and n₂ values with means m₁ and m₂. Derive the combined mean.</p>",
-        "zh": "<p>两组数据分别含 n₁、n₂ 个值，平均数为 m₁、m₂。推导合并后的平均数。</p>"
+        "en": "<div><b>(a)</b> <p>Find the mean of 9, 11, 12, 16, 17.</p></div><div><b>(b)</b> <p>Grouped classes 0–10, 10–20, 20–30 have frequencies 12, 4, 6. Estimate the mean.</p></div>",
+        "zh": "<div><b>(a)</b> <p>求 9, 11, 12, 16, 17 的平均数。</p></div><div><b>(b)</b> <p>三组 0–10、10–20、20–30 的频数为 12, 4, 6，估计平均数。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>The group sums are n₁m₁ and n₂m₂. Divide their total by the total count: \\(\\frac{n_1m_1+n_2m_2}{n_1+n_2}\\).</p>",
-        "zh": "<p>两组数据和为 n₁m₁ 与 n₂m₂。总和除以总个数即 \\(\\frac{n_1m_1+n_2m_2}{n_1+n_2}\\)。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 97,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c02-t02"
+        "en": "<div><b>(a)</b> <p>(9 + 11 + 12 + 16 + 17)/5 = 13.</p><p><strong>Answer: 13</strong></p></div><div><b>(b)</b> <p>(5×12 + 15×4 + 25×6)/22 ≈ 12.2727.</p><p><strong>Answer: 12.2727</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(9 + 11 + 12 + 16 + 17)/5 = 13。</p><p><strong>答案：13</strong></p></div><div><b>(b)</b> <p>(5×12 + 15×4 + 25×6)/22 ≈ 12.2727。</p><p><strong>答案：12.2727</strong></p></div>"
       }
     },
     {
-      "id": "c02-t02-QB-H284",
       "title": {
-        "en": "The mean",
-        "zh": "平均数"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q284 · p. 15 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第284题 · PDF第15页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c02-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>A class of 20 has a mean score of 69.3%. A new pupil scores 86%. Find the new mean.</p>",
-        "zh": "<p>20名学生平均成绩为69.3%，新加入一名成绩为86%的学生。求新平均成绩。</p>"
+        "en": "<div><b>(a)</b> <p>Grouped classes 0–10, 10–20, 20–30 have frequencies 10, 4, 6. Estimate the mean.</p></div><div><b>(b)</b> <p>Group A: 21 values, mean 12; group B: 5 values, mean 18. Find the combined mean. Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>三组 0–10、10–20、20–30 的频数为 10, 4, 6，估计平均数。</p></div><div><b>(b)</b> <p>A组 21 个数，均值 12；B组 5 个数，均值 18。求合并均值。 必要时保留6位有效数字。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Original sum=20×69.3=1386. New mean=(1386+86)/21=70.095…%, about 70.1%.</p>",
-        "zh": "<p>原总分为20×69.3=1386。新平均数为1472/21≈70.1%。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 284,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c02-t02"
+        "en": "<div><b>(a)</b> <p>(5×10 + 15×4 + 25×6)/20 = 13.</p><p><strong>Answer: 13</strong></p></div><div><b>(b)</b> <p>(21×12+5×18)/26 ≈ 13.1538.</p><p><strong>Answer: 13.1538</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(5×10 + 15×4 + 25×6)/20 = 13。</p><p><strong>答案：13</strong></p></div><div><b>(b)</b> <p>(21×12+5×18)/26 ≈ 13.1538。</p><p><strong>答案：13.1538</strong></p></div>"
       }
     },
     {
-      "id": "c02-t02-QB-H236",
       "title": {
-        "en": "The mean",
-        "zh": "平均数"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q236 · p. 12 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第236题 · PDF第12页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c02-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>A set of 24 values has mean 4. Adding one value does not change the mean. Determine the added value.</p>",
-        "zh": "<p>24个数据的平均数为4，加入一个数据后平均数不变。求加入的数据。</p>"
+        "en": "<div><b>(a)</b> <p>Group A: 19 values, mean 12; group B: 5 values, mean 18. Find the combined mean.</p></div><div><b>(b)</b> <p>Find the mean of 14, 16, 17, 21, 22.</p></div>",
+        "zh": "<div><b>(a)</b> <p>A组 19 个数，均值 12；B组 5 个数，均值 18。求合并均值。</p></div><div><b>(b)</b> <p>求 14, 16, 17, 21, 22 的平均数。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Original sum=96; new sum=25×4=100. The added value is 4.</p>",
-        "zh": "<p>原总和96，新总和100，因此新数据为4。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 236,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c02-t02"
-      }
-    },
-    {
-      "id": "c02-t02-QB-H539",
-      "title": {
-        "en": "The mean",
-        "zh": "平均数"
-      },
-      "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q539 · p. 32 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第539题 · PDF第32页 · 题意改写"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>The frequency table has mean 4. Find n.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">f</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">17</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">n</td></tr></table>",
-        "zh": "<p>下列频数表平均数为4，求 n。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">x</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">2</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">3</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">f</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">1</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">4</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">17</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">n</td></tr></table>"
-      },
-      "solutionHtml": {
-        "en": "<p>Σf=27+n; Σfx=92+5n. Thus 92+5n=4(27+n), giving n=16.</p>",
-        "zh": "<p>频数和27+n，加权和92+5n。令92+5n=4(27+n)，得n=16。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 539,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c02-t02"
-      }
-    },
-    {
-      "id": "c02-t02-QB-O1",
-      "title": {
-        "en": "The mean",
-        "zh": "平均数"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Find the mean of 2, 3, 3, 5, 6, 8, 10.</p>",
-        "zh": "<p>求数据 2, 3, 3, 5, 6, 8, 10 的平均数。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Sum=37, count=7. Mean=37/7≈5.28571.</p>",
-        "zh": "<p>总和37，个数7，平均数=37/7≈5.28571。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c02-t02"
+        "en": "<div><b>(a)</b> <p>(19×12+5×18)/24 = 13.25.</p><p><strong>Answer: 13.25</strong></p></div><div><b>(b)</b> <p>(14 + 16 + 17 + 21 + 22)/5 = 18.</p><p><strong>Answer: 18</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(19×12+5×18)/24 = 13.25。</p><p><strong>答案：13.25</strong></p></div><div><b>(b)</b> <p>(14 + 16 + 17 + 21 + 22)/5 = 18。</p><p><strong>答案：18</strong></p></div>"
       }
     }
   ],

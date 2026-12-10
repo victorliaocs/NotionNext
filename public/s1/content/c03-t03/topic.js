@@ -324,133 +324,60 @@ window.MITS_CONTENT["c03-t03"] = {
   ],
   "pastpapers": [
     {
-      "id": "c03-t03-QB-H20",
       "title": {
-        "en": "Variance and standard deviation",
-        "zh": "方差与标准差"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q20 · p. 2 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第20题 · PDF第2页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c03-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Measurements are in m/s. Give the units of the mean, IQR, variance and standard deviation.</p>",
-        "zh": "<p>测量数据单位为 m/s。写出平均数、四分位距、方差和标准差的单位。</p>"
+        "en": "<div><b>(a)</b> <p>Data 9, 11, 13, 22. Using divisor n, find the variance.</p></div><div><b>(b)</b> <p>Data 12, 14, 16, 28. Using divisor n, find the standard deviation. Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>数据 9, 11, 13, 22，使用分母 n，求 方差。</p></div><div><b>(b)</b> <p>数据 12, 14, 16, 28，使用分母 n，求 标准差。 必要时保留6位有效数字。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>The mean, IQR and standard deviation retain the original unit m/s. Variance squares the unit: m²/s².</p>",
-        "zh": "<p>平均数、四分位距和标准差均保留原单位 m/s；方差为单位平方 m²/s²。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 20,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c03-t03"
+        "en": "<div><b>(a)</b> <p>(81+121+169+484)/4 − 13.75² = 24.6875.</p><p><strong>Answer: 24.6875</strong></p></div><div><b>(b)</b> <p>√38.75 ≈ 6.22495.</p><p><strong>Answer: 6.22495</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(81+121+169+484)/4 − 13.75² = 24.6875。</p><p><strong>答案：24.6875</strong></p></div><div><b>(b)</b> <p>√38.75 ≈ 6.22495。</p><p><strong>答案：6.22495</strong></p></div>"
       }
     },
     {
-      "id": "c03-t03-QB-H656",
       "title": {
-        "en": "Variance and standard deviation",
-        "zh": "方差与标准差"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q656 · p. 38 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第656题 · PDF第38页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c03-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t03-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>A sample has n=25, Σx=327 and Σx²=5229. Find its mean and population-form standard deviation (divide by n).</p>",
-        "zh": "<p>样本 n=25，Σx=327，Σx²=5229。求平均数和以 n 为分母的标准差。</p>"
+        "en": "<div><b>(a)</b> <p>Data 10, 12, 14, 24. Using divisor n, find the standard deviation. Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>Data 13, 15, 17, 30. Using divisor n, find the variance after multiplying every value by 3. Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>数据 10, 12, 14, 24，使用分母 n，求 标准差。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>数据 13, 15, 17, 30，使用分母 n，求 每个值乘3后的方差。 必要时保留6位有效数字。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Mean=327/25=13.08. Variance=5229/25−(327/25)²=38.0736; SD=6.17038.</p>",
-        "zh": "<p>平均数13.08，方差5229/25−13.08²=38.0736，标准差=6.17038。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 656,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c03-t03"
+        "en": "<div><b>(a)</b> <p>√29 ≈ 5.38516.</p><p><strong>Answer: 5.38516</strong></p></div><div><b>(b)</b> <p>3² × 44.1875 ≈ 397.688.</p><p><strong>Answer: 397.688</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>√29 ≈ 5.38516。</p><p><strong>答案：5.38516</strong></p></div><div><b>(b)</b> <p>3² × 44.1875 ≈ 397.688。</p><p><strong>答案：397.688</strong></p></div>"
       }
     },
     {
-      "id": "c03-t03-QB-H78",
       "title": {
-        "en": "Variance and standard deviation",
-        "zh": "方差与标准差"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q78 · p. 4 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第78题 · PDF第4页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c03-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t03-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Data are transformed by yᵢ=axᵢ+b. Express the new mean and variance using the old mean and variance.</p>",
-        "zh": "<p>数据经 yᵢ=axᵢ+b 变换，利用原平均数和方差表示新的平均数和方差。</p>"
+        "en": "<div><b>(a)</b> <p>Data 11, 13, 15, 26. Using divisor n, find the variance after multiplying every value by 3. Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>Data 14, 16, 18, 32. Using divisor n, find the variance.</p></div>",
+        "zh": "<div><b>(a)</b> <p>数据 11, 13, 15, 26，使用分母 n，求 每个值乘3后的方差。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>数据 14, 16, 18, 32，使用分母 n，求 方差。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Linearity gives \\(\\bar y=a\\bar x+b\\). Since \\(y_i-\\bar y=a(x_i-\\bar x)\\), squaring and averaging gives \\(s_y^2=a^2s_x^2\\).</p>",
-        "zh": "<p>由线性性质 \\(\\bar y=a\\bar x+b\\)。离均差乘以a，平方并取平均，得 \\(s_y^2=a^2s_x^2\\)。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 78,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c03-t03"
-      }
-    },
-    {
-      "id": "c03-t03-QB-O1",
-      "title": {
-        "en": "Variance and standard deviation",
-        "zh": "方差与标准差"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>Find the variance and standard deviation of 2, 3, 3, 5, 6, 8, 10, using divisor n.</p>",
-        "zh": "<p>求数据 2, 3, 3, 5, 6, 8, 10 的方差与标准差，以数据个数为分母。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Σx=37, Σx²=247. \\(\\sigma^2=\\frac{\\sum x^2}{N}-\\bar x^2\\)=7.34694; SD=√7.34694≈2.71052.</p>",
-        "zh": "<p>Σx=37，Σx²=247。平方均值减均值平方得方差7.34694，标准差约2.71052。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t03"
-      }
-    },
-    {
-      "id": "c03-t03-QB-O2",
-      "title": {
-        "en": "Variance and standard deviation",
-        "zh": "方差与标准差"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>Find the variance and standard deviation of 3, 4, 4, 6, 7, 9, 11, using divisor n.</p>",
-        "zh": "<p>求数据 3, 4, 4, 6, 7, 9, 11 的方差与标准差，以数据个数为分母。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Σx=44, Σx²=328. \\(\\sigma^2=\\frac{\\sum x^2}{N}-\\bar x^2\\)=7.34694; SD=√7.34694≈2.71052.</p>",
-        "zh": "<p>Σx=44，Σx²=328。平方均值减均值平方得方差7.34694，标准差约2.71052。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t03"
+        "en": "<div><b>(a)</b> <p>3² × 33.6875 ≈ 303.188.</p><p><strong>Answer: 303.188</strong></p></div><div><b>(b)</b> <p>(196+256+324+1024)/4 − 20² = 50.</p><p><strong>Answer: 50</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>3² × 33.6875 ≈ 303.188。</p><p><strong>答案：303.188</strong></p></div><div><b>(b)</b> <p>(196+256+324+1024)/4 − 20² = 50。</p><p><strong>答案：50</strong></p></div>"
       }
     }
   ],

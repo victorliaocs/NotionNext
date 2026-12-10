@@ -324,133 +324,60 @@ window.MITS_CONTENT["c03-t01"] = {
   ],
   "pastpapers": [
     {
-      "id": "c03-t01-QB-O1",
       "title": {
-        "en": "The range",
-        "zh": "极差"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c03-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Find and compare the ranges of A: 2, 3, 3, 5, 6, 8, 10 and B: 1, 3, 4, 5, 7, 8, 11.</p>",
-        "zh": "<p>求并比较 A: 2, 3, 3, 5, 6, 8, 10 和 B: 1, 3, 4, 5, 7, 8, 11 的极差。</p>"
+        "en": "<div><b>(a)</b> <p>Data: 2, 6, 8, 11, 22. Find the range.</p></div><div><b>(b)</b> <p>Data: 2, 6, 8, 11, 25. Add 7 to each value. Find the new range.</p></div>",
+        "zh": "<div><b>(a)</b> <p>数据 2, 6, 8, 11, 22，求极差。</p></div><div><b>(b)</b> <p>数据 2, 6, 8, 11, 25，每项加7，求新极差。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Range = maximum − minimum. A: 10−2=8; B: 11−1=10. B has the larger range.</p>",
-        "zh": "<p>极差=最大值−最小值。A为8，B为10，B极差较大。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t01"
+        "en": "<div><b>(a)</b> <p>22 − 2 = 20.</p><p><strong>Answer: 20</strong></p></div><div><b>(b)</b> <p>32 − 9 = 23.</p><p><strong>Answer: 23</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>22 − 2 = 20。</p><p><strong>答案：20</strong></p></div><div><b>(b)</b> <p>32 − 9 = 23。</p><p><strong>答案：23</strong></p></div>"
       }
     },
     {
-      "id": "c03-t01-QB-O2",
       "title": {
-        "en": "The range",
-        "zh": "极差"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c03-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Find and compare the ranges of A: 3, 4, 4, 6, 7, 9, 11 and B: 2, 4, 5, 6, 8, 9, 12.</p>",
-        "zh": "<p>求并比较 A: 3, 4, 4, 6, 7, 9, 11 和 B: 2, 4, 5, 6, 8, 9, 12 的极差。</p>"
+        "en": "<div><b>(a)</b> <p>Data: 2, 6, 8, 11, 23. Add 7 to each value. Find the new range.</p></div><div><b>(b)</b> <p>Data: 2, 6, 8, 11, 26. Double each value. Find the new range.</p></div>",
+        "zh": "<div><b>(a)</b> <p>数据 2, 6, 8, 11, 23，每项加7，求新极差。</p></div><div><b>(b)</b> <p>数据 2, 6, 8, 11, 26，每项乘2，求新极差。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Range = maximum − minimum. A: 11−3=8; B: 12−2=10. B has the larger range.</p>",
-        "zh": "<p>极差=最大值−最小值。A为8，B为10，B极差较大。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t01"
+        "en": "<div><b>(a)</b> <p>30 − 9 = 21.</p><p><strong>Answer: 21</strong></p></div><div><b>(b)</b> <p>52 − 4 = 48.</p><p><strong>Answer: 48</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>30 − 9 = 21。</p><p><strong>答案：21</strong></p></div><div><b>(b)</b> <p>52 − 4 = 48。</p><p><strong>答案：48</strong></p></div>"
       }
     },
     {
-      "id": "c03-t01-QB-O3",
       "title": {
-        "en": "The range",
-        "zh": "极差"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c03-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Find and compare the ranges of A: 4, 5, 5, 7, 8, 10, 12 and B: 3, 5, 6, 7, 9, 10, 13.</p>",
-        "zh": "<p>求并比较 A: 4, 5, 5, 7, 8, 10, 12 和 B: 3, 5, 6, 7, 9, 10, 13 的极差。</p>"
+        "en": "<div><b>(a)</b> <p>Data: 2, 6, 8, 11, 24. Double each value. Find the new range.</p></div><div><b>(b)</b> <p>Data: 2, 6, 8, 11, 27. Find the range.</p></div>",
+        "zh": "<div><b>(a)</b> <p>数据 2, 6, 8, 11, 24，每项乘2，求新极差。</p></div><div><b>(b)</b> <p>数据 2, 6, 8, 11, 27，求极差。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Range = maximum − minimum. A: 12−4=8; B: 13−3=10. B has the larger range.</p>",
-        "zh": "<p>极差=最大值−最小值。A为8，B为10，B极差较大。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t01"
-      }
-    },
-    {
-      "id": "c03-t01-QB-O4",
-      "title": {
-        "en": "The range",
-        "zh": "极差"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Find and compare the ranges of A: 5, 6, 6, 8, 9, 11, 13 and B: 4, 6, 7, 8, 10, 11, 14.</p>",
-        "zh": "<p>求并比较 A: 5, 6, 6, 8, 9, 11, 13 和 B: 4, 6, 7, 8, 10, 11, 14 的极差。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Range = maximum − minimum. A: 13−5=8; B: 14−4=10. B has the larger range.</p>",
-        "zh": "<p>极差=最大值−最小值。A为8，B为10，B极差较大。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t01"
-      }
-    },
-    {
-      "id": "c03-t01-QB-O5",
-      "title": {
-        "en": "The range",
-        "zh": "极差"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Find and compare the ranges of A: 6, 7, 7, 9, 10, 12, 14 and B: 5, 7, 8, 9, 11, 12, 15.</p>",
-        "zh": "<p>求并比较 A: 6, 7, 7, 9, 10, 12, 14 和 B: 5, 7, 8, 9, 11, 12, 15 的极差。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Range = maximum − minimum. A: 14−6=8; B: 15−5=10. B has the larger range.</p>",
-        "zh": "<p>极差=最大值−最小值。A为8，B为10，B极差较大。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c03-t01"
+        "en": "<div><b>(a)</b> <p>48 − 4 = 44.</p><p><strong>Answer: 44</strong></p></div><div><b>(b)</b> <p>27 − 2 = 25.</p><p><strong>Answer: 25</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>48 − 4 = 44。</p><p><strong>答案：44</strong></p></div><div><b>(b)</b> <p>27 − 2 = 25。</p><p><strong>答案：25</strong></p></div>"
       }
     }
   ],

@@ -348,133 +348,60 @@ window.MITS_CONTENT["c02-t01"] = {
   ],
   "pastpapers": [
     {
-      "id": "c02-t01-QB-H1430",
       "title": {
-        "en": "The mode and the modal class",
-        "zh": "众数与众数组"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q1430 · p. 84 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第1430题 · PDF第84页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c02-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Give a bimodal dataset in which the median is one of the modes.</p>",
-        "zh": "<p>给出一组双众数数据，使中位数等于其中一个众数。</p>"
+        "en": "<div><b>(a)</b> <p>Find the mode of 9, 10, 10, 10, 12, 14.</p></div><div><b>(b)</b> <p>Classes 0–5, 5–10, 10–15 have frequencies 5, 22, 8. Identify the modal class (equal widths).</p></div>",
+        "zh": "<div><b>(a)</b> <p>求 9, 10, 10, 10, 12, 14 的众数。</p></div><div><b>(b)</b> <p>各组 0–5, 5–10, 10–15 的频数为 5, 22, 8。找出众数组（等组距）。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>For 1,1,2,2,3, the modes are 1 and 2 and the median is 2. This is a counterexample.</p>",
-        "zh": "<p>取1,1,2,2,3，众数为1和2，中位数为2，满足要求。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 1430,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c02-t01"
+        "en": "<div><b>(a)</b> <p>The most frequent value is 10 / 出现次数最多的值 = 10.</p><p><strong>Answer: 10</strong></p></div><div><b>(b)</b> <p>Frequencies: 5, 22, 8; choose 5–10.</p><p><strong>Answer: 5–10</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>The most frequent value is 10 / 出现次数最多的值 = 10。</p><p><strong>答案：10</strong></p></div><div><b>(b)</b> <p>频数：5, 22, 8，选择 5–10。</p><p><strong>答案：5–10</strong></p></div>"
       }
     },
     {
-      "id": "c02-t01-QB-O1",
       "title": {
-        "en": "The mode and the modal class",
-        "zh": "众数与众数组"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c02-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Find the mode of 2, 3, 3, 5, 6, 8, 10 and explain its meaning.</p>",
-        "zh": "<p>求数据 2, 3, 3, 5, 6, 8, 10 的众数并解释。</p>"
+        "en": "<div><b>(a)</b> <p>Classes 0–5, 5–10, 10–15 have frequencies 3, 20, 8. Identify the modal class (equal widths).</p></div><div><b>(b)</b> <p>Classes 0–5, 5–25, 25–30 have frequencies 6, 23, 8. Identify the class with greatest frequency density.</p></div>",
+        "zh": "<div><b>(a)</b> <p>各组 0–5, 5–10, 10–15 的频数为 3, 20, 8。找出众数组（等组距）。</p></div><div><b>(b)</b> <p>各组 0–5, 5–25, 25–30 的频数为 6, 23, 8。找出频数密度最大的组。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>3 occurs twice while all others occur once. Mode=3.</p>",
-        "zh": "<p>3出现两次，其余仅一次，众数为3。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c02-t01"
+        "en": "<div><b>(a)</b> <p>Frequencies: 3, 20, 8; choose 5–10.</p><p><strong>Answer: 5–10</strong></p></div><div><b>(b)</b> <p>Densities: 1.2, 1.15, 1.6; choose 25–30.</p><p><strong>Answer: 25–30</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>频数：3, 20, 8，选择 5–10。</p><p><strong>答案：5–10</strong></p></div><div><b>(b)</b> <p>频数密度：1.2, 1.15, 1.6，选择 25–30。</p><p><strong>答案：25–30</strong></p></div>"
       }
     },
     {
-      "id": "c02-t01-QB-O2",
       "title": {
-        "en": "The mode and the modal class",
-        "zh": "众数与众数组"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c02-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Find the mode of 3, 4, 4, 6, 7, 9, 11 and explain its meaning.</p>",
-        "zh": "<p>求数据 3, 4, 4, 6, 7, 9, 11 的众数并解释。</p>"
+        "en": "<div><b>(a)</b> <p>Classes 0–5, 5–25, 25–30 have frequencies 4, 21, 8. Identify the class with greatest frequency density.</p></div><div><b>(b)</b> <p>Find the mode of 14, 15, 15, 15, 17, 19.</p></div>",
+        "zh": "<div><b>(a)</b> <p>各组 0–5, 5–25, 25–30 的频数为 4, 21, 8。找出频数密度最大的组。</p></div><div><b>(b)</b> <p>求 14, 15, 15, 15, 17, 19 的众数。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>4 occurs twice while all others occur once. Mode=4.</p>",
-        "zh": "<p>4出现两次，其余仅一次，众数为4。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c02-t01"
-      }
-    },
-    {
-      "id": "c02-t01-QB-O3",
-      "title": {
-        "en": "The mode and the modal class",
-        "zh": "众数与众数组"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Find the mode of 4, 5, 5, 7, 8, 10, 12 and explain its meaning.</p>",
-        "zh": "<p>求数据 4, 5, 5, 7, 8, 10, 12 的众数并解释。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>5 occurs twice while all others occur once. Mode=5.</p>",
-        "zh": "<p>5出现两次，其余仅一次，众数为5。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c02-t01"
-      }
-    },
-    {
-      "id": "c02-t01-QB-O4",
-      "title": {
-        "en": "The mode and the modal class",
-        "zh": "众数与众数组"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Find the mode of 5, 6, 6, 8, 9, 11, 13 and explain its meaning.</p>",
-        "zh": "<p>求数据 5, 6, 6, 8, 9, 11, 13 的众数并解释。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>6 occurs twice while all others occur once. Mode=6.</p>",
-        "zh": "<p>6出现两次，其余仅一次，众数为6。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c02-t01"
+        "en": "<div><b>(a)</b> <p>Densities: 0.8, 1.05, 1.6; choose 25–30.</p><p><strong>Answer: 25–30</strong></p></div><div><b>(b)</b> <p>The most frequent value is 15 / 出现次数最多的值 = 15.</p><p><strong>Answer: 15</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>频数密度：0.8, 1.05, 1.6，选择 25–30。</p><p><strong>答案：25–30</strong></p></div><div><b>(b)</b> <p>The most frequent value is 15 / 出现次数最多的值 = 15。</p><p><strong>答案：15</strong></p></div>"
       }
     }
   ],

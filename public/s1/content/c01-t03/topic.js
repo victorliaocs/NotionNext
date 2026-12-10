@@ -324,133 +324,60 @@ window.MITS_CONTENT["c01-t03"] = {
   ],
   "pastpapers": [
     {
-      "id": "c01-t03-QB-H1904",
       "title": {
-        "en": "Representation of continuous data: histograms",
-        "zh": "连续数据的表示：直方图"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q1904 · p. 114 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第1904题 · PDF第114页 · 题意改写"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Why might a histogram use narrower classes near the centre of a distribution and wider classes in its tails?</p>",
-        "zh": "<p>为什么直方图可能在分布中央使用较窄组距，而在两端使用较宽组距？</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Narrow classes can reveal detail where observations are abundant. Wider tail classes can reduce sparse or empty bins. With unequal widths the heights must be frequency densities, not frequencies.</p>",
-        "zh": "<p>数据密集处用窄组距可显示细节；尾部用宽组距可减少稀疏或空组。组距不同时柱高必须为频数密度。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 1904,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c01-t03"
-      }
-    },
-    {
-      "id": "c01-t03-QB-O1",
-      "title": {
-        "en": "Representation of continuous data: histograms",
-        "zh": "连续数据的表示：直方图"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c01-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Calculate the frequency densities and draw a histogram.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">10</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">30</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15</td></tr></table>",
-        "zh": "<p>计算频数密度并绘制直方图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">10</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">30</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>Class widths: 5, 17, 15; frequencies: 45, 34, 45. Find the first frequency density.</p></div><div><b>(b)</b> <p>A histogram bar has width 20 and frequency density 2.0. Find its frequency.</p></div>",
+        "zh": "<div><b>(a)</b> <p>组距：5, 17, 15；频数：45, 34, 45。求第一组频数密度。</p></div><div><b>(b)</b> <p>直方图某柱组距 20，频数密度 2.0，求频数。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Density = frequency ÷ class width. Densities are 2, 3, 1; bar area equals frequency.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.67</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.3</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.7</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">3.4</text><rect x=\"50.00\" y=\"89.69\" width=\"48.33\" height=\"86.31\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"132.85\" width=\"145.00\" height=\"43.15\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>",
-        "zh": "<p>频数密度=频数÷组距，依次为2, 3, 1；柱面积等于频数。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.67</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.3</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.7</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">3.4</text><rect x=\"50.00\" y=\"89.69\" width=\"48.33\" height=\"86.31\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"132.85\" width=\"145.00\" height=\"43.15\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t03"
+        "en": "<div><b>(a)</b> <p>45/5 = 9.</p><p><strong>Answer: 9</strong></p></div><div><b>(b)</b> <p>20 × 2.0 = 40.</p><p><strong>Answer: 40</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>45/5 = 9。</p><p><strong>答案：9</strong></p></div><div><b>(b)</b> <p>20 × 2.0 = 40。</p><p><strong>答案：40</strong></p></div>"
       }
     },
     {
-      "id": "c01-t03-QB-O2",
       "title": {
-        "en": "Representation of continuous data: histograms",
-        "zh": "连续数据的表示：直方图"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c01-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t03-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Calculate the frequency densities and draw a histogram.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">40</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">30</td></tr></table>",
-        "zh": "<p>计算频数密度并绘制直方图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">40</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">30</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>A histogram bar has width 18 and frequency density 2.0. Find its frequency.</p></div><div><b>(b)</b> <p>Class widths: 5, 21, 15; frequencies: 65, 42, 45. Find the total frequency.</p></div>",
+        "zh": "<div><b>(a)</b> <p>直方图某柱组距 18，频数密度 2.0，求频数。</p></div><div><b>(b)</b> <p>组距：5, 21, 15；频数：65, 42, 45。求总频数。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Density = frequency ÷ class width. Densities are 3, 4, 2; bar area equals frequency.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.9</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.8</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.7</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">3.6</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">4.5</text><rect x=\"50.00\" y=\"78.90\" width=\"48.33\" height=\"97.10\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"111.27\" width=\"145.00\" height=\"64.73\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>",
-        "zh": "<p>频数密度=频数÷组距，依次为3, 4, 2；柱面积等于频数。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0.9</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.8</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.7</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">3.6</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">4.5</text><rect x=\"50.00\" y=\"78.90\" width=\"48.33\" height=\"97.10\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"111.27\" width=\"145.00\" height=\"64.73\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t03"
+        "en": "<div><b>(a)</b> <p>18 × 2.0 = 36.</p><p><strong>Answer: 36</strong></p></div><div><b>(b)</b> <p>65 + 42 + 45 = 152.</p><p><strong>Answer: 152</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>18 × 2.0 = 36。</p><p><strong>答案：36</strong></p></div><div><b>(b)</b> <p>65 + 42 + 45 = 152。</p><p><strong>答案：152</strong></p></div>"
       }
     },
     {
-      "id": "c01-t03-QB-O3",
       "title": {
-        "en": "Representation of continuous data: histograms",
-        "zh": "连续数据的表示：直方图"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c01-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t03-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Calculate the frequency densities and draw a histogram.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">20</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">50</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">45</td></tr></table>",
-        "zh": "<p>计算频数密度并绘制直方图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">20</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">50</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">45</td></tr></table>"
+        "en": "<div><b>(a)</b> <p>Class widths: 5, 19, 15; frequencies: 55, 38, 45. Find the total frequency.</p></div><div><b>(b)</b> <p>Class widths: 5, 22, 15; frequencies: 70, 44, 45. Find the first frequency density.</p></div>",
+        "zh": "<div><b>(a)</b> <p>组距：5, 19, 15；频数：55, 38, 45。求总频数。</p></div><div><b>(b)</b> <p>组距：5, 22, 15；频数：70, 44, 45。求第一组频数密度。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Density = frequency ÷ class width. Densities are 4, 5, 3; bar area equals frequency.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.1</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.2</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">3.4</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">4.5</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">5.6</text><rect x=\"50.00\" y=\"72.43\" width=\"48.33\" height=\"103.57\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"98.32\" width=\"145.00\" height=\"77.68\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>",
-        "zh": "<p>频数密度=频数÷组距，依次为4, 5, 3；柱面积等于频数。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.1</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.2</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">3.4</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">4.5</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">5.6</text><rect x=\"50.00\" y=\"72.43\" width=\"48.33\" height=\"103.57\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"98.32\" width=\"145.00\" height=\"77.68\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t03"
-      }
-    },
-    {
-      "id": "c01-t03-QB-O4",
-      "title": {
-        "en": "Representation of continuous data: histograms",
-        "zh": "连续数据的表示：直方图"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 4,
-      "questionHtml": {
-        "en": "<p>Calculate the frequency densities and draw a histogram.</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">25</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">60</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">60</td></tr></table>",
-        "zh": "<p>计算频数密度并绘制直方图。</p><table style=\"border-collapse:collapse;max-width:100%;text-align:center\"><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Class / 组距</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">Frequency / 频数</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">25</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">60</td></tr><tr><td style=\"border:1px solid #aab8ca;padding:6px 10px\">15 ≤ x &lt; 30</td><td style=\"border:1px solid #aab8ca;padding:6px 10px\">60</td></tr></table>"
-      },
-      "solutionHtml": {
-        "en": "<p>Density = frequency ÷ class width. Densities are 5, 6, 4; bar area equals frequency.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.3</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.7</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">4</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">5.4</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">6.7</text><rect x=\"50.00\" y=\"68.11\" width=\"48.33\" height=\"107.89\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"89.69\" width=\"145.00\" height=\"86.31\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>",
-        "zh": "<p>频数密度=频数÷组距，依次为5, 6, 4；柱面积等于频数。</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 224\" style=\"width:100%;max-width:500px;background:white;color:#17283b\" role=\"img\" aria-label=\"Frequency density / 频数密度\"><path d=\"M50 20V176H340\" fill=\"none\" stroke=\"#26374b\"/><path d=\"M50 176.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"180.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">0</text><path d=\"M50 147.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"151.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">1.3</text><path d=\"M50 118.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"122.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">2.7</text><path d=\"M50 89.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"93.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">4</text><path d=\"M50 60.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"64.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">5.4</text><path d=\"M50 31.00H340\" stroke=\"#d9e1ea\"/><text x=\"45\" y=\"35.00\" text-anchor=\"end\" font-size=\"10\" fill=\"#24374d\">6.7</text><rect x=\"50.00\" y=\"68.11\" width=\"48.33\" height=\"107.89\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"98.33\" y=\"46.54\" width=\"96.67\" height=\"129.46\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><rect x=\"195.00\" y=\"89.69\" width=\"145.00\" height=\"86.31\" fill=\"#6fa6d8\" stroke=\"#234e79\"/><text x=\"50.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">0</text><text x=\"98.33\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">5</text><text x=\"195.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">15</text><text x=\"340.00\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" fill=\"#24374d\">30</text><text x=\"195\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">x</text><text x=\"10\" y=\"104\" transform=\"rotate(-90 10 104)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#24374d\">Frequency density / 频数密度</text></svg>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c01-t03"
+        "en": "<div><b>(a)</b> <p>55 + 38 + 45 = 138.</p><p><strong>Answer: 138</strong></p></div><div><b>(b)</b> <p>70/5 = 14.</p><p><strong>Answer: 14</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>55 + 38 + 45 = 138。</p><p><strong>答案：138</strong></p></div><div><b>(b)</b> <p>70/5 = 14。</p><p><strong>答案：14</strong></p></div>"
       }
     }
   ],

@@ -324,133 +324,60 @@ window.MITS_CONTENT["c05-t01"] = {
   ],
   "pastpapers": [
     {
-      "id": "c05-t01-QB-O1",
       "title": {
-        "en": "The factorial function",
-        "zh": "阶乘函数"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c05-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Simplify 6!/4! and find its numerical value.</p>",
-        "zh": "<p>化简 6!/4! 并求值。</p>"
+        "en": "<div><b>(a)</b> <p>Evaluate 11!.</p></div><div><b>(b)</b> <p>Simplify 14!/(12)!.</p></div>",
+        "zh": "<div><b>(a)</b> <p>计算 11!。</p></div><div><b>(b)</b> <p>化简 14!/(12)!。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Cancel (4)!: 6×5=30.</p>",
-        "zh": "<p>约去 (4)! 得 6×5=30。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t01"
+        "en": "<div><b>(a)</b> <p>11×10×…×1 = 39916800.</p><p><strong>Answer: 39916800</strong></p></div><div><b>(b)</b> <p>14×13 = 182.</p><p><strong>Answer: 182</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>11×10×…×1 = 39916800。</p><p><strong>答案：39916800</strong></p></div><div><b>(b)</b> <p>14×13 = 182。</p><p><strong>答案：182</strong></p></div>"
       }
     },
     {
-      "id": "c05-t01-QB-O2",
       "title": {
-        "en": "The factorial function",
-        "zh": "阶乘函数"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c05-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Simplify 7!/5! and find its numerical value.</p>",
-        "zh": "<p>化简 7!/5! 并求值。</p>"
+        "en": "<div><b>(a)</b> <p>Simplify 12!/(10)!.</p></div><div><b>(b)</b> <p>How many arrangements are there of 14 distinct objects in a row?</p></div>",
+        "zh": "<div><b>(a)</b> <p>化简 12!/(10)!。</p></div><div><b>(b)</b> <p>14 个互异物体排成一行有多少种排列？</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Cancel (5)!: 7×6=42.</p>",
-        "zh": "<p>约去 (5)! 得 7×6=42。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t01"
+        "en": "<div><b>(a)</b> <p>12×11 = 132.</p><p><strong>Answer: 132</strong></p></div><div><b>(b)</b> <p>14! = 87178291200.</p><p><strong>Answer: 87178291200</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>12×11 = 132。</p><p><strong>答案：132</strong></p></div><div><b>(b)</b> <p>14! = 87178291200。</p><p><strong>答案：87178291200</strong></p></div>"
       }
     },
     {
-      "id": "c05-t01-QB-O3",
       "title": {
-        "en": "The factorial function",
-        "zh": "阶乘函数"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c05-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>Simplify 8!/6! and find its numerical value.</p>",
-        "zh": "<p>化简 8!/6! 并求值。</p>"
+        "en": "<div><b>(a)</b> <p>How many arrangements are there of 12 distinct objects in a row?</p></div><div><b>(b)</b> <p>Evaluate 16!.</p></div>",
+        "zh": "<div><b>(a)</b> <p>12 个互异物体排成一行有多少种排列？</p></div><div><b>(b)</b> <p>计算 16!。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>Cancel (6)!: 8×7=56.</p>",
-        "zh": "<p>约去 (6)! 得 8×7=56。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t01"
-      }
-    },
-    {
-      "id": "c05-t01-QB-O4",
-      "title": {
-        "en": "The factorial function",
-        "zh": "阶乘函数"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Simplify 9!/7! and find its numerical value.</p>",
-        "zh": "<p>化简 9!/7! 并求值。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Cancel (7)!: 9×8=72.</p>",
-        "zh": "<p>约去 (7)! 得 9×8=72。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t01"
-      }
-    },
-    {
-      "id": "c05-t01-QB-O5",
-      "title": {
-        "en": "The factorial function",
-        "zh": "阶乘函数"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>Simplify 10!/8! and find its numerical value.</p>",
-        "zh": "<p>化简 10!/8! 并求值。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>Cancel (8)!: 10×9=90.</p>",
-        "zh": "<p>约去 (8)! 得 10×9=90。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c05-t01"
+        "en": "<div><b>(a)</b> <p>12! = 479001600.</p><p><strong>Answer: 479001600</strong></p></div><div><b>(b)</b> <p>16×15×…×1 = 20922789888000.</p><p><strong>Answer: 20922789888000</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>12! = 479001600。</p><p><strong>答案：479001600</strong></p></div><div><b>(b)</b> <p>16×15×…×1 = 20922789888000。</p><p><strong>答案：20922789888000</strong></p></div>"
       }
     }
   ],

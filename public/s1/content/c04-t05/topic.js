@@ -324,133 +324,60 @@ window.MITS_CONTENT["c04-t05"] = {
   ],
   "pastpapers": [
     {
-      "id": "c04-t05-QB-H126",
       "title": {
-        "en": "Dependent events and conditional probability",
-        "zh": "相依事件与条件概率"
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
       },
       "source": {
-        "en": "Giles Hayter · Five Thousand Questions · Q126 · p. 7 · adapted wording",
-        "zh": "Giles Hayter · 5000题题库 · 第126题 · PDF第7页 · 题意改写"
+        "en": "Original Math1234567 exam-style practice · c04-t05-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t05-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<p>Four cards are drawn from a standard 52-card deck. Compare the probability that all four have the same rank with and without replacement.</p>",
-        "zh": "<p>从标准52张扑克牌抽四张。比较有放回及无放回时四张点数相同的概率。</p>"
+        "en": "<div><b>(a)</b> <p>A bag contains 11 red and 5 blue balls. Two are drawn without replacement. Find P(both red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag contains 14 red and 5 blue balls. Two are drawn without replacement. Find P(exactly one red). Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>袋中红球 11 个、蓝球 5 个，不放回抽两次。求 P(均红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 14 个、蓝球 5 个，不放回抽两次。求 P(恰一红)。 必要时保留6位有效数字。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>With replacement, after the first card the probability is (4/52)³. Without replacement it is (3/51)(2/50)(1/49). Every factor in the first product is larger, so replacement gives the higher probability.</p>",
-        "zh": "<p>有放回：首张后概率为 (4/52)³；无放回：(3/51)(2/50)(1/49)。前者各因子均较大，因此有放回概率更高。</p>"
-      },
-      "bankMeta": {
-        "sourceId": 126,
-        "origin": "source_adaptation",
-        "review": "curated_needs_review",
-        "topic": "c04-t05"
+        "en": "<div><b>(a)</b> <p>11/16×10/15 ≈ 0.458333.</p><p><strong>Answer: 0.458333</strong></p></div><div><b>(b)</b> <p>2×14/19×5/18 ≈ 0.409357.</p><p><strong>Answer: 0.409357</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>11/16×10/15 ≈ 0.458333。</p><p><strong>答案：0.458333</strong></p></div><div><b>(b)</b> <p>2×14/19×5/18 ≈ 0.409357。</p><p><strong>答案：0.409357</strong></p></div>"
       }
     },
     {
-      "id": "c04-t05-QB-O1",
       "title": {
-        "en": "Dependent events and conditional probability",
-        "zh": "相依事件与条件概率"
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c04-t05-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t05-P2 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>A bag contains 5 red and 5 blue counters. Draw two without replacement. Find the probability of one of each colour.</p>",
-        "zh": "<p>袋内5红5蓝个球，无放回抽两个，求恰好一红一蓝的概率。</p>"
+        "en": "<div><b>(a)</b> <p>A bag contains 12 red and 5 blue balls. Two are drawn without replacement. Find P(exactly one red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag contains 15 red and 5 blue balls. Two are drawn without replacement. Find P(at least one red). Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>袋中红球 12 个、蓝球 5 个，不放回抽两次。求 P(恰一红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 15 个、蓝球 5 个，不放回抽两次。求 P(至少一红)。 必要时保留6位有效数字。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>RB and BR are disjoint: 2×5/10×5/9=5/9.</p>",
-        "zh": "<p>红蓝、蓝红互斥，概率和=2×5/10×5/9=5/9。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t05"
+        "en": "<div><b>(a)</b> <p>2×12/17×5/16 ≈ 0.441176.</p><p><strong>Answer: 0.441176</strong></p></div><div><b>(b)</b> <p>1−5/20×4/19 ≈ 0.947368.</p><p><strong>Answer: 0.947368</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>2×12/17×5/16 ≈ 0.441176。</p><p><strong>答案：0.441176</strong></p></div><div><b>(b)</b> <p>1−5/20×4/19 ≈ 0.947368。</p><p><strong>答案：0.947368</strong></p></div>"
       }
     },
     {
-      "id": "c04-t05-QB-O2",
       "title": {
-        "en": "Dependent events and conditional probability",
-        "zh": "相依事件与条件概率"
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
       },
       "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
+        "en": "Original Math1234567 exam-style practice · c04-t05-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t05-P3 · 非 Cambridge 真题"
       },
-      "marks": 3,
+      "marks": 4,
       "questionHtml": {
-        "en": "<p>A bag contains 6 red and 5 blue counters. Draw two without replacement. Find the probability of one of each colour.</p>",
-        "zh": "<p>袋内6红5蓝个球，无放回抽两个，求恰好一红一蓝的概率。</p>"
+        "en": "<div><b>(a)</b> <p>A bag contains 13 red and 5 blue balls. Two are drawn without replacement. Find P(at least one red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag contains 16 red and 5 blue balls. Two are drawn without replacement. Find P(both red). Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>袋中红球 13 个、蓝球 5 个，不放回抽两次。求 P(至少一红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 16 个、蓝球 5 个，不放回抽两次。求 P(均红)。 必要时保留6位有效数字。</p></div>"
       },
       "solutionHtml": {
-        "en": "<p>RB and BR are disjoint: 2×6/11×5/10=6/11.</p>",
-        "zh": "<p>红蓝、蓝红互斥，概率和=2×6/11×5/10=6/11。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t05"
-      }
-    },
-    {
-      "id": "c04-t05-QB-O3",
-      "title": {
-        "en": "Dependent events and conditional probability",
-        "zh": "相依事件与条件概率"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>A bag contains 7 red and 5 blue counters. Draw two without replacement. Find the probability of one of each colour.</p>",
-        "zh": "<p>袋内7红5蓝个球，无放回抽两个，求恰好一红一蓝的概率。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>RB and BR are disjoint: 2×7/12×5/11=35/66.</p>",
-        "zh": "<p>红蓝、蓝红互斥，概率和=2×7/12×5/11=35/66。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t05"
-      }
-    },
-    {
-      "id": "c04-t05-QB-O4",
-      "title": {
-        "en": "Dependent events and conditional probability",
-        "zh": "相依事件与条件概率"
-      },
-      "source": {
-        "en": "Math1234567 · Original exam-style practice",
-        "zh": "Math1234567 · 原创考试风格练习"
-      },
-      "marks": 3,
-      "questionHtml": {
-        "en": "<p>A bag contains 8 red and 5 blue counters. Draw two without replacement. Find the probability of one of each colour.</p>",
-        "zh": "<p>袋内8红5蓝个球，无放回抽两个，求恰好一红一蓝的概率。</p>"
-      },
-      "solutionHtml": {
-        "en": "<p>RB and BR are disjoint: 2×8/13×5/12=20/39.</p>",
-        "zh": "<p>红蓝、蓝红互斥，概率和=2×8/13×5/12=20/39。</p>"
-      },
-      "bankMeta": {
-        "sourceId": null,
-        "origin": "original",
-        "review": "computed_template",
-        "topic": "c04-t05"
+        "en": "<div><b>(a)</b> <p>1−5/18×4/17 ≈ 0.934641.</p><p><strong>Answer: 0.934641</strong></p></div><div><b>(b)</b> <p>16/21×15/20 ≈ 0.571429.</p><p><strong>Answer: 0.571429</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−5/18×4/17 ≈ 0.934641。</p><p><strong>答案：0.934641</strong></p></div><div><b>(b)</b> <p>16/21×15/20 ≈ 0.571429。</p><p><strong>答案：0.571429</strong></p></div>"
       }
     }
   ],
