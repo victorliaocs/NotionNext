@@ -469,59 +469,97 @@ window.MITS_CONTENT["c01-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. School travel survey",
+        "zh": "1. 上学方式调查"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c01-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c01-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classify the variable: number of calls.</p></div><div><b>(b)</b> <p>Classify the variable: journey time.</p></div>",
-        "zh": "<div><b>(a)</b> <p>判断变量类型：来电数。</p></div><div><b>(b)</b> <p>判断变量类型：旅行时间。</p></div>"
+        "en": "<p>A school records the following variables for 80 students: method of travel, number of siblings, journey time (recorded to the nearest minute), and student ID.</p><div style=\"margin:10px 0\"><b>(a)</b> Classify the method of travel and student ID. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Classify the number of siblings and explain. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Classify journey time and explain why rounding does not change the type. <small>[2]</small></div>",
+        "zh": "<p>学校记录80名学生的以下变量：上学方式、兄弟姐妹人数、通勤时间（精确到分钟）和学生编号。</p><div style=\"margin:10px 0\"><b>(a)</b> 判断上学方式与学生编号的数据类型。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 判断兄弟姐妹人数的数据类型，并解释。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 判断通勤时间的数据类型，解释为何取整不会改变其类型。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>It is a count with separated possible values.</p><p><strong>Answer: Discrete</strong></p></div><div><b>(b)</b> <p>It is measured on a continuum, even if rounded.</p><p><strong>Answer: Continuous</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>它是计数，取值彼此分离。</p><p><strong>答案：离散型</strong></p></div><div><b>(b)</b> <p>它是连续测量量，即使记录时四舍五入。</p><p><strong>答案：连续型</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Both are categorical (nominal). An ID is a label, even if it contains digits. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Discrete quantitative: the count can take only non-negative integer values. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Continuous quantitative: actual times can take any real value in an interval. Recording to the nearest minute changes precision, not the underlying variable. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 两者均为类别（名义）数据。编号即使是数字，也仅起标识作用。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 离散定量数据：人数只能取非负整数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 连续定量数据：实际时间可以取某区间内任意实数。精确到分钟只改变记录精度，不改变原变量类型。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Quality control",
+        "zh": "2. 质量检测"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c01-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c01-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classify the variable: height of a plant.</p></div><div><b>(b)</b> <p>Classify the variable: nationality category.</p></div>",
-        "zh": "<div><b>(a)</b> <p>判断变量类型：植物高度。</p></div><div><b>(b)</b> <p>判断变量类型：国籍类别。</p></div>"
+        "en": "<p>A factory records the mass of each packet to the nearest 0.1 g, the number of defects in each packet, and whether the packet passes inspection.</p><div style=\"margin:10px 0\"><b>(a)</b> Identify the continuous, discrete and categorical variables. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A packet is recorded as 48.6 g. Give the interval of possible true masses, assuming conventional rounding. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why calculating the mean of the labels “pass” and “fail” is not meaningful. <small>[1]</small></div>",
+        "zh": "<p>工厂记录每个包装的质量（精确到0.1 g）、瑕疵数量，以及包装是否通过检测。</p><div style=\"margin:10px 0\"><b>(a)</b> 分别指出连续、离散和类别变量。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 一个包装的记录质量为48.6 g。假设通常的四舍五入，给出真实质量的取值区间。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释直接求“合格”与“不合格”标签的平均数为何没有意义。 <small>[1]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>It is measured on a continuum, even if rounded.</p><p><strong>Answer: Continuous</strong></p></div><div><b>(b)</b> <p>It records a category rather than a numerical magnitude.</p><p><strong>Answer: Categorical</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>它是连续测量量，即使记录时四舍五入。</p><p><strong>答案：连续型</strong></p></div><div><b>(b)</b> <p>它记录类别而非数值大小。</p><p><strong>答案：类别型</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Mass is continuous; defect count is discrete; inspection result is categorical. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> The half-unit is 0.05 g, hence \\(48.55\\le m<48.65\\) g. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> The labels do not have an intrinsic numerical magnitude. A deliberately coded 0/1 variable could instead be used to calculate a proportion. <small>[1]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 质量是连续变量；瑕疵数量是离散变量；检测结果是类别变量。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 舍入单位的一半是0.05 g，因此 \\(48.55\\le m<48.65\\) g。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 标签本身没有数值大小。若特意编码为0/1，则可用其平均数计算比例，但这不是标签本身的平均值。 <small>[1]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Choice of diagrams",
+        "zh": "3. 选择统计图"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c01-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c01-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classify the variable: blood group.</p></div><div><b>(b)</b> <p>Classify the variable: number of siblings.</p></div>",
-        "zh": "<div><b>(a)</b> <p>判断变量类型：血型。</p></div><div><b>(b)</b> <p>判断变量类型：兄弟姐妹人数。</p></div>"
+        "en": "<p>A sports club records the sport chosen, the number of weekly training sessions and the exact running time of each member.</p><div style=\"margin:10px 0\"><b>(a)</b> Classify all three variables. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Choose a suitable graph to compare the popularity of the different sports. <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Choose a suitable graph to study the shape of the distribution of running times grouped into unequal intervals. Explain. <small>[2]</small></div>",
+        "zh": "<p>体育俱乐部记录会员选择的运动项目、每周训练次数及准确的跑步用时。</p><div style=\"margin:10px 0\"><b>(a)</b> 判断三个变量的类型。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 选择适合比较各运动项目受欢迎程度的图。 <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 跑步用时被分为不等宽组距，选择适合研究其分布形状的图并解释。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>It records a category rather than a numerical magnitude.</p><p><strong>Answer: Categorical</strong></p></div><div><b>(b)</b> <p>It is a count with separated possible values.</p><p><strong>Answer: Discrete</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>它记录类别而非数值大小。</p><p><strong>答案：类别型</strong></p></div><div><b>(b)</b> <p>它是计数，取值彼此分离。</p><p><strong>答案：离散型</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Sport: categorical. Sessions: discrete quantitative. Time: continuous quantitative. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A bar chart: each separate bar represents a category and its frequency. <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> A histogram with frequency density on the vertical axis. Bar area, rather than height, represents frequency, so unequal widths are handled correctly. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 运动项目：类别；训练次数：离散定量；用时：连续定量。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 条形图：各分离的条表示类别及其频数。 <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 纵轴为频数密度的直方图。矩形面积而非高度表示频数，因此能正确处理不等宽组距。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Codes versus measurements",
+        "zh": "4. 编码与测量值"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c01-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>A hotel stores room number, satisfaction category (poor, fair, good, excellent), nights stayed and room temperature.</p><div style=\"margin:10px 0\"><b>(a)</b> Which two variables are categorical? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Which of the categorical variables has a natural order? <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Which variable is discrete and which is continuous? Give reasons. <small>[2]</small></div>",
+        "zh": "<p>酒店保存房间编号、满意度等级（差、一般、好、优秀）、住宿晚数及室温。</p><div style=\"margin:10px 0\"><b>(a)</b> 哪两个变量属于类别数据？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 其中哪一个类别变量存在自然顺序？ <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 哪一个变量是离散的，哪一个是连续的？说明理由。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Room number and satisfaction category. Room numbers are identifiers, not measurements. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Satisfaction category is ordinal: poor &lt; fair &lt; good &lt; excellent. Room number is nominal. <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Nights stayed is a count (discrete). Room temperature is measured and may take any value within an interval (continuous). <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 房间编号与满意度等级。编号是标识，不是测量值。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 满意度是有序类别：差、一般、好、优秀。房间编号是名义类别。 <small>[1]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 住宿晚数是计数，属于离散变量；室温是测量值，可在区间内连续取值。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Measurement and grouped data",
+        "zh": "5. 测量与分组数据"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c01-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>A clinic records age in completed years, actual body mass, blood group and the number of previous visits.</p><div style=\"margin:10px 0\"><b>(a)</b> Classify blood group and previous visits. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Distinguish actual age from age recorded in completed years. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why grouping body mass into 10 kg intervals does not make body mass itself a discrete variable. <small>[2]</small></div>",
+        "zh": "<p>诊所记录已满周岁的年龄、实际体重、血型及以往就诊次数。</p><div style=\"margin:10px 0\"><b>(a)</b> 判断血型与以往就诊次数的数据类型。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 区分实际年龄与按已满周岁记录的年龄。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释为何将体重按10 kg组距分组并不会使体重本身变为离散变量。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Blood group is categorical; visits are discrete quantitative. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Actual age is continuous; the recorded completed-years variable is discrete (integer-valued). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Grouping replaces individual measurements by interval membership. The original body mass still varies continuously and information within each interval is lost. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 血型属于类别数据；就诊次数是离散定量数据。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 实际年龄是连续变量；按已满周岁记录的变量取整数，是离散变量。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 分组只是将原始测量值归入区间，区间内的信息会丢失，但原始体重仍连续变化。 <small>[2]</small></div>"
       }
     }
   ],
