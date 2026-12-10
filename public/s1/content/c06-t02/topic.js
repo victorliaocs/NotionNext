@@ -325,59 +325,97 @@ window.MITS_CONTENT["c06-t02"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Missing probability",
+        "zh": "1. 缺失概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t02-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t02-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t02-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X takes values 0, 1, 2 with probabilities 0.31, 0.3, k. Find k.</p></div><div><b>(b)</b> <p>X takes values 0, 1, 2 with probabilities 0.4, 0.3, k. Find P(X≥1).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X取0、1、2，概率依次为 0.31、0.3、k。求 k。</p></div><div><b>(b)</b> <p>X取0、1、2，概率依次为 0.4、0.3、k。求 P(X≥1)。</p></div>"
+        "en": "<p>X has the distribution </p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.15</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.35</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">k</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.2</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find k. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X≥2) and P(0&lt;X&lt;3). <small>[2]</small></div>",
+        "zh": "<p>X的分布为</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.15</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.35</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">k</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.2</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求k。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X≥2)及P(0&lt;X&lt;3)。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−0.31−0.3 = 0.39.</p><p><strong>Answer: 0.39</strong></p></div><div><b>(b)</b> <p>1−0.4 = 0.6.</p><p><strong>Answer: 0.6</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−0.31−0.3 = 0.39。</p><p><strong>答案：0.39</strong></p></div><div><b>(b)</b> <p>1−0.4 = 0.6。</p><p><strong>答案：0.6</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> k=1−0.15−0.35−0.2=0.30. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.30+0.20=0.50; 0.35+0.30=0.65. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> k=0.30。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.50；0.65。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Probabilities proportional to x",
+        "zh": "2. 概率与x成正比"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t02-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t02-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X takes values 0, 1, 2 with probabilities 0.34, 0.3, k. Find P(X≥1).</p></div><div><b>(b)</b> <p>X takes values 0, 1, 2 with probabilities 0.43, 0.3, k. Find P(X≤1).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X取0、1、2，概率依次为 0.34、0.3、k。求 P(X≥1)。</p></div><div><b>(b)</b> <p>X取0、1、2，概率依次为 0.43、0.3、k。求 P(X≤1)。</p></div>"
+        "en": "<p>X takes 1,2,3,4 and P(X=x)=kx.</p><div style=\"margin:10px 0\"><b>(a)</b> Determine k and write the distribution. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X is even). <small>[2]</small></div>",
+        "zh": "<p>X取1、2、3、4且P(X=x)=kx。</p><div style=\"margin:10px 0\"><b>(a)</b> 确定k并写出分布。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求X为偶数的概率。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−0.34 = 0.66.</p><p><strong>Answer: 0.66</strong></p></div><div><b>(b)</b> <p>0.43+0.3 = 0.73.</p><p><strong>Answer: 0.73</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−0.34 = 0.66。</p><p><strong>答案：0.66</strong></p></div><div><b>(b)</b> <p>0.43+0.3 = 0.73。</p><p><strong>答案：0.73</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> k(1+2+3+4)=1, k=0.1; probabilities 0.1,0.2,0.3,0.4. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.2+0.4=0.6. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 10k=1，k=0.1；概率0.1、0.2、0.3、0.4。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.2+0.4=0.6。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Two unknown probabilities",
+        "zh": "3. 两个未知概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t02-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t02-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X takes values 0, 1, 2 with probabilities 0.37, 0.3, k. Find P(X≤1).</p></div><div><b>(b)</b> <p>X takes values 0, 1, 2 with probabilities 0.46, 0.3, k. Find k.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X取0、1、2，概率依次为 0.37、0.3、k。求 P(X≤1)。</p></div><div><b>(b)</b> <p>X取0、1、2，概率依次为 0.46、0.3、k。求 k。</p></div>"
+        "en": "<p>X has distribution </p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">a</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.25</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">b</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.15</td></tr></table></div> and P(X≥2)=0.45.<div style=\"margin:10px 0\"><b>(a)</b> Find a and b. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X=2 | X≥1). <small>[3]</small></div>",
+        "zh": "<p>X的分布为</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">a</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.25</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">b</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.15</td></tr></table></div>且P(X≥2)=0.45。<div style=\"margin:10px 0\"><b>(a)</b> 求a、b。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X=2 | X≥1)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0.37+0.3 = 0.67.</p><p><strong>Answer: 0.67</strong></p></div><div><b>(b)</b> <p>1−0.46−0.3 = 0.24.</p><p><strong>Answer: 0.24</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0.37+0.3 = 0.67。</p><p><strong>答案：0.67</strong></p></div><div><b>(b)</b> <p>1−0.46−0.3 = 0.24。</p><p><strong>答案：0.24</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> b=0.45−0.15=0.30; a=1−0.25−0.30−0.15=0.30. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.30/(1−0.30)=3/7. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> b=0.30，a=0.30。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.30/0.70=3/7。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Cumulative distribution",
+        "zh": "4. 累积分布"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c06-t02-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t02-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>X has distribution </p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.1</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.4</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.1</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find P(X≤x) for x=0,1,2,3,4. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the smallest x with P(X≤x)≥0.8. <small>[2]</small></div>",
+        "zh": "<p>X的分布为</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.1</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.4</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0.1</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 分别求x=0、1、2、3、4时的P(X≤x)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求满足P(X≤x)≥0.8的最小x。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Running sums: 0.1,0.3,0.7,0.9,1. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> x=3 since 0.7&lt;0.8≤0.9. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 累加：0.1、0.3、0.7、0.9、1。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> x=3，因为0.7&lt;0.8≤0.9。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Validity of a probability model",
+        "zh": "5. 概率模型的有效性"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c06-t02-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t02-P5 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>X takes 0,1,2 with proposed probabilities k, 2k−0.1, 0.5.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the value of k required by normalisation. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Verify the distribution is valid. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find P(X≥1|X≤1). <small>[3]</small></div>",
+        "zh": "<p>X取0、1、2，拟定概率为k、2k−0.1、0.5。</p><div style=\"margin:10px 0\"><b>(a)</b> 由归一化条件求k。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 验证分布有效。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求P(X≥1|X≤1)。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> k+2k−0.1+0.5=1 ⇒ 3k=0.6 ⇒ k=0.2. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Probabilities 0.2,0.3,0.5 are nonnegative and sum to 1. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Intersection is X=1. Ratio 0.3/(0.2+0.3)=0.6. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 3k=0.6，k=0.2。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 概率0.2、0.3、0.5非负且和为1。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 交集为X=1，故0.3/0.5=0.6。 <small>[3]</small></div>"
       }
     }
   ],

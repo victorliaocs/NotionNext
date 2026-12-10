@@ -325,59 +325,97 @@ window.MITS_CONTENT["c06-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Number of heads",
+        "zh": "1. 正面次数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A fair coin is tossed 9 times. X counts heads. How many possible values can X take?</p></div><div><b>(b)</b> <p>A fair coin is tossed 12 times. X counts heads. Find P(X=0). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>公平硬币抛 9 次，X 为正面次数。X有多少种可能取值？</p></div><div><b>(b)</b> <p>公平硬币抛 12 次，X 为正面次数。求 P(X=0)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Two fair coins are tossed independently. X counts the number of heads.</p><div style=\"margin:10px 0\"><b>(a)</b> List the possible values of X. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Map each elementary outcome to X and find its distribution. <small>[4]</small></div>",
+        "zh": "<p>独立掷两枚公平硬币，X为正面次数。</p><div style=\"margin:10px 0\"><b>(a)</b> 列出X可能取值。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 把每个基本结果映射到X并求分布。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>9+1 = 10.</p><p><strong>Answer: 10</strong></p></div><div><b>(b)</b> <p>(1/2)^12 ≈ 0.000244141.</p><p><strong>Answer: 0.000244141</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>9+1 = 10。</p><p><strong>答案：10</strong></p></div><div><b>(b)</b> <p>(1/2)^12 ≈ 0.000244141。</p><p><strong>答案：0.000244141</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0,1,2. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> TT→0, HT and TH→1, HH→2; probabilities 1/4, 1/2, 1/4. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0、1、2。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> TT→0，HT与TH→1，HH→2；概率1/4、1/2、1/4。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Sum of two dice",
+        "zh": "2. 两骰子点数和"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A fair coin is tossed 10 times. X counts heads. Find P(X=0). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A fair coin is tossed 13 times. X counts heads. Find P(X≥1). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>公平硬币抛 10 次，X 为正面次数。求 P(X=0)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>公平硬币抛 13 次，X 为正面次数。求 P(X≥1)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Two independent fair dice are rolled. S is their sum.</p><div style=\"margin:10px 0\"><b>(a)</b> State the support of S. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(S=7) and P(S≥11). <small>[4]</small></div>",
+        "zh": "<p>独立掷两枚公平骰子，S为点数和。</p><div style=\"margin:10px 0\"><b>(a)</b> 写出S的取值集合。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(S=7)及P(S≥11)。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1/2)^10 ≈ 0.000976562.</p><p><strong>Answer: 0.000976562</strong></p></div><div><b>(b)</b> <p>1−(1/2)^13 ≈ 0.999878.</p><p><strong>Answer: 0.999878</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1/2)^10 ≈ 0.000976562。</p><p><strong>答案：0.000976562</strong></p></div><div><b>(b)</b> <p>1−(1/2)^13 ≈ 0.999878。</p><p><strong>答案：0.999878</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Integers 2,3,…,12. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 6 pairs give 7, so 6/36=1/6. For 11 or 12 there are 2+1=3 pairs, so 1/12. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 整数2、3、…、12。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 和为7有6种，概率1/6；和为11或12有3种，概率1/12。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Net gain",
+        "zh": "3. 净收益"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A fair coin is tossed 11 times. X counts heads. Find P(X≥1). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A fair coin is tossed 14 times. X counts heads. How many possible values can X take?</p></div>",
-        "zh": "<div><b>(a)</b> <p>公平硬币抛 11 次，X 为正面次数。求 P(X≥1)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>公平硬币抛 14 次，X 为正面次数。X有多少种可能取值？</p></div>"
+        "en": "<p>A game costs £2. A fair die is rolled; a prize of £6 is paid for a six, £3 for a five, and zero otherwise. X is the net gain.</p><div style=\"margin:10px 0\"><b>(a)</b> State all possible values of X. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the distribution and probability of a positive gain. <small>[4]</small></div>",
+        "zh": "<p>游戏收费2英镑。掷公平骰子，6点奖励6英镑、5点奖励3英镑，其余无奖励。X为净收益。</p><div style=\"margin:10px 0\"><b>(a)</b> 写出X所有取值。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求分布及净收益为正的概率。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−(1/2)^11 ≈ 0.999512.</p><p><strong>Answer: 0.999512</strong></p></div><div><b>(b)</b> <p>14+1 = 15.</p><p><strong>Answer: 15</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−(1/2)^11 ≈ 0.999512。</p><p><strong>答案：0.999512</strong></p></div><div><b>(b)</b> <p>14+1 = 15。</p><p><strong>答案：15</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Prize minus cost gives −2, 1, 4. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> <div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">-2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4/6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/6</td></tr></table></div>P(X&gt;0)=2/6=1/3. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 奖金减费用得到−2、1、4。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> <div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">-2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4/6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/6</td></tr></table></div>P(X&gt;0)=1/3。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Maximum of two spinners",
+        "zh": "4. 两转盘结果的最大值"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c06-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Two independent fair spinners each show 1, 2 or 3. M is the larger of the two scores.</p><div style=\"margin:10px 0\"><b>(a)</b> State the support. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(M≤2) and hence P(M=3). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find P(M=2). <small>[2]</small></div>",
+        "zh": "<p>两个独立公平转盘各显示1、2或3。M为两结果的最大值。</p><div style=\"margin:10px 0\"><b>(a)</b> 写出取值集合。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(M≤2)，进而求P(M=3)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求P(M=2)。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 1,2,3. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Both scores ≤2: (2/3)²=4/9; complement 5/9. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> P(M≤2)−P(M=1)=4/9−1/9=1/3. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 1、2、3。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 两结果均≤2：(2/3)²=4/9；补集5/9。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 4/9−1/9=1/3。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Absolute difference",
+        "zh": "5. 绝对差值"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c06-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>Two independent fair spinners each show 1,2,3,4. D is the absolute difference.</p><div style=\"margin:10px 0\"><b>(a)</b> List possible values. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the distribution by counting ordered pairs. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find P(D≥2). <small>[2]</small></div>",
+        "zh": "<p>两个独立公平转盘各显示1、2、3、4。D为两结果的绝对差。</p><div style=\"margin:10px 0\"><b>(a)</b> 列出可能取值。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 通过计数有序对求分布。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求P(D≥2)。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0,1,2,3. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Of 16 pairs, 4 have difference 0; for d=1,2,3 there are 2(4−d) pairs. Probabilities 4/16,6/16,4/16,2/16. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> (4+2)/16=3/8. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0、1、2、3。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 16种有序对中4种差为0；差为d=1、2、3时分别有2(4−d)种。概率4/16、6/16、4/16、2/16。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> (4+2)/16=3/8。 <small>[2]</small></div>"
       }
     }
   ],

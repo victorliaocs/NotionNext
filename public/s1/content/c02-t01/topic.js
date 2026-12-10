@@ -349,59 +349,97 @@ window.MITS_CONTENT["c02-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Repeated observations",
+        "zh": "1. 重复观测"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c02-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c02-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Find the mode of 9, 10, 10, 10, 12, 14.</p></div><div><b>(b)</b> <p>Classes 0–5, 5–10, 10–15 have frequencies 5, 22, 8. Identify the modal class (equal widths).</p></div>",
-        "zh": "<div><b>(a)</b> <p>求 9, 10, 10, 10, 12, 14 的众数。</p></div><div><b>(b)</b> <p>各组 0–5, 5–10, 10–15 的频数为 5, 22, 8。找出众数组（等组距）。</p></div>"
+        "en": "<p>The numbers of books borrowed by 12 students are 1, 3, 2, 4, 3, 1, 3, 5, 2, 4, 3, 2.</p><div style=\"margin:10px 0\"><b>(a)</b> Construct a frequency table. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find and interpret the mode. <small>[2]</small></div>",
+        "zh": "<p>12名学生的借书数量为1、3、2、4、3、1、3、5、2、4、3、2。</p><div style=\"margin:10px 0\"><b>(a)</b> 制作频数表。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求众数并解释。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>The most frequent value is 10 / 出现次数最多的值 = 10.</p><p><strong>Answer: 10</strong></p></div><div><b>(b)</b> <p>Frequencies: 5, 22, 8; choose 5–10.</p><p><strong>Answer: 5–10</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>The most frequent value is 10 / 出现次数最多的值 = 10。</p><p><strong>答案：10</strong></p></div><div><b>(b)</b> <p>频数：5, 22, 8，选择 5–10。</p><p><strong>答案：5–10</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> <div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">5</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1</td></tr></table></div> <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 3 occurs four times, more than any other count. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> <div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">5</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1</td></tr></table></div> <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 3出现4次，比其他数值都多，因此众数为3。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Missing frequency",
+        "zh": "2. 缺失频数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c02-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c02-t01-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classes 0–5, 5–10, 10–15 have frequencies 3, 20, 8. Identify the modal class (equal widths).</p></div><div><b>(b)</b> <p>Classes 0–5, 5–25, 25–30 have frequencies 6, 23, 8. Identify the class with greatest frequency density.</p></div>",
-        "zh": "<div><b>(a)</b> <p>各组 0–5, 5–10, 10–15 的频数为 3, 20, 8。找出众数组（等组距）。</p></div><div><b>(b)</b> <p>各组 0–5, 5–25, 25–30 的频数为 6, 23, 8。找出频数密度最大的组。</p></div>"
+        "en": "<p>A sample contains 30 observations.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">7</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">k</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find k. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the mode and its relative frequency. <small>[2]</small></div>",
+        "zh": "<p>样本含30个数据。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">7</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">k</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求k。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求众数及其相对频数。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Frequencies: 3, 20, 8; choose 5–10.</p><p><strong>Answer: 5–10</strong></p></div><div><b>(b)</b> <p>Densities: 1.2, 1.15, 1.6; choose 25–30.</p><p><strong>Answer: 25–30</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>频数：3, 20, 8，选择 5–10。</p><p><strong>答案：5–10</strong></p></div><div><b>(b)</b> <p>频数密度：1.2, 1.15, 1.6，选择 25–30。</p><p><strong>答案：25–30</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> k = 30−(5+7+6+4) = 8. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Mode = 2; relative frequency = 8/30 = 4/15. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> k = 30−(5+7+6+4) = 8. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 众数为2；相对频数为8/30 = 4/15。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. More than one mode",
+        "zh": "3. 多个众数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c02-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c02-t01-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classes 0–5, 5–25, 25–30 have frequencies 4, 21, 8. Identify the class with greatest frequency density.</p></div><div><b>(b)</b> <p>Find the mode of 14, 15, 15, 15, 17, 19.</p></div>",
-        "zh": "<div><b>(a)</b> <p>各组 0–5, 5–25, 25–30 的频数为 4, 21, 8。找出频数密度最大的组。</p></div><div><b>(b)</b> <p>求 14, 15, 15, 15, 17, 19 的众数。</p></div>"
+        "en": "<p>Scores: 4, 4, 5, 6, 6, 7, 8.</p><div style=\"margin:10px 0\"><b>(a)</b> Identify all modes. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> One score is added so that 6 is the unique mode. What must the score be? <small>[2]</small></div>",
+        "zh": "<p>成绩：4、4、5、6、6、7、8。</p><div style=\"margin:10px 0\"><b>(a)</b> 找出全部众数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 添加一个成绩，使6成为唯一众数。该成绩是多少？ <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Densities: 0.8, 1.05, 1.6; choose 25–30.</p><p><strong>Answer: 25–30</strong></p></div><div><b>(b)</b> <p>The most frequent value is 15 / 出现次数最多的值 = 15.</p><p><strong>Answer: 15</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>频数密度：0.8, 1.05, 1.6，选择 25–30。</p><p><strong>答案：25–30</strong></p></div><div><b>(b)</b> <p>The most frequent value is 15 / 出现次数最多的值 = 15。</p><p><strong>答案：15</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 4 and 6 each occur twice, so both are modes. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> It must be 6; its frequency becomes 3 while the others are at most 2. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 4与6各出现两次，因此均为众数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 必须是6；此时其频数为3，其他数值频数最多为2。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Grouped journey times",
+        "zh": "4. 分组通勤时间"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c02-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<p>Journey times (minutes) are grouped as follows.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">8</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">23</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">19</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 40</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> State the modal class and its frequency. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Explain why the exact mode cannot be identified. <small>[2]</small></div>",
+        "zh": "<p>通勤时间（分钟）的分组如下。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">8</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">23</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">19</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 40</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 写出众数组及其频数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 解释为何无法确定准确众数。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 10 ≤ x &lt; 20, frequency 23 (largest). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Only counts per interval are known, not individual values or their frequencies. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 10 ≤ x &lt; 20，频数23（最大）。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 仅知道每组频数，不知道各个具体数值及其频数。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Unequal class widths",
+        "zh": "5. 不等组距"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c02-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>Measurements are summarised below.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">15</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">25</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">15 ≤ x &lt; 35</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">40</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Identify the class containing the largest number of observations. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Calculate the frequency densities and identify the tallest histogram bar. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain the difference between the two answers. <small>[2]</small></div>",
+        "zh": "<p>测量值的分组如下。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">15</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5 ≤ x &lt; 15</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">25</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">15 ≤ x &lt; 35</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">40</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 找出观测数最多的一组。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 计算频数密度并找出直方图最高的柱。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释两答案为何不同。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 15 ≤ x &lt; 35 contains 40 observations. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 15/5=3, 25/10=2.5, 40/20=2. The tallest bar is 0 ≤ x &lt; 5. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Frequency counts observations; density accounts for class width. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 15 ≤ x &lt; 35 组有40个观测值。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 15/5=3，25/10=2.5，40/20=2；最高柱为0 ≤ x &lt; 5。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 频数表示观测数量；频数密度考虑组距。 <small>[2]</small></div>"
       }
     }
   ],

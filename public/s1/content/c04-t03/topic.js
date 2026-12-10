@@ -325,59 +325,97 @@ window.MITS_CONTENT["c04-t03"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Independent alarms",
+        "zh": "1. 独立报警器"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t03-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t03-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t03-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.55 and P(B)=0.4. Find P(A∩B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.7 and P(B)=0.4. Find P(Aᶜ∩B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.55、P(B)=0.4。求 P(A∩B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.7、P(B)=0.4。求 P(Aᶜ∩B)。</p></div>"
+        "en": "<p>Two independent alarms operate with probabilities 0.92 and 0.85.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(both operate). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(at least one operates). <small>[3]</small></div>",
+        "zh": "<p>两个独立报警器正常工作的概率为0.92、0.85。</p><div style=\"margin:10px 0\"><b>(a)</b> 求两者均工作的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求至少一个工作的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0.55×0.4 = 0.22.</p><p><strong>Answer: 0.22</strong></p></div><div><b>(b)</b> <p>(1−0.7)×0.4 = 0.12.</p><p><strong>Answer: 0.12</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0.55×0.4 = 0.22。</p><p><strong>答案：0.22</strong></p></div><div><b>(b)</b> <p>(1−0.7)×0.4 = 0.12。</p><p><strong>答案：0.12</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.92×0.85=0.782. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−0.08×0.15=0.988. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0.92×0.85=0.782。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−0.08×0.15=0.988。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Testing independence",
+        "zh": "2. 判断独立性"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t03-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t03-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.6 and P(B)=0.4. Find P(Aᶜ∩B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.75 and P(B)=0.4. Find P(A∪B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.6、P(B)=0.4。求 P(Aᶜ∩B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.75、P(B)=0.4。求 P(A∪B)。</p></div>"
+        "en": "<p>P(A)=0.5, P(B)=0.4 and P(A∩B)=0.20.</p><div style=\"margin:10px 0\"><b>(a)</b> Determine whether A and B are independent. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(A∪B) and P(exactly one). <small>[3]</small></div>",
+        "zh": "<p>P(A)=0.5，P(B)=0.4，P(A∩B)=0.20。</p><div style=\"margin:10px 0\"><b>(a)</b> 判断A与B是否独立。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求并集与恰发生一个事件的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1−0.6)×0.4 = 0.16.</p><p><strong>Answer: 0.16</strong></p></div><div><b>(b)</b> <p>1−(1−0.75)×0.6 = 0.85.</p><p><strong>Answer: 0.85</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1−0.6)×0.4 = 0.16。</p><p><strong>答案：0.16</strong></p></div><div><b>(b)</b> <p>1−(1−0.75)×0.6 = 0.85。</p><p><strong>答案：0.85</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.5×0.4=0.20, equal to the intersection, so independent. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Union=0.5+0.4−0.2=0.7; exactly one=0.7−0.2=0.5. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 乘积0.20等于交集，故独立。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 并集0.7；恰一个为0.5。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Unknown independent probability",
+        "zh": "3. 未知独立事件概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t03-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t03-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.65 and P(B)=0.4. Find P(A∪B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.8 and P(B)=0.4. Find P(A∩B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.65、P(B)=0.4。求 P(A∪B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.8、P(B)=0.4。求 P(A∩B)。</p></div>"
+        "en": "<p>A and B are independent. P(A)=0.6 and P(A∩B)=0.18.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(B). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(A′∩B′) and P(A|B). <small>[3]</small></div>",
+        "zh": "<p>A与B独立，P(A)=0.6，P(A∩B)=0.18。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(B)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(A′∩B′)及P(A|B)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−(1−0.65)×0.6 = 0.79.</p><p><strong>Answer: 0.79</strong></p></div><div><b>(b)</b> <p>0.8×0.4 = 0.32.</p><p><strong>Answer: 0.32</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−(1−0.65)×0.6 = 0.79。</p><p><strong>答案：0.79</strong></p></div><div><b>(b)</b> <p>0.8×0.4 = 0.32。</p><p><strong>答案：0.32</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> P(B)=0.18/0.6=0.3. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.4×0.7=0.28; P(A|B)=P(A)=0.6. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> P(B)=0.18/0.6=0.3。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.4×0.7=0.28；P(A|B)=0.6。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Three independent components",
+        "zh": "4. 三个独立部件"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t03-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Independent components A, B, C fail with probabilities 0.1, 0.2, 0.3.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the probability of no failures. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability of exactly one failure. <small>[4]</small></div>",
+        "zh": "<p>独立部件A、B、C故障概率为0.1、0.2、0.3。</p><div style=\"margin:10px 0\"><b>(a)</b> 求无故障的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求恰有一个故障的概率。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.9×0.8×0.7=0.504. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.1×0.8×0.7 + 0.9×0.2×0.7 + 0.9×0.8×0.3 =0.398. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0.9×0.8×0.7=0.504。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 三个互斥情形相加：0.056+0.126+0.216=0.398。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Independence versus exclusion",
+        "zh": "5. 独立与互斥"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t03-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Events A and B have positive probabilities and are mutually exclusive.</p><div style=\"margin:10px 0\"><b>(a)</b> Show that they cannot be independent. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Give an example of independent events that are not mutually exclusive. <small>[3]</small></div>",
+        "zh": "<p>事件A与B概率均为正且互斥。</p><div style=\"margin:10px 0\"><b>(a)</b> 证明两者不可能独立。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 举出独立但不互斥的事件。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> P(A∩B)=0 but P(A)P(B)&gt;0, so the product criterion fails. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> On two independent fair tosses, A=first head, B=second head. P(A∩B)=1/4=(1/2)², not zero. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 交集概率0，但边际概率乘积大于0，因此不独立。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 独立掷两次公平硬币，A为首次正面，B为第二次正面；交集概率1/4等于乘积且不为0。 <small>[3]</small></div>"
       }
     }
   ],

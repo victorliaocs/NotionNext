@@ -325,59 +325,97 @@ window.MITS_CONTENT["c05-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Factorial products",
+        "zh": "1. 阶乘乘积"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t01-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Evaluate 11!.</p></div><div><b>(b)</b> <p>Simplify 14!/(12)!.</p></div>",
-        "zh": "<div><b>(a)</b> <p>计算 11!。</p></div><div><b>(b)</b> <p>化简 14!/(12)!。</p></div>"
+        "en": "<p>Use the definition of factorial, including 0!=1.</p><div style=\"margin:10px 0\"><b>(a)</b> Evaluate 6! and 0!. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Simplify 10!/7! without evaluating either factorial fully. <small>[2]</small></div>",
+        "zh": "<p>使用阶乘定义，包括0!=1。</p><div style=\"margin:10px 0\"><b>(a)</b> 计算6!及0!。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 不展开完整阶乘，化简10!/7!。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>11×10×…×1 = 39916800.</p><p><strong>Answer: 39916800</strong></p></div><div><b>(b)</b> <p>14×13 = 182.</p><p><strong>Answer: 182</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>11×10×…×1 = 39916800。</p><p><strong>答案：39916800</strong></p></div><div><b>(b)</b> <p>14×13 = 182。</p><p><strong>答案：182</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 6×5×4×3×2×1=720; 0!=1. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 10×9×8=720. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 6!=720；0!=1。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 10×9×8=720。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Unknown factorial index",
+        "zh": "2. 未知阶乘指标"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Simplify 12!/(10)!.</p></div><div><b>(b)</b> <p>How many arrangements are there of 14 distinct objects in a row?</p></div>",
-        "zh": "<div><b>(a)</b> <p>化简 12!/(10)!。</p></div><div><b>(b)</b> <p>14 个互异物体排成一行有多少种排列？</p></div>"
+        "en": "<p>n is a positive integer.</p><div style=\"margin:10px 0\"><b>(a)</b> Solve (n+1)!/n!=9. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Solve (n+2)!/n!=56. <small>[3]</small></div>",
+        "zh": "<p>n为正整数。</p><div style=\"margin:10px 0\"><b>(a)</b> 解(n+1)!/n!=9。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 解(n+2)!/n!=56。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>12×11 = 132.</p><p><strong>Answer: 132</strong></p></div><div><b>(b)</b> <p>14! = 87178291200.</p><p><strong>Answer: 87178291200</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>12×11 = 132。</p><p><strong>答案：132</strong></p></div><div><b>(b)</b> <p>14! = 87178291200。</p><p><strong>答案：87178291200</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Ratio=n+1, so n=8. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> (n+2)(n+1)=56, so n²+3n−54=0; (n+9)(n−6)=0, positive solution n=6. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 比值为n+1，故n=8。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> (n+2)(n+1)=56；(n+9)(n−6)=0，正整数解n=6。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Arranging books",
+        "zh": "3. 排列书籍"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t01-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>How many arrangements are there of 12 distinct objects in a row?</p></div><div><b>(b)</b> <p>Evaluate 16!.</p></div>",
-        "zh": "<div><b>(a)</b> <p>12 个互异物体排成一行有多少种排列？</p></div><div><b>(b)</b> <p>计算 16!。</p></div>"
+        "en": "<p>Seven different books are placed in a row.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number of arrangements. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> One specified book must be first. Find the number. <small>[2]</small></div>",
+        "zh": "<p>七本不同的书排成一列。</p><div style=\"margin:10px 0\"><b>(a)</b> 求排列数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 指定一本书必须排首位，求排列数。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>12! = 479001600.</p><p><strong>Answer: 479001600</strong></p></div><div><b>(b)</b> <p>16×15×…×1 = 20922789888000.</p><p><strong>Answer: 20922789888000</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>12! = 479001600。</p><p><strong>答案：479001600</strong></p></div><div><b>(b)</b> <p>16×15×…×1 = 20922789888000。</p><p><strong>答案：20922789888000</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 7!=5040. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Fix the first book; arrange remaining six: 6!=720. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 7!=5040。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 固定首位，剩余6本排列：6!=720。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Comparing factorial ratios",
+        "zh": "4. 比较阶乘比值"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<p>Consider the integers 8!, 9!, and 10!.</p><div style=\"margin:10px 0\"><b>(a)</b> Express 10! as a multiple of 8!. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Simplify (10!−9!)/8!. <small>[2]</small></div>",
+        "zh": "<p>考虑8!、9!、10!。</p><div style=\"margin:10px 0\"><b>(a)</b> 把10!写成8!的倍数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 化简(10!−9!)/8!。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 10!=10×9×8!=90×8!. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 90−9=81. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 10!=90×8!。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 90−9=81。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Algebraic factorial identity",
+        "zh": "5. 阶乘代数恒等式"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>Let n be a positive integer.</p><div style=\"margin:10px 0\"><b>(a)</b> Show that (n+1)!−n!=n·n!. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Hence solve (n+1)!−n!=96. <small>[3]</small></div>",
+        "zh": "<p>设n为正整数。</p><div style=\"margin:10px 0\"><b>(a)</b> 证明(n+1)!−n!=n·n!。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 由此解(n+1)!−n!=96。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Factor n!: [(n+1)−1]n!=n·n!. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> n·n!=96; n=4 gives 4×24=96. The product strictly increases for positive n, hence unique. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 提取n!：[n+1−1]n!=n·n!。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> n·n!=96；n=4得4×24=96。正整数范围内乘积严格递增，故解唯一。 <small>[3]</small></div>"
       }
     }
   ],

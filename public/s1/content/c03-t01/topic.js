@@ -325,59 +325,97 @@ window.MITS_CONTENT["c03-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Daily temperatures",
+        "zh": "1. 每日温度"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t01-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Data: 2, 6, 8, 11, 22. Find the range.</p></div><div><b>(b)</b> <p>Data: 2, 6, 8, 11, 25. Add 7 to each value. Find the new range.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数据 2, 6, 8, 11, 22，求极差。</p></div><div><b>(b)</b> <p>数据 2, 6, 8, 11, 25，每项加7，求新极差。</p></div>"
+        "en": "<p>Daily minimum temperatures are −3, 1, −5, 4, 0, 2 °C.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the range. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> An additional observation is −8°C. Find the new range. <small>[2]</small></div>",
+        "zh": "<p>每日最低气温为−3、1、−5、4、0、2°C。</p><div style=\"margin:10px 0\"><b>(a)</b> 求极差。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 加入观测值−8°C，求新极差。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>22 − 2 = 20.</p><p><strong>Answer: 20</strong></p></div><div><b>(b)</b> <p>32 − 9 = 23.</p><p><strong>Answer: 23</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>22 − 2 = 20。</p><p><strong>答案：20</strong></p></div><div><b>(b)</b> <p>32 − 9 = 23。</p><p><strong>答案：23</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 4−(−5)=9°C. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 4−(−8)=12°C. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 4−(−5)=9°C。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 4−(−8)=12°C。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Unknown maximum",
+        "zh": "2. 未知最大值"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t01-P2 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Data: 2, 6, 8, 11, 23. Add 7 to each value. Find the new range.</p></div><div><b>(b)</b> <p>Data: 2, 6, 8, 11, 26. Double each value. Find the new range.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数据 2, 6, 8, 11, 23，每项加7，求新极差。</p></div><div><b>(b)</b> <p>数据 2, 6, 8, 11, 26，每项乘2，求新极差。</p></div>"
+        "en": "<p>An ordered sample is 12, 15, 19, 25, k. Its range is 21.</p><div style=\"margin:10px 0\"><b>(a)</b> Find k. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Remove the smallest value. Find the new range. <small>[2]</small></div>",
+        "zh": "<p>排序样本为12、15、19、25、k，极差21。</p><div style=\"margin:10px 0\"><b>(a)</b> 求k。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 删除最小值，求新极差。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>30 − 9 = 21.</p><p><strong>Answer: 21</strong></p></div><div><b>(b)</b> <p>52 − 4 = 48.</p><p><strong>Answer: 48</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>30 − 9 = 21。</p><p><strong>答案：21</strong></p></div><div><b>(b)</b> <p>52 − 4 = 48。</p><p><strong>答案：48</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> k−12=21, so k=33. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 33−15=18. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> k−12=21，故k=33。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 33−15=18。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Linear transformations",
+        "zh": "3. 线性变换"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t01-P3 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>A variable x has minimum 4 and maximum 19. Define y=50−3x.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the minimum and maximum of y. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the range of y. <small>[2]</small></div>",
+        "zh": "<p>变量x最小值4，最大值19，定义y=50−3x。</p><div style=\"margin:10px 0\"><b>(a)</b> 求y的最小值和最大值。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求y的极差。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> y decreases with x. Minimum=50−3×19=−7; maximum=50−3×4=38. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 38−(−7)=45 = 3(19−4). <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> y随x递减；最小值−7，最大值38。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 38−(−7)=45=3(19−4)。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Combining samples",
+        "zh": "4. 合并样本"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c03-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t01-P4 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Data: 2, 6, 8, 11, 24. Double each value. Find the new range.</p></div><div><b>(b)</b> <p>Data: 2, 6, 8, 11, 27. Find the range.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数据 2, 6, 8, 11, 24，每项乘2，求新极差。</p></div><div><b>(b)</b> <p>数据 2, 6, 8, 11, 27，求极差。</p></div>"
+        "en": "<p>Sample A has minimum 21 and range 18. Sample B has maximum 46 and range 19.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the other endpoint of each sample. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the combined range. <small>[2]</small></div>",
+        "zh": "<p>A样本最小值21、极差18；B样本最大值46、极差19。</p><div style=\"margin:10px 0\"><b>(a)</b> 求两样本的另一端点。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求合并样本的极差。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>48 − 4 = 44.</p><p><strong>Answer: 44</strong></p></div><div><b>(b)</b> <p>27 − 2 = 25.</p><p><strong>Answer: 25</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>48 − 4 = 44。</p><p><strong>答案：44</strong></p></div><div><b>(b)</b> <p>27 − 2 = 25。</p><p><strong>答案：25</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> A maximum=39; B minimum=27. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Combined minimum=21, maximum=46; range=25. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> A最大值39；B最小值27。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 合并后最小值21，最大值46；极差25。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Limitations of the range",
+        "zh": "5. 极差的局限"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c03-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>A: 0, 5, 5, 5, 10. B: 0, 0, 5, 10, 10.</p><div style=\"margin:10px 0\"><b>(a)</b> Find both ranges and means. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Using divisor n, calculate the variance of each set. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> What does this show? <small>[2]</small></div>",
+        "zh": "<p>A：0、5、5、5、10；B：0、0、5、10、10。</p><div style=\"margin:10px 0\"><b>(a)</b> 求两组极差和平均数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 使用分母n求两组方差。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 说明了什么？ <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Both ranges =10 and both means=5. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A: (25+0+0+0+25)/5=10. B: (25+25+0+25+25)/5=20. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> The range ignores all interior values; identical ranges can conceal different dispersions. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 两组极差均为10，平均数均为5。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A：(25+0+0+0+25)/5=10。B：(25+25+0+25+25)/5=20。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 极差忽略内部数据；相同极差不代表相同离散程度。 <small>[2]</small></div>"
       }
     }
   ],

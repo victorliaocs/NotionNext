@@ -325,59 +325,97 @@ window.MITS_CONTENT["c08-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Discrete or continuous?",
+        "zh": "1. 离散还是连续？"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c08-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c08-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c08-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X is uniformly distributed on [9, 19] (a simple continuous model). Find P(X=11).</p></div><div><b>(b)</b> <p>X is uniformly distributed on [12, 22] (a simple continuous model). Find P(14&lt;X&lt;19).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X 在 [9, 19] 上均匀分布（简单连续模型）。求 P(X=11)。</p></div><div><b>(b)</b> <p>X 在 [12, 22] 上均匀分布（简单连续模型）。求 P(14&lt;X&lt;19)。</p></div>"
+        "en": "<p>A school records students’ exact heights, numbers of absences and exact travel times.</p><div style=\"margin:10px 0\"><b>(a)</b> Classify each random variable. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> For a continuous height model, explain why P(H=170)=0 does not make heights near 170 impossible. <small>[3]</small></div>",
+        "zh": "<p>学校记录学生的准确身高、缺勤次数及准确通勤时间。</p><div style=\"margin:10px 0\"><b>(a)</b> 判断各随机变量的类型。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 对连续身高模型，解释P(H=170)=0为何不意味着170附近的身高不可能。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>A point has zero area / 单点面积为0 = 0.</p><p><strong>Answer: 0</strong></p></div><div><b>(b)</b> <p>(19−14)/10 = 0.5.</p><p><strong>Answer: 0.5</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>A point has zero area / 单点面积为0 = 0。</p><p><strong>答案：0</strong></p></div><div><b>(b)</b> <p>(19−14)/10 = 0.5。</p><p><strong>答案：0.5</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Height and time are continuous; number of absences is discrete. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> An individual point has zero area, whereas an interval around 170 may have positive area. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 身高与时间为连续型；缺勤次数为离散型。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 单点面积为零，而170附近的区间可有正面积。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Uniform waiting model",
+        "zh": "2. 均匀等待模型"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c08-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c08-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c08-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X is uniformly distributed on [10, 20] (a simple continuous model). Find P(12&lt;X&lt;18).</p></div><div><b>(b)</b> <p>X is uniformly distributed on [13, 23] (a simple continuous model). Find P(X&gt;21).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X 在 [10, 20] 上均匀分布（简单连续模型）。求 P(12&lt;X&lt;18)。</p></div><div><b>(b)</b> <p>X 在 [13, 23] 上均匀分布（简单连续模型）。求 P(X&gt;21)。</p></div>"
+        "en": "<p>Waiting time X is uniformly distributed from 0 to 12 minutes.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the constant density height. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(3≤X≤7) and P(X=7). <small>[3]</small></div>",
+        "zh": "<p>等待时间X在0至12分钟均匀分布。</p><div style=\"margin:10px 0\"><b>(a)</b> 求常数密度高度。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(3≤X≤7)及P(X=7)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(18−12)/10 = 0.6.</p><p><strong>Answer: 0.6</strong></p></div><div><b>(b)</b> <p>(23−21)/10 = 0.2.</p><p><strong>Answer: 0.2</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(18−12)/10 = 0.6。</p><p><strong>答案：0.6</strong></p></div><div><b>(b)</b> <p>(23−21)/10 = 0.2。</p><p><strong>答案：0.2</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Total area is width×height=1, hence height=1/12. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Interval area (7−3)/12=1/3; point area zero. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 总面积=宽×高=1，故高度1/12。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 区间面积4/12=1/3；单点面积0。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Area under a density",
+        "zh": "3. 密度曲线下的面积"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c08-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c08-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c08-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X is uniformly distributed on [11, 21] (a simple continuous model). Find P(X&gt;17).</p></div><div><b>(b)</b> <p>X is uniformly distributed on [14, 24] (a simple continuous model). Find P(X=16).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X 在 [11, 21] 上均匀分布（简单连续模型）。求 P(X&gt;17)。</p></div><div><b>(b)</b> <p>X 在 [14, 24] 上均匀分布（简单连续模型）。求 P(X=16)。</p></div>"
+        "en": "<p>A continuous variable has a symmetric density on [0,10], centred at 5. The probability below 2 is 0.12.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(X≥8). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(2&lt;X&lt;8) and P(X≤5). <small>[3]</small></div>",
+        "zh": "<p>连续变量在[0,10]上密度对称，中心为5，且小于2的概率为0.12。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(X≥8)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(2&lt;X&lt;8)及P(X≤5)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(21−17)/10 = 0.4.</p><p><strong>Answer: 0.4</strong></p></div><div><b>(b)</b> <p>A point has zero area / 单点面积为0 = 0.</p><p><strong>Answer: 0</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(21−17)/10 = 0.4。</p><p><strong>答案：0.4</strong></p></div><div><b>(b)</b> <p>A point has zero area / 单点面积为0 = 0。</p><p><strong>答案：0</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> By symmetry this equals P(X≤2)=0.12. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−2×0.12=0.76; symmetry gives 0.5. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 由对称性等于P(X≤2)=0.12。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−2×0.12=0.76；对称性给出0.5。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Piecewise constant density",
+        "zh": "4. 分段常数密度"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c08-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>A density has height k on 0≤x&lt;2 and height 2k on 2≤x≤5, and is zero elsewhere. Use rectangle areas.</p><div style=\"margin:10px 0\"><b>(a)</b> Find k. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(1&lt;X&lt;4). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find P(X=2). <small>[1]</small></div>",
+        "zh": "<p>密度在0≤x&lt;2时为k，在2≤x≤5时为2k，其余为0。利用矩形面积求解。</p><div style=\"margin:10px 0\"><b>(a)</b> 求k。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(1&lt;X&lt;4)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求P(X=2)。 <small>[1]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 2k+3(2k)=1 ⇒ k=1/8. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1×k+2×2k=5/8. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 0; a single point has zero probability. <small>[1]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 2k+6k=1，故k=1/8。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1×k+2×2k=5/8。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 0；单点概率为零。 <small>[1]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Density versus probability",
+        "zh": "5. 密度与概率"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c08-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>X is uniform on [0,0.5].</p><div style=\"margin:10px 0\"><b>(a)</b> Find the density height. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Explain why density 2 does not violate probability rules. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find the probability X lies between 0.1 and 0.25. <small>[2]</small></div>",
+        "zh": "<p>X在[0,0.5]上均匀分布。</p><div style=\"margin:10px 0\"><b>(a)</b> 求密度高度。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 解释密度为2为何不违反概率规则。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求X在0.1至0.25之间的概率。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 1/0.5=2. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Density is not probability; the total area is 0.5×2=1 and interval areas lie in [0,1]. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> (0.25−0.1)×2=0.3. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 1/0.5=2。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 密度不是概率；总面积为0.5×2=1，任一区间概率在[0,1]内。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> (0.25−0.1)×2=0.3。 <small>[2]</small></div>"
       }
     }
   ],

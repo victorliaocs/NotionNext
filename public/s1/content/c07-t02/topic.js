@@ -325,59 +325,97 @@ window.MITS_CONTENT["c07-t02"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. First successful attempt",
+        "zh": "1. 首次成功"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t02-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c07-t02-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c07-t02-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.41. X is the trial number of the first success. Find P(X=10). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.5. X is the trial number of the first success. Find P(X&gt;13). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.41，X 为首次成功的试验序号。求 P(X=10)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.5，X 为首次成功的试验序号。求 P(X&gt;13)。 保留3位有效数字。</p></div>"
+        "en": "<p>Independent attempts succeed with probability 0.35. X is the attempt number of the first success.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(X=4) to 3 s.f. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X&gt;4) to 3 s.f. <small>[2]</small></div>",
+        "zh": "<p>独立尝试成功概率0.35，X为首次成功的尝试序号。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(X=4)，保留3位有效数字。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X&gt;4)，保留3位有效数字。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1−0.41)^9×0.41 ≈ 0.00355.</p><p><strong>Answer: 0.00355</strong></p></div><div><b>(b)</b> <p>(1−0.5)^13 ≈ 0.000122.</p><p><strong>Answer: 0.000122</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1−0.41)^9×0.41 ≈ 0.00355。</p><p><strong>答案：0.00355</strong></p></div><div><b>(b)</b> <p>(1−0.5)^13 ≈ 0.000122。</p><p><strong>答案：0.000122</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Fail three times then succeed: 0.65³×0.35≈0.0961. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> First four fail: 0.65⁴≈0.179. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 前三次失败、第四次成功：0.65³×0.35≈0.0961。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 前四次失败：0.65⁴≈0.179。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Range of first success",
+        "zh": "2. 首次成功的区间"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t02-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c07-t02-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c07-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.44. X is the trial number of the first success. Find P(X&gt;11). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.53. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.44，X 为首次成功的试验序号。求 P(X&gt;11)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.53，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p></div>"
+        "en": "<p>Independent trials have success probability 0.25. X denotes the first successful trial.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(X≤3). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(3≤X≤6). <small>[3]</small></div>",
+        "zh": "<p>独立试验成功概率0.25，X为首次成功的试验序号。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(X≤3)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(3≤X≤6)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1−0.44)^11 ≈ 0.0017.</p><p><strong>Answer: 0.0017</strong></p></div><div><b>(b)</b> <p>1/0.53 ≈ 1.89.</p><p><strong>Answer: 1.89</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1−0.44)^11 ≈ 0.0017。</p><p><strong>答案：0.0017</strong></p></div><div><b>(b)</b> <p>1/0.53 ≈ 1.89。</p><p><strong>答案：1.89</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 1−0.75³=0.578125. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(X&gt;2)−P(X&gt;6)=0.75²−0.75⁶≈0.385. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 1−0.75³=0.578125。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(X&gt;2)−P(X&gt;6)=0.75²−0.75⁶≈0.385。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Waiting time expectation",
+        "zh": "3. 等待次数的期望"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t02-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c07-t02-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c07-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 7,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.47. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.56. X is the trial number of the first success. Find P(X=15). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.47，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.56，X 为首次成功的试验序号。求 P(X=15)。 保留3位有效数字。</p></div>"
+        "en": "<p>A machine independently completes a task with probability 0.2 on each attempt. X is the number of attempts up to and including the first completion.</p><div style=\"margin:10px 0\"><b>(a)</b> Find E(X). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find Var(X) and SD. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why 5 attempts is not a guarantee. <small>[2]</small></div>",
+        "zh": "<p>机器每次独立尝试完成任务的概率0.2，X为首次完成时累计尝试次数。</p><div style=\"margin:10px 0\"><b>(a)</b> 求E(X)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求方差及标准差。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释为何5次并非保证成功。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1/0.47 ≈ 2.13.</p><p><strong>Answer: 2.13</strong></p></div><div><b>(b)</b> <p>(1−0.56)^14×0.56 ≈ 5.71e-06.</p><p><strong>Answer: 5.71e-06</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1/0.47 ≈ 2.13。</p><p><strong>答案：2.13</strong></p></div><div><b>(b)</b> <p>(1−0.56)^14×0.56 ≈ 5.71e-06。</p><p><strong>答案：5.71e-06</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> For a geometric variable on 1,2,…, E(X)=1/p=5. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Var=(1−p)/p²=0.8/0.04=20; SD≈4.47. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> It is the expected waiting time, not a maximum. P(X&gt;5)=0.8⁵&gt;0. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 取值从1开始的几何分布，E(X)=1/p=5。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Var=(1−p)/p²=20；标准差≈4.47。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 5是期望而非上限；P(X&gt;5)=0.8⁵&gt;0。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Finding p",
+        "zh": "4. 反求p"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c07-t02-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t02-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>X is geometric with constant success probability p. P(X&gt;2)=0.36.</p><div style=\"margin:10px 0\"><b>(a)</b> Find p. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X=3) and E(X). <small>[3]</small></div>",
+        "zh": "<p>X服从成功概率p恒定的几何分布，P(X&gt;2)=0.36。</p><div style=\"margin:10px 0\"><b>(a)</b> 求p。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X=3)及E(X)。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> (1−p)²=0.36; 1−p=0.6 since nonnegative, so p=0.4. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.6²×0.4=0.144; E(X)=1/0.4=2.5. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> (1−p)²=0.36，取非负根得p=0.4。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.144；E(X)=2.5。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Memoryless waiting",
+        "zh": "5. 无记忆等待"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c07-t02-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t02-P5 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>Each independent trial succeeds with probability 0.3. X is the first success trial number.</p><div style=\"margin:10px 0\"><b>(a)</b> Given that the first four trials fail, find the probability that trial 5 succeeds. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X&gt;7 | X&gt;4). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find the least number n of trials for P(X≤n)≥0.99. <small>[3]</small></div>",
+        "zh": "<p>每次独立试验的成功概率为0.3，X为首次成功的试验序号。</p><div style=\"margin:10px 0\"><b>(a)</b> 已知前四次失败，求第5次成功的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X&gt;7 | X&gt;4)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求使P(X≤n)≥0.99的最小试验次数n。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Independence gives 0.3. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.7⁷/0.7⁴=0.7³=0.343. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 0.7ⁿ≤0.01 ⇒ n≥ln(0.01)/ln(0.7)≈12.911; n=13. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 由独立性得0.3。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.7⁷/0.7⁴=0.343。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 0.7ⁿ≤0.01，取对数得n≥12.911，故n=13。 <small>[3]</small></div>"
       }
     }
   ],

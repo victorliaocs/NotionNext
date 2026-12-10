@@ -325,59 +325,97 @@ window.MITS_CONTENT["c04-t05"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Drawing without replacement",
+        "zh": "1. 不放回抽取"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t05-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t05-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t05-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 7,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag contains 11 red and 5 blue balls. Two are drawn without replacement. Find P(both red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag contains 14 red and 5 blue balls. Two are drawn without replacement. Find P(exactly one red). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 11 个、蓝球 5 个，不放回抽两次。求 P(均红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 14 个、蓝球 5 个，不放回抽两次。求 P(恰一红)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>A bag contains 5 red and 3 blue balls. Two are drawn randomly without replacement.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(both red). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(exactly one red). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Given the first ball is blue, find P(second red). <small>[2]</small></div>",
+        "zh": "<p>袋中5红3蓝，随机不放回抽两球。</p><div style=\"margin:10px 0\"><b>(a)</b> 求两球均红的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求恰有一红的概率。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 已知首球蓝，求第二球红的概率。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>11/16×10/15 ≈ 0.458333.</p><p><strong>Answer: 0.458333</strong></p></div><div><b>(b)</b> <p>2×14/19×5/18 ≈ 0.409357.</p><p><strong>Answer: 0.409357</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>11/16×10/15 ≈ 0.458333。</p><p><strong>答案：0.458333</strong></p></div><div><b>(b)</b> <p>2×14/19×5/18 ≈ 0.409357。</p><p><strong>答案：0.409357</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 5/8×4/7=5/14. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 5/8×3/7+3/8×5/7=15/28. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 5/7. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 5/8×4/7=5/14。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 两种顺序相加，得15/28。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 剩7球，其中5红，故5/7。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Comparing replacement rules",
+        "zh": "2. 比较放回规则"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t05-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t05-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t05-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag contains 12 red and 5 blue balls. Two are drawn without replacement. Find P(exactly one red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag contains 15 red and 5 blue balls. Two are drawn without replacement. Find P(at least one red). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 12 个、蓝球 5 个，不放回抽两次。求 P(恰一红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 15 个、蓝球 5 个，不放回抽两次。求 P(至少一红)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>A box has 4 defective and 6 good items. Two are selected at random.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(two defective) with replacement. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the same probability without replacement. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why the second probability is smaller. <small>[2]</small></div>",
+        "zh": "<p>盒中4个次品、6个合格品，随机选两件。</p><div style=\"margin:10px 0\"><b>(a)</b> 求有放回时均为次品的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求不放回时的同一概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释为何第二个概率较小。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>2×12/17×5/16 ≈ 0.441176.</p><p><strong>Answer: 0.441176</strong></p></div><div><b>(b)</b> <p>1−5/20×4/19 ≈ 0.947368.</p><p><strong>Answer: 0.947368</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>2×12/17×5/16 ≈ 0.441176。</p><p><strong>答案：0.441176</strong></p></div><div><b>(b)</b> <p>1−5/20×4/19 ≈ 0.947368。</p><p><strong>答案：0.947368</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> (4/10)²=4/25. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 4/10×3/9=2/15. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> After drawing a defective item without replacement, the remaining defective proportion falls from 4/10 to 3/9. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> (4/10)²=4/25。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 4/10×3/9=2/15。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 不放回取出次品后，剩余次品比例从4/10降至3/9。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Three sequential selections",
+        "zh": "3. 连续三次抽取"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t05-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t05-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t05-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag contains 13 red and 5 blue balls. Two are drawn without replacement. Find P(at least one red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag contains 16 red and 5 blue balls. Two are drawn without replacement. Find P(both red). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 13 个、蓝球 5 个，不放回抽两次。求 P(至少一红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 16 个、蓝球 5 个，不放回抽两次。求 P(均红)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>A bag has 4 white and 5 black counters. Three are drawn without replacement.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(all black). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(exactly two white). <small>[4]</small></div>",
+        "zh": "<p>袋中4白5黑，不放回抽三个。</p><div style=\"margin:10px 0\"><b>(a)</b> 求全黑概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求恰好两个白色的概率。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−5/18×4/17 ≈ 0.934641.</p><p><strong>Answer: 0.934641</strong></p></div><div><b>(b)</b> <p>16/21×15/20 ≈ 0.571429.</p><p><strong>Answer: 0.571429</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−5/18×4/17 ≈ 0.934641。</p><p><strong>答案：0.934641</strong></p></div><div><b>(b)</b> <p>16/21×15/20 ≈ 0.571429。</p><p><strong>答案：0.571429</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 5/9×4/8×3/7=5/42. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Three orders each have probability 4/9×3/8×5/7, total=5/14. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 5/9×4/8×3/7=5/42。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 三种顺序，各概率4/9×3/8×5/7，共5/14。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Changing bags",
+        "zh": "4. 改变袋内组成"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t05-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t05-P4 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>Bag A contains 3 red and 2 blue balls; B contains 1 red and 4 blue. One random ball from A is transferred to B, then one is drawn from B.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the probability of drawing red from B. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Given the final ball is red, find P(transferred red). <small>[3]</small></div>",
+        "zh": "<p>A袋3红2蓝，B袋1红4蓝。随机从A转一球至B，再从B随机取一球。</p><div style=\"margin:10px 0\"><b>(a)</b> 求从B抽红的概率。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 已知最后抽红，求转入球为红的概率。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 3/5×2/6+2/5×1/6=4/15. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Joint=3/5×2/6=1/5; conditional=(1/5)/(4/15)=3/4. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 3/5×2/6+2/5×1/6=4/15。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 联合概率1/5；条件概率3/4。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Stopping rule",
+        "zh": "5. 停止规则"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t05-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t05-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>A bag has 3 red and 4 blue balls. Balls are drawn without replacement until the first red appears.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the probability the first red is on draw 3. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability that at least 3 draws are needed. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> What is the maximum possible number of draws? <small>[1]</small></div>",
+        "zh": "<p>袋中3红4蓝，不放回抽取直至第一次出现红球。</p><div style=\"margin:10px 0\"><b>(a)</b> 求首红出现在第3次的概率。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求至少需要3次抽取的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 最多可能抽几次？ <small>[1]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 4/7×3/6×3/5=6/35. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> First two blue: 4/7×3/6=2/7. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 5: after four blue balls the next must be red. <small>[1]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 4/7×3/6×3/5=6/35。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 前两次均蓝：4/7×3/6=2/7。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 5次：取完四个蓝球后下一球必红。 <small>[1]</small></div>"
       }
     }
   ],

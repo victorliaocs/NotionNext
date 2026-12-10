@@ -325,59 +325,97 @@ window.MITS_CONTENT["c06-t03"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Daily demand",
+        "zh": "1. 每日需求"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t03-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t03-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t03-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 7,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.24, 0.4, 0.36. Find E(X).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.3, 0.4, 0.3. Find E(X²).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.24, 0.4, 0.36。求 E(X)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.3, 0.4, 0.3。求 E(X²)。</p></div>"
+        "en": "<p>X has distribution </p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3/10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2/5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/5</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find E(X) and interpret it as a long-run average. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find E(X²) and Var(X). <small>[4]</small></div>",
+        "zh": "<p>X的分布为</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3/10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2/5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/5</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求E(X)，并解释其长期平均意义。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求E(X²)及Var(X)。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0×0.24+1×0.4+3×0.36 = 1.48.</p><p><strong>Answer: 1.48</strong></p></div><div><b>(b)</b> <p>0²×0.3+1²×0.4+3²×0.3 = 3.1.</p><p><strong>Answer: 3.1</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0×0.24+1×0.4+3×0.36 = 1.48。</p><p><strong>答案：1.48</strong></p></div><div><b>(b)</b> <p>0²×0.3+1²×0.4+3²×0.3 = 3.1。</p><p><strong>答案：3.1</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Σxp=(0)×1/10 + (1)×3/10 + (2)×2/5 + (3)×1/5=17/10. This is the theoretical mean over repeated trials. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σx²p=(0)²×1/10 + (1)²×3/10 + (2)²×2/5 + (3)²×1/5=37/10; Var=37/10−(17/10)²=81/100. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Σxp=17/10，是重复试验的理论长期平均值。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σx²p=37/10；方差=37/10−(17/10)²=81/100。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. A game payoff",
+        "zh": "2. 游戏收益"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t03-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t03-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 7,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.26, 0.4, 0.34. Find E(X²).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.32, 0.4, 0.28. Find Var(X).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.26, 0.4, 0.34。求 E(X²)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.32, 0.4, 0.28。求 Var(X)。</p></div>"
+        "en": "<p>X has distribution </p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">-2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">5</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3/10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/5</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find E(X) and interpret it as a long-run average. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find E(X²) and Var(X). <small>[4]</small></div>",
+        "zh": "<p>X的分布为</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">-2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">5</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Probability / 概率</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3/10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">1/5</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求E(X)，并解释其长期平均意义。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求E(X²)及Var(X)。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0²×0.26+1²×0.4+3²×0.34 = 3.46.</p><p><strong>Answer: 3.46</strong></p></div><div><b>(b)</b> <p>2.92−1.24² = 1.3824.</p><p><strong>Answer: 1.3824</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0²×0.26+1²×0.4+3²×0.34 = 3.46。</p><p><strong>答案：3.46</strong></p></div><div><b>(b)</b> <p>2.92−1.24² = 1.3824。</p><p><strong>答案：1.3824</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Σxp=(-2)×1/2 + (0)×3/10 + (5)×1/5=0. This is the theoretical mean over repeated trials. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σx²p=(-2)²×1/2 + (0)²×3/10 + (5)²×1/5=7; Var=7−(0)²=7. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Σxp=0，是重复试验的理论长期平均值。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σx²p=7；方差=7−(0)²=7。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Unknown probability from expectation",
+        "zh": "3. 由期望反求概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t03-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c06-t03-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c06-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.28, 0.4, 0.32. Find Var(X).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.34, 0.4, 0.26. Find E(X).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.28, 0.4, 0.32。求 Var(X)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.34, 0.4, 0.26。求 E(X)。</p></div>"
+        "en": "<p>X takes 0,1,2 with probabilities a, 0.4, b. E(X)=1.2.</p><div style=\"margin:10px 0\"><b>(a)</b> Find a and b. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find Var(X). <small>[3]</small></div>",
+        "zh": "<p>X取0、1、2，概率为a、0.4、b，E(X)=1.2。</p><div style=\"margin:10px 0\"><b>(a)</b> 求a、b。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求Var(X)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>3.28−1.36² = 1.4304.</p><p><strong>Answer: 1.4304</strong></p></div><div><b>(b)</b> <p>0×0.34+1×0.4+3×0.26 = 1.18.</p><p><strong>Answer: 1.18</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>3.28−1.36² = 1.4304。</p><p><strong>答案：1.4304</strong></p></div><div><b>(b)</b> <p>0×0.34+1×0.4+3×0.26 = 1.18。</p><p><strong>答案：1.18</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.4+2b=1.2 ⇒ b=0.4; a=1−0.4−0.4=0.2. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> E(X²)=0.4+4×0.4=2; Var=2−1.2²=0.56. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0.4+2b=1.2，故b=0.4；a=0.2。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> E(X²)=2；Var=2−1.2²=0.56。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Transforming a random variable",
+        "zh": "4. 随机变量的变换"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c06-t03-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>A random variable X has E(X)=4 and Var(X)=2.5. Define Y=12−2X.</p><div style=\"margin:10px 0\"><b>(a)</b> Find E(Y). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find Var(Y) and its standard deviation. <small>[3]</small></div>",
+        "zh": "<p>随机变量X满足E(X)=4、Var(X)=2.5，定义Y=12−2X。</p><div style=\"margin:10px 0\"><b>(a)</b> 求E(Y)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求Var(Y)及标准差。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 12−2E(X)=4. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Var(Y)=(−2)²Var(X)=10; SD=√10≈3.16. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 12−2E(X)=4。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Var(Y)=4×2.5=10；标准差≈3.16。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Fair entry fee",
+        "zh": "5. 公平入场费用"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c06-t03-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P5 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>A game pays prizes £0, £4, £10 with probabilities 0.5, 0.4, 0.1. The entry fee is c pounds.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the expected prize. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find c for a fair game, meaning expected net gain is zero. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find the variance of the net gain at this fee. <small>[4]</small></div>",
+        "zh": "<p>游戏奖金为0、4、10英镑，概率0.5、0.4、0.1，入场费c英镑。</p><div style=\"margin:10px 0\"><b>(a)</b> 求奖金期望。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求公平游戏（净收益期望为0）的c。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求此费用下净收益的方差。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0×0.5+4×0.4+10×0.1=2.6 pounds. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> E(prize−c)=2.6−c=0 ⇒ c=2.6. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> E(prize²)=16×0.4+100×0.1=16.4; Var=16.4−2.6²=9.64. Subtracting c leaves variance unchanged. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0×0.5+4×0.4+10×0.1=2.6英镑。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 2.6−c=0，故c=2.6。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> E(奖金²)=16.4；方差=16.4−2.6²=9.64，减常数不改变方差。 <small>[4]</small></div>"
       }
     }
   ],

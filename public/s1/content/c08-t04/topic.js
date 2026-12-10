@@ -325,59 +325,97 @@ window.MITS_CONTENT["c08-t04"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Approximating a lower tail",
+        "zh": "1. 近似左尾概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c08-t04-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c08-t04-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c08-t04-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(150, 0.4). Use a normal approximation with continuity correction to estimate P(X≤62). (3 s.f.).</p></div><div><b>(b)</b> <p>X ~ B(180, 0.4). Use a normal approximation with continuity correction to estimate P(X≥74). (3 s.f.).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(150, 0.4)。用带连续性修正的正态近似估计 P(X≤62)。（3位有效数字）。</p></div><div><b>(b)</b> <p>X ~ B(180, 0.4)。用带连续性修正的正态近似估计 P(X≥74)。（3位有效数字）。</p></div>"
+        "en": "<p>X~B(200,0.35). Use a normal approximation and give probabilities to 3 s.f.</p><div style=\"margin:10px 0\"><b>(a)</b> Check whether a normal approximation is reasonable, using np and n(1−p)≥5. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> State the approximating normal distribution. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Estimate P(X≤75) using continuity correction. <small>[4]</small></div>",
+        "zh": "<p>X~B(200,0.35)，使用正态近似，概率保留3位有效数字。</p><div style=\"margin:10px 0\"><b>(a)</b> 用np和n(1−p)≥5检查正态近似是否合理。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 写出近似正态分布。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 用连续性修正估计P(X≤75)。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Φ((62.5−60)/√36) ≈ 0.662. Exact binomial probability for comparison: 0.66315.</p><p><strong>Answer: 0.662</strong></p></div><div><b>(b)</b> <p>1−Φ((73.5−72)/√43.2) ≈ 0.41. Exact binomial probability for comparison: 0.407907.</p><p><strong>Answer: 0.41</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>Φ((62.5−60)/√36) ≈ 0.662。 精确二项概率（对照）：0.66315。</p><p><strong>答案：0.662</strong></p></div><div><b>(b)</b> <p>1−Φ((73.5−72)/√43.2) ≈ 0.41。 精确二项概率（对照）：0.407907。</p><p><strong>答案：0.41</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> np=70, n(1−p)=130, both exceed 5. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Y~N(70,45.5), where variance=np(1−p)=45.5. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> P(Y&lt;75.5); z=(75.5−70)/√45.5≈0.81537; Φ(z)≈0.793. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> np=70，n(1−p)=130，均超过5。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Y~N(70,45.5)，方差45.5。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 修正为P(Y&lt;75.5)；z≈0.81537；Φ(z)≈0.793。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Approximating an upper tail",
+        "zh": "2. 近似右尾概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c08-t04-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c08-t04-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c08-t04-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(160, 0.4). Use a normal approximation with continuity correction to estimate P(X≥66). (3 s.f.).</p></div><div><b>(b)</b> <p>X ~ B(190, 0.4). Use a normal approximation with continuity correction to estimate P(73≤X≤78). (3 s.f.).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(160, 0.4)。用带连续性修正的正态近似估计 P(X≥66)。（3位有效数字）。</p></div><div><b>(b)</b> <p>X ~ B(190, 0.4)。用带连续性修正的正态近似估计 P(73≤X≤78)。（3位有效数字）。</p></div>"
+        "en": "<p>X~B(120,0.4).</p><div style=\"margin:10px 0\"><b>(a)</b> Find the mean and variance. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Use a continuity correction to estimate P(X≥55). <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why 54.5, not 55.5, is used. <small>[2]</small></div>",
+        "zh": "<p>X~B(120,0.4)。</p><div style=\"margin:10px 0\"><b>(a)</b> 求均值与方差。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 用连续性修正估计P(X≥55)。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释为何使用54.5而非55.5。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−Φ((65.5−64)/√38.4) ≈ 0.404. Exact binomial probability for comparison: 0.402448.</p><p><strong>Answer: 0.404</strong></p></div><div><b>(b)</b> <p>Φ((78.5−76)/√45.6)−Φ((72.5−76)/√45.6) ≈ 0.342. Exact binomial probability for comparison: 0.342478.</p><p><strong>Answer: 0.342</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−Φ((65.5−64)/√38.4) ≈ 0.404。 精确二项概率（对照）：0.402448。</p><p><strong>答案：0.404</strong></p></div><div><b>(b)</b> <p>Φ((78.5−76)/√45.6)−Φ((72.5−76)/√45.6) ≈ 0.342。 精确二项概率（对照）：0.342478。</p><p><strong>答案：0.342</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> μ=48; variance=28.8. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Approximate P(Y&gt;54.5). z=(54.5−48)/√28.8≈1.21120; 1−Φ(z)≈0.113. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> The bin for integer 55 starts at 54.5, and the event includes 55. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> μ=48；方差28.8。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 修正为P(Y&gt;54.5)，z≈1.21120；右尾≈0.113。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 整数55对应区间从54.5开始，而事件包含55。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Approximating an interval",
+        "zh": "3. 近似区间概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c08-t04-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c08-t04-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c08-t04-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(170, 0.4). Use a normal approximation with continuity correction to estimate P(65≤X≤70). (3 s.f.).</p></div><div><b>(b)</b> <p>X ~ B(200, 0.4). Use a normal approximation with continuity correction to estimate P(X≤82). (3 s.f.).</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(170, 0.4)。用带连续性修正的正态近似估计 P(65≤X≤70)。（3位有效数字）。</p></div><div><b>(b)</b> <p>X ~ B(200, 0.4)。用带连续性修正的正态近似估计 P(X≤82)。（3位有效数字）。</p></div>"
+        "en": "<p>X~B(150,0.6).</p><div style=\"margin:10px 0\"><b>(a)</b> State the approximating normal model. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Use continuity correction to estimate P(85≤X≤95). <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Estimate P(X&lt;85 or X&gt;95). <small>[2]</small></div>",
+        "zh": "<p>X~B(150,0.6)。</p><div style=\"margin:10px 0\"><b>(a)</b> 写出近似正态模型。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 用连续性修正估计P(85≤X≤95)。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 估计P(X&lt;85或X&gt;95)。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Φ((70.5−68)/√40.8)−Φ((64.5−68)/√40.8) ≈ 0.36. Exact binomial probability for comparison: 0.360628.</p><p><strong>Answer: 0.36</strong></p></div><div><b>(b)</b> <p>Φ((82.5−80)/√48) ≈ 0.641. Exact binomial probability for comparison: 0.642408.</p><p><strong>Answer: 0.641</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>Φ((70.5−68)/√40.8)−Φ((64.5−68)/√40.8) ≈ 0.36。 精确二项概率（对照）：0.360628。</p><p><strong>答案：0.36</strong></p></div><div><b>(b)</b> <p>Φ((82.5−80)/√48) ≈ 0.641。 精确二项概率（对照）：0.642408。</p><p><strong>答案：0.641</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Y~N(90,36), SD=6. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(84.5&lt;Y&lt;95.5); z limits -0.91667 and 0.91667; difference≈0.641. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Complement≈0.359. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Y~N(90,36)，标准差6。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 修正为84.5&lt;Y&lt;95.5；z界限-0.91667与0.91667；概率≈0.641。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 取补集≈0.359。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Single-value probability",
+        "zh": "4. 单个整数的概率"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c08-t04-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t04-P4 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>X~B(100,0.5).</p><div style=\"margin:10px 0\"><b>(a)</b> Estimate P(X=50) using a continuity correction. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Calculate the exact binomial probability and compare. <small>[4]</small></div>",
+        "zh": "<p>X~B(100,0.5)。</p><div style=\"margin:10px 0\"><b>(a)</b> 使用连续性修正估计P(X=50)。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求精确二项概率并比较。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Y~N(50,25); use 49.5&lt;Y&lt;50.5, z limits ±0.1. Approximation≈0.0797. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(100,50)/2¹⁰⁰≈0.079589; normal≈0.079656. Absolute difference≈0.000066. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Y~N(50,25)；修正为49.5&lt;Y&lt;50.5，z界限±0.1；近似≈0.0797。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(100,50)/2¹⁰⁰≈0.079589；正态≈0.079656；绝对误差≈0.000066。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. When not to approximate",
+        "zh": "5. 何时不宜近似"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c08-t04-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c08-t04-P5 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>A~B(80,0.02) and B~B(80,0.45). Use the rule np≥5 and n(1−p)≥5.</p><div style=\"margin:10px 0\"><b>(a)</b> Decide which model meets the rule. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> For A, calculate P(A≥1) exactly (then round to 3 s.f.). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why the normal distribution can be a poor model for A. <small>[2]</small></div>",
+        "zh": "<p>A~B(80,0.02)，B~B(80,0.45)，采用np≥5及n(1−p)≥5的经验规则。</p><div style=\"margin:10px 0\"><b>(a)</b> 判断哪一模型符合规则。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 对于A，精确计算P(A≥1)后保留3位有效数字。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释正态分布为何可能不适合A。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> A: np=1.6, nq=78.4, fails. B: np=36, nq=44, passes. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−0.98⁸⁰≈0.801. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> The binomial with small np is strongly right-skewed and bounded below by zero; a symmetric continuous normal may misrepresent the tail. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> A：1.6、78.4，不满足；B：36、44，满足。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−0.98⁸⁰≈0.801。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> np较小的二项分布明显右偏且有零下界；对称连续正态模型可能不能准确表示尾部。 <small>[2]</small></div>"
       }
     }
   ],

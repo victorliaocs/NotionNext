@@ -325,59 +325,97 @@ window.MITS_CONTENT["c04-t04"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Survey conditional probability",
+        "zh": "1. 调查条件概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t04-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t04-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t04-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>In a survey of 43 people, 21 like A, 25 like B and 13 like both. Find P(A|B).</p></div><div><b>(b)</b> <p>In a survey of 46 people, 24 like A, 28 like B and 16 like both. Find P(B|A). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>调查 43 人，喜欢A的 21 人、喜欢B的 25 人、两者都喜欢的 13 人。求 P(A|B)。</p></div><div><b>(b)</b> <p>调查 46 人，喜欢A的 24 人、喜欢B的 28 人、两者都喜欢的 16 人。求 P(B|A)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>A survey of 100 students: 55 study music, 40 study art, 25 study both.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(music|art). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(art|music) and explain the different denominator. <small>[3]</small></div>",
+        "zh": "<p>调查100名学生：55人学音乐，40人学美术，25人两者都学。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(音乐|美术)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(美术|音乐)，解释分母不同的原因。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>13/25 = 0.52.</p><p><strong>Answer: 0.52</strong></p></div><div><b>(b)</b> <p>16/24 ≈ 0.666667.</p><p><strong>Answer: 0.666667</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>13/25 = 0.52。</p><p><strong>答案：0.52</strong></p></div><div><b>(b)</b> <p>16/24 ≈ 0.666667。</p><p><strong>答案：0.666667</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 25/40=5/8. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 25/55=5/11; now the conditioning group consists of music students. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 25/40=5/8。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 25/55=5/11；此时条件样本空间为学音乐者。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Two-way table",
+        "zh": "2. 双向列联表"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t04-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t04-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t04-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 7,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>In a survey of 44 people, 22 like A, 26 like B and 14 like both. Find P(B|A). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>In a survey of 47 people, 25 like A, 29 like B and 17 like both. Find P(B|not A). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>调查 44 人，喜欢A的 22 人、喜欢B的 26 人、两者都喜欢的 14 人。求 P(B|A)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>调查 47 人，喜欢A的 25 人、喜欢B的 29 人、两者都喜欢的 17 人。求 P(B|非A)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>The following table summarises 120 devices.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\"></th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Pass / 合格</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Fail / 不合格</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">A</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">50</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">B</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">45</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">15</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find P(fail|A). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(B|fail). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Is failure independent of type A? <small>[3]</small></div>",
+        "zh": "<p>下表总结120台设备。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\"></th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Pass / 合格</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Fail / 不合格</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">A</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">50</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">B</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">45</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">15</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求P(不合格|A)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(B|不合格)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 不合格与A型独立吗？ <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>14/22 ≈ 0.636364.</p><p><strong>Answer: 0.636364</strong></p></div><div><b>(b)</b> <p>12/22 ≈ 0.545455.</p><p><strong>Answer: 0.545455</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>14/22 ≈ 0.636364。</p><p><strong>答案：0.636364</strong></p></div><div><b>(b)</b> <p>12/22 ≈ 0.545455。</p><p><strong>答案：0.545455</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 10/60=1/6. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 15/25=3/5. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Overall P(fail)=25/120=5/24, different from 1/6; not independent. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 10/60=1/6。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 15/25=3/5。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 总体不合格概率5/24，不等于1/6，故不独立。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Using the multiplication rule",
+        "zh": "3. 使用乘法公式"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t04-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t04-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t04-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>In a survey of 45 people, 23 like A, 27 like B and 15 like both. Find P(B|not A). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>In a survey of 48 people, 26 like A, 30 like B and 18 like both. Find P(A|B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>调查 45 人，喜欢A的 23 人、喜欢B的 27 人、两者都喜欢的 15 人。求 P(B|非A)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>调查 48 人，喜欢A的 26 人、喜欢B的 30 人、两者都喜欢的 18 人。求 P(A|B)。</p></div>"
+        "en": "<p>P(A)=0.4, P(B|A)=0.7, P(B|A′)=0.2.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(A∩B) and P(A′∩B). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(B) and P(A|B). <small>[3]</small></div>",
+        "zh": "<p>P(A)=0.4，P(B|A)=0.7，P(B|A′)=0.2。</p><div style=\"margin:10px 0\"><b>(a)</b> 求两个交集概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(B)及P(A|B)。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>12/22 ≈ 0.545455.</p><p><strong>Answer: 0.545455</strong></p></div><div><b>(b)</b> <p>18/30 = 0.6.</p><p><strong>Answer: 0.6</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>12/22 ≈ 0.545455。</p><p><strong>答案：0.545455</strong></p></div><div><b>(b)</b> <p>18/30 = 0.6。</p><p><strong>答案：0.6</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.4×0.7=0.28; 0.6×0.2=0.12. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(B)=0.28+0.12=0.40; P(A|B)=0.28/0.4=0.7. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0.4×0.7=0.28；0.6×0.2=0.12。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(B)=0.40；P(A|B)=0.28/0.4=0.7。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Conditional die outcomes",
+        "zh": "4. 骰子的条件结果"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t04-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t04-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>A fair die is rolled. A is a score greater than 3; B is an even score.</p><div style=\"margin:10px 0\"><b>(a)</b> List the outcomes in B and in A∩B. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(A|B) and compare with P(A). <small>[3]</small></div>",
+        "zh": "<p>掷公平骰子。A为点数大于3，B为偶数。</p><div style=\"margin:10px 0\"><b>(a)</b> 列出B与A∩B的结果。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(A|B)并与P(A)比较。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> B={2,4,6}; A∩B={4,6}. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 2/3 compared with 3/6=1/2; knowing B changes the probability. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> B={2,4,6}；A∩B={4,6}。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 2/3与1/2不同，已知B会改变A的概率。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Reverse conditioning",
+        "zh": "5. 逆向条件概率"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t04-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t04-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Factory A supplies 70% of items and has a 2% defect rate. Factory B supplies the rest with a 5% defect rate.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the overall defect probability. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A selected item is defective. Find the probability it came from B. <small>[3]</small></div>",
+        "zh": "<p>工厂A供应70%，次品率2%；B供应其余30%，次品率5%。</p><div style=\"margin:10px 0\"><b>(a)</b> 求总次品概率。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 已知选中次品，求来自B的概率。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.7×0.02+0.3×0.05=0.029. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.015/0.029=15/29≈0.517. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0.014+0.015=0.029。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.015/0.029=15/29≈0.517。 <small>[3]</small></div>"
       }
     }
   ],

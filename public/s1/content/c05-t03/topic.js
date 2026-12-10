@@ -325,59 +325,97 @@ window.MITS_CONTENT["c05-t03"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Committee selection",
+        "zh": "1. 委员会选择"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t03-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t03-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>How many unordered groups of 3 can be chosen from 13 people?</p></div><div><b>(b)</b> <p>How many distinct pairs can be formed from 16 people?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 13 人中选3人组成无序小组，有多少种？</p></div><div><b>(b)</b> <p>16 人可组成多少不同的二人组？</p></div>"
+        "en": "<p>A committee of four is selected from nine students.</p><div style=\"margin:10px 0\"><b>(a)</b> How many committees are possible? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many include a particular student? <small>[2]</small></div>",
+        "zh": "<p>从9名学生中选4人组成委员会。</p><div style=\"margin:10px 0\"><b>(a)</b> 共有多少种委员会？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 多少种包含指定学生？ <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>13!/(3!×10!) = 286.</p><p><strong>Answer: 286</strong></p></div><div><b>(b)</b> <p>16×15/2 = 120.</p><p><strong>Answer: 120</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>13!/(3!×10!) = 286。</p><p><strong>答案：286</strong></p></div><div><b>(b)</b> <p>16×15/2 = 120。</p><p><strong>答案：120</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(9,4)=9!/(4!5!)=126. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Fix that student, choose 3 from remaining 8: C(8,3)=56. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(9,4)=9!/(4!5!)=126。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 固定该学生，其余8人选3人：C(8,3)=56。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Choosing subjects",
+        "zh": "2. 选科"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t03-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t03-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>How many distinct pairs can be formed from 14 people?</p></div><div><b>(b)</b> <p>Choose a group of 3 from 17 people including one specified person. How many groups?</p></div>",
-        "zh": "<div><b>(a)</b> <p>14 人可组成多少不同的二人组？</p></div><div><b>(b)</b> <p>从 17 人中选3人，必须包含指定一人，有多少种？</p></div>"
+        "en": "<p>A student chooses two sciences from five and three humanities from six.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number of choices. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many choices include one specified science and exclude one specified humanity? <small>[3]</small></div>",
+        "zh": "<p>学生从5门科学选2门、6门人文选3门。</p><div style=\"margin:10px 0\"><b>(a)</b> 求选课方案数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 多少方案包含指定科学课且不含指定人文课？ <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>14×13/2 = 91.</p><p><strong>Answer: 91</strong></p></div><div><b>(b)</b> <p>C(16,2) = 120.</p><p><strong>Answer: 120</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>14×13/2 = 91。</p><p><strong>答案：91</strong></p></div><div><b>(b)</b> <p>C(16,2) = 120。</p><p><strong>答案：120</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(5,2)×C(6,3)=10×20=200. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(4,1)×C(5,3)=4×10=40. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(5,2)×C(6,3)=200。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(4,1)×C(5,3)=40。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. At least one specialist",
+        "zh": "3. 至少一名专家"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t03-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t03-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose a group of 3 from 15 people including one specified person. How many groups?</p></div><div><b>(b)</b> <p>How many unordered groups of 3 can be chosen from 18 people?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 15 人中选3人，必须包含指定一人，有多少种？</p></div><div><b>(b)</b> <p>从 18 人中选3人组成无序小组，有多少种？</p></div>"
+        "en": "<p>A team of five is chosen from six specialists and four trainees.</p><div style=\"margin:10px 0\"><b>(a)</b> How many teams have exactly two specialists? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many have at least four specialists? <small>[3]</small></div>",
+        "zh": "<p>从6名专家和4名实习生中选5人。</p><div style=\"margin:10px 0\"><b>(a)</b> 恰有两名专家的队伍有多少？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 至少四名专家的队伍有多少？ <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(14,2) = 91.</p><p><strong>Answer: 91</strong></p></div><div><b>(b)</b> <p>18!/(3!×15!) = 816.</p><p><strong>Answer: 816</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(14,2) = 91。</p><p><strong>答案：91</strong></p></div><div><b>(b)</b> <p>18!/(3!×15!) = 816。</p><p><strong>答案：816</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(6,2)C(4,3)=15×4=60. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(6,4)C(4,1)+C(6,5)=60+6=66. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(6,2)C(4,3)=60。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(6,4)C(4,1)+C(6,5)=66。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Unordered pairs",
+        "zh": "4. 无序配对"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t03-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t03-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>Every pair of players in a league plays exactly one match. There are 45 matches.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number of players n. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Three new players join. How many additional matches are required? <small>[2]</small></div>",
+        "zh": "<p>联赛任意两名选手恰比赛一次，共45场。</p><div style=\"margin:10px 0\"><b>(a)</b> 求选手人数n。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 加入三名新选手，需要增加多少比赛？ <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(n,2)=45 ⇒ n(n−1)=90 ⇒ (n−10)(n+9)=0; n=10. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(13,2)−45=78−45=33 (or 3×10+C(3,2)). <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(n,2)=45，解(n−10)(n+9)=0，得n=10。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(13,2)−45=33（或3×10+C(3,2)）。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Symmetry of combinations",
+        "zh": "5. 组合数对称性"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t03-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t03-P5 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>A set contains 12 distinct objects.</p><div style=\"margin:10px 0\"><b>(a)</b> Explain why C(12,5)=C(12,7). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find C(12,5) and the number of 5-object selections avoiding two specified objects. <small>[3]</small></div>",
+        "zh": "<p>集合有12个不同物品。</p><div style=\"margin:10px 0\"><b>(a)</b> 解释为何C(12,5)=C(12,7)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求C(12,5)及不含两个指定物品的5物品选法数。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Each choice of 5 uniquely determines its 7-object complement. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(12,5)=792; avoiding both leaves 10, C(10,5)=252. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 每个5物品选择唯一确定由其余7个物品组成的补集。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(12,5)=792；排除两物品后从10选5，得252。 <small>[3]</small></div>"
       }
     }
   ],

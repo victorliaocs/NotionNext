@@ -325,59 +325,97 @@ window.MITS_CONTENT["c03-t02"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Quartiles of raw data",
+        "zh": "1. 原始数据的四分位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t02-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t02-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t02-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered data: 9, 11, 13, 15, 17, 28, 32, 36. Using medians of the lower and upper halves, find Q1.</p></div><div><b>(b)</b> <p>Ordered data: 12, 14, 16, 18, 20, 34, 38, 42. Using medians of the lower and upper halves, find Q3.</p></div>",
-        "zh": "<div><b>(a)</b> <p>排序数据：9, 11, 13, 15, 17, 28, 32, 36。采用上下半组中位数法求 Q1。</p></div><div><b>(b)</b> <p>排序数据：12, 14, 16, 18, 20, 34, 38, 42。采用上下半组中位数法求 Q3。</p></div>"
+        "en": "<p>Scores: 7, 9, 11, 13, 18, 20, 22, 30. Use medians of the lower and upper halves.</p><div style=\"margin:10px 0\"><b>(a)</b> Find Q1, median and Q3. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the IQR and range. <small>[2]</small></div>",
+        "zh": "<p>成绩：7、9、11、13、18、20、22、30。采用上下半组的中位数。</p><div style=\"margin:10px 0\"><b>(a)</b> 求Q1、中位数和Q3。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求四分位距及极差。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(11+13)/2 = 12.</p><p><strong>Answer: 12</strong></p></div><div><b>(b)</b> <p>(34+38)/2 = 36.</p><p><strong>Answer: 36</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(11+13)/2 = 12。</p><p><strong>答案：12</strong></p></div><div><b>(b)</b> <p>(34+38)/2 = 36。</p><p><strong>答案：36</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Q1=(9+11)/2=10, median=(13+18)/2=15.5, Q3=(20+22)/2=21. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> IQR=21−10=11; range=30−7=23. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Q1=10，中位数15.5，Q3=21。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 四分位距11；极差23。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Grouped quartiles",
+        "zh": "2. 分组四分位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t02-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t02-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered data: 10, 12, 14, 16, 18, 30, 34, 38. Using medians of the lower and upper halves, find Q3.</p></div><div><b>(b)</b> <p>Ordered data: 13, 15, 17, 19, 21, 36, 40, 44. Using medians of the lower and upper halves, find the IQR.</p></div>",
-        "zh": "<div><b>(a)</b> <p>排序数据：10, 12, 14, 16, 18, 30, 34, 38。采用上下半组中位数法求 Q3。</p></div><div><b>(b)</b> <p>排序数据：13, 15, 17, 19, 21, 36, 40, 44。采用上下半组中位数法求 四分位距。</p></div>"
+        "en": "<p>There are 100 observations. Assume uniformity within each class.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">40</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 40</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Estimate Q1 and Q3. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the estimated IQR. <small>[2]</small></div>",
+        "zh": "<p>共有100个观测值，假设组内均匀分布。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">40</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 40</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 估计Q1和Q3。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求估计四分位距。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(30+34)/2 = 32.</p><p><strong>Answer: 32</strong></p></div><div><b>(b)</b> <p>38 − 16 = 22.</p><p><strong>Answer: 22</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(30+34)/2 = 32。</p><p><strong>答案：32</strong></p></div><div><b>(b)</b> <p>38 − 16 = 22。</p><p><strong>答案：22</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Q1=10+10(25−10)/30=15; Q3=20+10(75−40)/40=28.75. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 28.75−15=13.75. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Q1=10+10(25−10)/30=15；Q3=20+10(75−40)/40=28.75。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 28.75−15=13.75。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Percentile interpretation",
+        "zh": "3. 百分位数的解释"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t02-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t02-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t02-P3 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered data: 11, 13, 15, 17, 19, 32, 36, 40. Using medians of the lower and upper halves, find the IQR.</p></div><div><b>(b)</b> <p>Ordered data: 14, 16, 18, 20, 22, 38, 42, 46. Using medians of the lower and upper halves, find Q1.</p></div>",
-        "zh": "<div><b>(a)</b> <p>排序数据：11, 13, 15, 17, 19, 32, 36, 40。采用上下半组中位数法求 四分位距。</p></div><div><b>(b)</b> <p>排序数据：14, 16, 18, 20, 22, 38, 42, 46。采用上下半组中位数法求 Q1。</p></div>"
+        "en": "<p>In a continuous distribution of 200 observations, the 20th and 85th percentiles are 12 and 36. Assume no ties at these boundaries.</p><div style=\"margin:10px 0\"><b>(a)</b> Estimate the number below 12 and above 36. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Estimate the number between 12 and 36. <small>[2]</small></div>",
+        "zh": "<p>200个连续观测值的第20和第85百分位数为12和36，假设边界处无重复值。</p><div style=\"margin:10px 0\"><b>(a)</b> 估计小于12及大于36的数量。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 估计12与36之间的数量。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>34 − 14 = 20.</p><p><strong>Answer: 20</strong></p></div><div><b>(b)</b> <p>(16+18)/2 = 17.</p><p><strong>Answer: 17</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>34 − 14 = 20。</p><p><strong>答案：20</strong></p></div><div><b>(b)</b> <p>(16+18)/2 = 17。</p><p><strong>答案：17</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Below: 0.20×200=40; above: 0.15×200=30. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> (0.85−0.20)×200=130. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 小于12：40；大于36：30。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> (0.85−0.20)×200=130。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Comparing five-number summaries",
+        "zh": "4. 比较五数概括"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c03-t02-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t02-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>Two groups have the following summaries.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Group / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Min</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Q1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Median</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Q3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Max</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">A</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">22</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">35</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">B</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">12</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">42</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Calculate the IQR for each. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Compare typical value and middle-half spread. <small>[3]</small></div>",
+        "zh": "<p>两组数据的五数概括如下。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Group / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Min</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Q1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Median</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Q3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Max</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">A</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">22</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">35</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">B</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">12</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">42</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求两组四分位距。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 比较典型值与中间一半的离散程度。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> A:22−10=12; B:30−12=18. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> B has higher median (20 vs 18) and larger IQR (18 vs 12). <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> A：12；B：18。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> B的中位数更高（20对18），四分位距更大（18对12）。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Detecting potential outliers",
+        "zh": "5. 识别潜在异常值"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c03-t02-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t02-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>A sample has Q1=14, Q3=22. Use the 1.5×IQR rule for potential outliers.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the IQR and the lower and upper fences. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Which of 1, 2, 28, 34, 39 are flagged? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Should a flagged value automatically be deleted? <small>[1]</small></div>",
+        "zh": "<p>样本的Q1=14，Q3=22，采用1.5倍四分位距规则判断潜在异常值。</p><div style=\"margin:10px 0\"><b>(a)</b> 求四分位距及上下界。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1、2、28、34、39中哪些被标记为潜在异常值？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 是否应自动删除标记值？ <small>[1]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> IQR=8; lower=14−12=2; upper=22+12=34. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1 and 39 are strictly outside the fences. 2 and 34 are on the fences. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> No. Investigate whether it is an error or a genuine extreme observation. <small>[1]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 四分位距8；下界2，上界34。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1与39严格在界外；2与34位于界上。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 不应。应检查其为测量错误还是真实极端观测。 <small>[1]</small></div>"
       }
     }
   ],

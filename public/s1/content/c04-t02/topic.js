@@ -325,59 +325,97 @@ window.MITS_CONTENT["c04-t02"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Disjoint outcomes",
+        "zh": "1. 互斥结果"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t02-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t02-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t02-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A and B are mutually exclusive, P(A)=0.34, P(B)=0.35. Find P(A∪B).</p></div><div><b>(b)</b> <p>P(A)=0.4, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>A与B互斥，P(A)=0.34，P(B)=0.35。求 P(A∪B)。</p></div><div><b>(b)</b> <p>P(A)=0.4，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p></div>"
+        "en": "<p>One fair die is rolled. A is an even score; B is a score of 5.</p><div style=\"margin:10px 0\"><b>(a)</b> Explain why A and B are mutually exclusive. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(A∪B) and P(neither). <small>[2]</small></div>",
+        "zh": "<p>掷一枚公平骰子。A为偶数，B为5。</p><div style=\"margin:10px 0\"><b>(a)</b> 解释A与B为何互斥。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(A∪B)及两者均不发生的概率。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0.34+0.35 = 0.69.</p><p><strong>Answer: 0.69</strong></p></div><div><b>(b)</b> <p>0.4+0.35−0.1 = 0.65.</p><p><strong>Answer: 0.65</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0.34+0.35 = 0.69。</p><p><strong>答案：0.69</strong></p></div><div><b>(b)</b> <p>0.4+0.35−0.1 = 0.65。</p><p><strong>答案：0.65</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> A={2,4,6}, B={5}; no shared outcome. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 3/6+1/6=2/3; complement 1/3. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> A={2,4,6}，B={5}；无共同结果。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 3/6+1/6=2/3；补集1/3。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Club membership",
+        "zh": "2. 社团成员"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t02-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t02-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>P(A)=0.36, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p></div><div><b>(b)</b> <p>P(A)=0.42, P(B)=0.35, P(A∪B)=0.67. Find P(A∩B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>P(A)=0.36，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p></div><div><b>(b)</b> <p>P(A)=0.42，P(B)=0.35，P(A∪B)=0.67。求 P(A∩B)。</p></div>"
+        "en": "<p>Of 80 students, 42 play tennis, 35 swim, and 18 do both.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number in exactly one activity. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(at least one) and P(neither). <small>[3]</small></div>",
+        "zh": "<p>80名学生中42人打网球、35人游泳、18人两者都参加。</p><div style=\"margin:10px 0\"><b>(a)</b> 求恰参加一项的人数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求至少一项及均不参加的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0.36+0.35−0.1 = 0.61.</p><p><strong>Answer: 0.61</strong></p></div><div><b>(b)</b> <p>0.42+0.35−0.67 = 0.1.</p><p><strong>Answer: 0.1</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0.36+0.35−0.1 = 0.61。</p><p><strong>答案：0.61</strong></p></div><div><b>(b)</b> <p>0.42+0.35−0.67 = 0.1。</p><p><strong>答案：0.1</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Tennis only 24; swimming only 17; total 41. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Union count=42+35−18=59; probabilities 59/80 and 21/80. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 仅网球24人，仅游泳17人，共41人。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 并集人数59；概率59/80、21/80。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Finding the overlap",
+        "zh": "3. 反求交集"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t02-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t02-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>P(A)=0.38, P(B)=0.35, P(A∪B)=0.63. Find P(A∩B).</p></div><div><b>(b)</b> <p>A and B are mutually exclusive, P(A)=0.44, P(B)=0.35. Find P(A∪B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>P(A)=0.38，P(B)=0.35，P(A∪B)=0.63。求 P(A∩B)。</p></div><div><b>(b)</b> <p>A与B互斥，P(A)=0.44，P(B)=0.35。求 P(A∪B)。</p></div>"
+        "en": "<p>P(A)=0.58, P(B)=0.43 and P(A∪B)=0.76.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(A∩B). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability that exactly one event occurs. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Are A and B mutually exclusive? <small>[1]</small></div>",
+        "zh": "<p>P(A)=0.58，P(B)=0.43，P(A∪B)=0.76。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(A∩B)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求恰有一个事件发生的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> A与B互斥吗？ <small>[1]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>0.38+0.35−0.63 = 0.1.</p><p><strong>Answer: 0.1</strong></p></div><div><b>(b)</b> <p>0.44+0.35 = 0.79.</p><p><strong>Answer: 0.79</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>0.38+0.35−0.63 = 0.1。</p><p><strong>答案：0.1</strong></p></div><div><b>(b)</b> <p>0.44+0.35 = 0.79。</p><p><strong>答案：0.79</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 0.58+0.43−0.76=0.25. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.76−0.25=0.51. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> No, because P(A∩B)=0.25&gt;0. <small>[1]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 0.58+0.43−0.76=0.25。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.76−0.25=0.51。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 不互斥，因为交集概率大于0。 <small>[1]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Venn diagram completion",
+        "zh": "4. 补全韦恩图"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t02-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>The probability outside A∪B is 0.17; A only is 0.28; B only is 0.34.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the intersection. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(A), P(B), P(A∪B). <small>[3]</small></div>",
+        "zh": "<p>A∪B外的概率0.17，仅A为0.28，仅B为0.34。</p><div style=\"margin:10px 0\"><b>(a)</b> 求交集概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(A)、P(B)、P(A∪B)。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 1−0.17−0.28−0.34=0.21. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A=0.49, B=0.55, union=0.83. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 1−0.17−0.28−0.34=0.21。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A=0.49，B=0.55，并集0.83。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Feasibility of probabilities",
+        "zh": "5. 概率的可行性"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t02-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>P(A)=0.75 and P(B)=0.60.</p><div style=\"margin:10px 0\"><b>(a)</b> Show that A and B cannot be mutually exclusive. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the smallest and largest possible P(A∩B). <small>[4]</small></div>",
+        "zh": "<p>P(A)=0.75，P(B)=0.60。</p><div style=\"margin:10px 0\"><b>(a)</b> 证明A与B不可能互斥。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求交集概率的最小及最大可能值。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> If disjoint, P(A∪B)=1.35&gt;1, impossible. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Union ≤1 implies intersection ≥0.35; intersection ≤ min(0.75,0.60)=0.60. Both bounds are attainable. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 若互斥，并集概率1.35&gt;1，不可能。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 由并集≤1得交集≥0.35；交集≤较小边际概率0.60；两界均可达到。 <small>[4]</small></div>"
       }
     }
   ],

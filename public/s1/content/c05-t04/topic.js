@@ -325,59 +325,97 @@ window.MITS_CONTENT["c05-t04"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Committee with roles",
+        "zh": "1. 带职务的委员会"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t04-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t04-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t04-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose 2 from 11 boys and 2 from 5 girls. How many committees?</p></div><div><b>(b)</b> <p>Choose 3 from 14 boys and 5 girls, with at least one boy. How many groups?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 11 名男生中选2名、5 名女生中选2名，有多少委员会？</p></div><div><b>(b)</b> <p>从 14 名男生、5 名女生中选3名，至少一名男生，有多少组？</p></div>"
+        "en": "<p>A club has 7 senior and 5 junior members. A four-person committee has exactly two seniors.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number of committees. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A senior chair and a junior secretary must be selected within each committee. Count the possibilities including roles. <small>[3]</small></div>",
+        "zh": "<p>俱乐部7名资深成员、5名初级成员，四人委员会恰含2名资深成员。</p><div style=\"margin:10px 0\"><b>(a)</b> 求委员会数量。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 每个委员会内选一名资深主席和一名初级秘书，求含职务的方案数。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(11,2)×C(5,2) = 550.</p><p><strong>Answer: 550</strong></p></div><div><b>(b)</b> <p>C(19,3)−C(5,3) = 959.</p><p><strong>Answer: 959</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(11,2)×C(5,2) = 550。</p><p><strong>答案：550</strong></p></div><div><b>(b)</b> <p>C(19,3)−C(5,3) = 959。</p><p><strong>答案：959</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(7,2)C(5,2)=210. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 210×2×2=840. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(7,2)C(5,2)=210。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 210×2×2=840。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Password restrictions",
+        "zh": "2. 密码限制"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t04-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t04-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t04-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose 3 from 12 boys and 5 girls, with at least one boy. How many groups?</p></div><div><b>(b)</b> <p>A group of 3 is selected uniformly from 15 boys and 5 girls. Find P(exactly 2 boys). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 12 名男生、5 名女生中选3名，至少一名男生，有多少组？</p></div><div><b>(b)</b> <p>从 15 名男生、5 名女生中等可能选3人，求恰有2名男生的概率。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>A password has 3 distinct letters chosen from A–F followed by 2 distinct digits from 0–9.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the total number. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many contain A among the letters and end in 0? <small>[3]</small></div>",
+        "zh": "<p>密码由A–F中3个不重复字母和随后0–9中2个不重复数字组成。</p><div style=\"margin:10px 0\"><b>(a)</b> 求总数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 多少密码字母中含A且以0结尾？ <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(17,3)−C(5,3) = 670.</p><p><strong>Answer: 670</strong></p></div><div><b>(b)</b> <p>C(15,2)×C(5,1)/C(20,3) ≈ 0.460526.</p><p><strong>Answer: 0.460526</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(17,3)−C(5,3) = 670。</p><p><strong>答案：670</strong></p></div><div><b>(b)</b> <p>C(15,2)×C(5,1)/C(20,3) ≈ 0.460526。</p><p><strong>答案：0.460526</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> P(6,3)P(10,2)=120×90=10800. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Choose A position (3), order two other letters (5×4), first digit (9): 540. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> P(6,3)P(10,2)=10800。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A位置3种，其余字母5×4，首数字9种，共540。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Selecting coloured balls",
+        "zh": "3. 抽取彩球"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t04-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t04-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t04-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A group of 3 is selected uniformly from 13 boys and 5 girls. Find P(exactly 2 boys). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>Choose 2 from 16 boys and 2 from 5 girls. How many committees?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 13 名男生、5 名女生中等可能选3人，求恰有2名男生的概率。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>从 16 名男生中选2名、5 名女生中选2名，有多少委员会？</p></div>"
+        "en": "<p>A box contains 6 distinct red balls and 4 distinct blue balls. Four are chosen uniformly without replacement, order ignored.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number of selections containing exactly two of each colour. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability of at least one blue. <small>[3]</small></div>",
+        "zh": "<p>盒中6个不同红球、4个不同蓝球，等概率不放回选4个，不计顺序。</p><div style=\"margin:10px 0\"><b>(a)</b> 求两色各两个的选法数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求至少一个蓝球的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(13,2)×C(5,1)/C(18,3) ≈ 0.477941.</p><p><strong>Answer: 0.477941</strong></p></div><div><b>(b)</b> <p>C(16,2)×C(5,2) = 1200.</p><p><strong>Answer: 1200</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(13,2)×C(5,1)/C(18,3) ≈ 0.477941。</p><p><strong>答案：0.477941</strong></p></div><div><b>(b)</b> <p>C(16,2)×C(5,2) = 1200。</p><p><strong>答案：1200</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(6,2)C(4,2)=90. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 1−C(6,4)/C(10,4)=1−15/210=13/14. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(6,2)C(4,2)=90。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 补集：1−15/210=13/14。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Seating two groups",
+        "zh": "4. 两组座位安排"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t04-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t04-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Four distinct teachers and three distinct students sit in a row.</p><div style=\"margin:10px 0\"><b>(a)</b> How many arrangements have all students together? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many have no two students adjacent? <small>[4]</small></div>",
+        "zh": "<p>4名不同教师与3名不同学生坐一排。</p><div style=\"margin:10px 0\"><b>(a)</b> 学生全部相邻的排列有多少？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 任意两学生不相邻的排列有多少？ <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Treat students as a block: 5!×3!=720. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Arrange teachers (4!), choose 3 of 5 gaps, arrange students (3!): 1440. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 学生作一块：5!×3!=720。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 4!×C(5,3)×3!=1440。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Selecting and ordering finalists",
+        "zh": "5. 选择并排序决赛选手"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t04-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t04-P5 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>There are 5 local and 4 visiting competitors. Three distinct medal positions are awarded.</p><div style=\"margin:10px 0\"><b>(a)</b> Count outcomes with at least one visiting medallist. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Count outcomes with exactly two visitors, one of whom wins gold. <small>[4]</small></div>",
+        "zh": "<p>5名本地选手与4名外地选手争夺三个不同奖牌名次。</p><div style=\"margin:10px 0\"><b>(a)</b> 求至少一名外地获奖者的结果数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求恰有两名外地获奖者且金牌为外地选手的结果数。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> P(9,3)−P(5,3)=504−60=444. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Choose gold visitor (4), other visitor (3), local (5), order silver and bronze (2): 120. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 总数减全本地：504−60=444。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 金牌4种，另一外地3种，本地5种，银铜排序2种，共120。 <small>[4]</small></div>"
       }
     }
   ],

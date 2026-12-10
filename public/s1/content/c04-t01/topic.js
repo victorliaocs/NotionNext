@@ -325,59 +325,97 @@ window.MITS_CONTENT["c04-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Two dice",
+        "zh": "1. 两枚骰子"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag has 10 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 13 red, 5 blue and 2 green balls. Find P(red or blue).</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 10 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 13 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。</p></div>"
+        "en": "<p>Two fair six-sided dice are rolled independently.</p><div style=\"margin:10px 0\"><b>(a)</b> How many equally likely ordered outcomes are there? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability of a total of 9. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find the probability of at least one 6. <small>[3]</small></div>",
+        "zh": "<p>独立掷两枚公平六面骰子。</p><div style=\"margin:10px 0\"><b>(a)</b> 共有多少等可能有序结果？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求点数和为9的概率。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求至少一个6的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>10/17 ≈ 0.588235.</p><p><strong>Answer: 0.588235</strong></p></div><div><b>(b)</b> <p>(13+5)/20 = 0.9.</p><p><strong>Answer: 0.9</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>10/17 ≈ 0.588235。</p><p><strong>答案：0.588235</strong></p></div><div><b>(b)</b> <p>(13+5)/20 = 0.9。</p><p><strong>答案：0.9</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 6×6=36. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> (3,6),(4,5),(5,4),(6,3): 4/36=1/9. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Complement: 1−25/36=11/36. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 6×6=36。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 四个结果：(3,6)、(4,5)、(5,4)、(6,3)，概率1/9。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 补集：1−25/36=11/36。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Sample space of coins",
+        "zh": "2. 硬币样本空间"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag has 11 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 14 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 11 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 14 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Three fair coins are tossed independently.</p><div style=\"margin:10px 0\"><b>(a)</b> List the sample space using H and T. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(exactly two heads) and P(at most one head). <small>[3]</small></div>",
+        "zh": "<p>独立掷三枚公平硬币。</p><div style=\"margin:10px 0\"><b>(a)</b> 用H、T列出样本空间。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求恰有两个正面及至多一个正面的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(11+5)/18 ≈ 0.888889.</p><p><strong>Answer: 0.888889</strong></p></div><div><b>(b)</b> <p>1−2/21 ≈ 0.904762.</p><p><strong>Answer: 0.904762</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(11+5)/18 ≈ 0.888889。</p><p><strong>答案：0.888889</strong></p></div><div><b>(b)</b> <p>1−2/21 ≈ 0.904762。</p><p><strong>答案：0.904762</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> HHH,HHT,HTH,THH,HTT,THT,TTH,TTT. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 3/8 and (1+3)/8=1/2. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> HHH、HHT、HTH、THH、HTT、THT、TTH、TTT。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 分别为3/8、(1+3)/8=1/2。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Numbered tickets",
+        "zh": "3. 编号票券"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c04-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c04-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag has 12 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 15 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 12 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 15 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>A ticket is chosen uniformly from numbers 1 to 30.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the probability that the number is a multiple of 4. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability that it is divisible by both 4 and 6. <small>[3]</small></div>",
+        "zh": "<p>从1至30号票券中等概率抽取一张。</p><div style=\"margin:10px 0\"><b>(a)</b> 求号码为4的倍数的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求号码同时被4和6整除的概率。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−2/19 ≈ 0.894737.</p><p><strong>Answer: 0.894737</strong></p></div><div><b>(b)</b> <p>15/22 ≈ 0.681818.</p><p><strong>Answer: 0.681818</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−2/19 ≈ 0.894737。</p><p><strong>答案：0.894737</strong></p></div><div><b>(b)</b> <p>15/22 ≈ 0.681818。</p><p><strong>答案：0.681818</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 7 multiples: 4,8,12,16,20,24,28; probability 7/30. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Multiples of lcm(4,6)=12 are 12,24; 2/30=1/15. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 共有7个倍数，概率7/30。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 最小公倍数12，符合的是12、24；概率1/15。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Experimental estimates",
+        "zh": "4. 实验概率估计"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>A spinner is used 200 times, giving red 48, blue 72 and green 80.</p><div style=\"margin:10px 0\"><b>(a)</b> Estimate P(red) and P(not green). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Estimate the number of blue results in 500 future spins. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Explain why the actual number need not be 180. <small>[2]</small></div>",
+        "zh": "<p>转盘转200次，红色48次、蓝色72次、绿色80次。</p><div style=\"margin:10px 0\"><b>(a)</b> 估计P(红)及P(非绿)。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 估计未来500次中的蓝色次数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 解释实际次数为何不一定为180。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 48/200=0.24; 120/200=0.60. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 500×72/200=180. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Random variation occurs and the underlying probability is only estimated. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 48/200=0.24；120/200=0.60。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 500×72/200=180。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 存在随机波动，真实概率也是估计的。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Unknown spinner probability",
+        "zh": "5. 未知转盘概率"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c04-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>A spinner has four outcomes with probabilities k, 2k, 3k and 4k.</p><div style=\"margin:10px 0\"><b>(a)</b> Find k and all four probabilities. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the probability of either of the two most likely outcomes. <small>[2]</small></div>",
+        "zh": "<p>转盘四种结果的概率分别为k、2k、3k和4k。</p><div style=\"margin:10px 0\"><b>(a)</b> 求k和四个概率。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求两个最可能结果之一发生的概率。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 10k=1, k=0.1; probabilities 0.1,0.2,0.3,0.4. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.3+0.4=0.7; outcomes are disjoint. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 10k=1，k=0.1；概率0.1、0.2、0.3、0.4。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.3+0.4=0.7，结果互斥。 <small>[2]</small></div>"
       }
     }
   ],

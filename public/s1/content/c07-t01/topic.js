@@ -325,59 +325,97 @@ window.MITS_CONTENT["c07-t01"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Quality inspection",
+        "zh": "1. 质量抽检"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t01-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c07-t01-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c07-t01-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(13, 0.3). Find P(X=2). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(16, 0.3). Find P(X≤2). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(13, 0.3)。求 P(X=2)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(16, 0.3)。求 P(X≤2)。 保留3位有效数字。</p></div>"
+        "en": "<p>Each of 12 independently produced items is defective with probability 0.08. X counts defects. Give probabilities to 3 s.f.</p><div style=\"margin:10px 0\"><b>(a)</b> State the distribution and justify it. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X=2). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find P(X≥1). <small>[2]</small></div>",
+        "zh": "<p>12件独立生产的产品各有0.08概率为次品，X为次品数。概率保留3位有效数字。</p><div style=\"margin:10px 0\"><b>(a)</b> 写出分布并解释。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X=2)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求P(X≥1)。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(13,2)×0.3²×0.7^11 ≈ 0.139.</p><p><strong>Answer: 0.139</strong></p></div><div><b>(b)</b> <p>Σ(k=0…2) C(16,k)×0.3^k×0.7^(16−k) ≈ 0.0994.</p><p><strong>Answer: 0.0994</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(13,2)×0.3²×0.7^11 ≈ 0.139。</p><p><strong>答案：0.139</strong></p></div><div><b>(b)</b> <p>Σ(k=0…2) C(16,k)×0.3^k×0.7^(16−k) ≈ 0.0994。</p><p><strong>答案：0.0994</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> X~B(12,0.08): fixed trials, independence, two outcomes and constant probability. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(12,2)×0.08²×0.92¹⁰≈0.183. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 1−0.92¹²≈0.632. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> X~B(12,0.08)：固定次数、独立、两种结果及恒定概率。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> C(12,2)×0.08²×0.92¹⁰≈0.183。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 1−0.92¹²≈0.632。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Cumulative binomial probability",
+        "zh": "2. 二项累积概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t01-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c07-t01-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c07-t01-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 8,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(14, 0.3). Find P(X≤2). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(17, 0.3). Find P(X≥1). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(14, 0.3)。求 P(X≤2)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(17, 0.3)。求 P(X≥1)。 保留3位有效数字。</p></div>"
+        "en": "<p>X~B(10,0.3). Give probabilities to 3 s.f.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(X≤2). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(3≤X≤6). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Find E(X) and Var(X). <small>[2]</small></div>",
+        "zh": "<p>X~B(10,0.3)，概率保留3位有效数字。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(X≤2)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(3≤X≤6)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 求E(X)及Var(X)。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Σ(k=0…2) C(14,k)×0.3^k×0.7^(14−k) ≈ 0.161.</p><p><strong>Answer: 0.161</strong></p></div><div><b>(b)</b> <p>1−0.7^17 ≈ 0.998.</p><p><strong>Answer: 0.998</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>Σ(k=0…2) C(14,k)×0.3^k×0.7^(14−k) ≈ 0.161。</p><p><strong>答案：0.161</strong></p></div><div><b>(b)</b> <p>1−0.7^17 ≈ 0.998。</p><p><strong>答案：0.998</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Add terms for x=0,1,2: \\(\\sum_{x=0}^2 {10\\choose x}0.3^x0.7^{10-x}\\)≈0.383. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(X≤6)−P(X≤2)≈0.607. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> np=3; np(1−p)=2.1. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 相加x=0、1、2的二项概率：\\(\\sum_{x=0}^2 {10\\choose x}0.3^x0.7^{10-x}\\)≈0.383。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(X≤6)−P(X≤2)≈0.607。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> np=3；np(1−p)=2.1。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Recovering the probability",
+        "zh": "3. 反求成功概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t01-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c07-t01-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c07-t01-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(15, 0.3). Find P(X≥1). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(18, 0.3). Find P(X=2). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(15, 0.3)。求 P(X≥1)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(18, 0.3)。求 P(X=2)。 保留3位有效数字。</p></div>"
+        "en": "<p>X~B(20,p) and E(X)=5.</p><div style=\"margin:10px 0\"><b>(a)</b> Find p and Var(X). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X=0) to 3 s.f. <small>[2]</small></div>",
+        "zh": "<p>X~B(20,p)且E(X)=5。</p><div style=\"margin:10px 0\"><b>(a)</b> 求p及Var(X)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X=0)，保留3位有效数字。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−0.7^15 ≈ 0.995.</p><p><strong>Answer: 0.995</strong></p></div><div><b>(b)</b> <p>C(18,2)×0.3²×0.7^16 ≈ 0.0458.</p><p><strong>Answer: 0.0458</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−0.7^15 ≈ 0.995。</p><p><strong>答案：0.995</strong></p></div><div><b>(b)</b> <p>C(18,2)×0.3²×0.7^16 ≈ 0.0458。</p><p><strong>答案：0.0458</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 20p=5 ⇒ p=0.25; variance=20×0.25×0.75=3.75. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.75²⁰≈0.00317. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> p=0.25；方差=3.75。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.75²⁰≈0.00317。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Minimum sample size",
+        "zh": "4. 最小样本量"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c07-t01-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t01-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Independent trials succeed with probability 0.2.</p><div style=\"margin:10px 0\"><b>(a)</b> Find an expression for P(at least one success in n trials). <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the least n for which the probability is at least 0.95. <small>[4]</small></div>",
+        "zh": "<p>独立试验的成功概率为0.2。</p><div style=\"margin:10px 0\"><b>(a)</b> 写出n次中至少一次成功的概率。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求该概率至少0.95时的最小n。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 1−0.8ⁿ. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.8ⁿ≤0.05 ⇒ n≥ln(0.05)/ln(0.8)≈13.4251; n=14. At n=13 the probability is 0.945, at 14 it is 0.956. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 1−0.8ⁿ。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 0.8ⁿ≤0.05，取对数并注意负数除法，n≥13.4251，最小n=14；13次概率0.945，14次0.956。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Conditional binomial model",
+        "zh": "5. 二项条件概率"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c07-t01-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t01-P5 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>A fair coin is tossed independently 8 times. X counts heads.</p><div style=\"margin:10px 0\"><b>(a)</b> Find P(X=4). <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find P(X=4 | X≥4). <small>[4]</small></div>",
+        "zh": "<p>独立掷公平硬币8次，X为正面次数。</p><div style=\"margin:10px 0\"><b>(a)</b> 求P(X=4)。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求P(X=4 | X≥4)。 <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> C(8,4)/2⁸=70/256=35/128. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(X≥4)=(70+56+28+8+1)/256=163/256. Ratio=70/163≈0.429. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> C(8,4)/2⁸=35/128。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> P(X≥4)=163/256；条件概率70/163≈0.429。 <small>[4]</small></div>"
       }
     }
   ],

@@ -325,59 +325,97 @@ window.MITS_CONTENT["c05-t02"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Podium positions",
+        "zh": "1. 领奖台名次"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t02-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t02-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t02-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose and arrange 3 of 12 distinct objects. How many ordered selections?</p></div><div><b>(b)</b> <p>How many distinct arrangements of 15 letters if exactly two are identical and all others distinct?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 12 个互异物体中选3个并排列，有多少种？</p></div><div><b>(b)</b> <p>15 个字母中恰有两个相同，其余互异，有多少不同排列？</p></div>"
+        "en": "<p>Eight runners compete; no ties are possible.</p><div style=\"margin:10px 0\"><b>(a)</b> How many ordered top-three finishes are possible? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> If one specified runner must win, how many? <small>[2]</small></div>",
+        "zh": "<p>八名跑者比赛，无并列。</p><div style=\"margin:10px 0\"><b>(a)</b> 前三名有多少有序结果？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 若指定跑者必须夺冠，有多少结果？ <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>12×11×10 = 1320.</p><p><strong>Answer: 1320</strong></p></div><div><b>(b)</b> <p>15!/2! = 653837184000.</p><p><strong>Answer: 653837184000</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>12×11×10 = 1320。</p><p><strong>答案：1320</strong></p></div><div><b>(b)</b> <p>15!/2! = 653837184000。</p><p><strong>答案：653837184000</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 8×7×6=336. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 7×6=42. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 8×7×6=336。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 剩两席为7×6=42。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Repeated letters",
+        "zh": "2. 重复字母"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t02-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t02-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t02-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>How many distinct arrangements of 13 letters if exactly two are identical and all others distinct?</p></div><div><b>(b)</b> <p>16 distinct people sit in a row. Two specified people must sit together. How many arrangements?</p></div>",
-        "zh": "<div><b>(a)</b> <p>13 个字母中恰有两个相同，其余互异，有多少不同排列？</p></div><div><b>(b)</b> <p>16 个互异人排成一行，指定两人必须相邻，有多少种？</p></div>"
+        "en": "<p>Consider arrangements of the six letters in BANANA.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number of distinct arrangements. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the number beginning with B. <small>[2]</small></div>",
+        "zh": "<p>考虑BANANA六个字母的排列。</p><div style=\"margin:10px 0\"><b>(a)</b> 求不同排列数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求以B开头的排列数。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>13!/2! = 3113510400.</p><p><strong>Answer: 3113510400</strong></p></div><div><b>(b)</b> <p>2!×15! = 2615348736000.</p><p><strong>Answer: 2615348736000</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>13!/2! = 3113510400。</p><p><strong>答案：3113510400</strong></p></div><div><b>(b)</b> <p>2!×15! = 2615348736000。</p><p><strong>答案：2615348736000</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> There are 3 A and 2 N: 6!/(3!2!)=60. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Remaining ANANA: 5!/(3!2!)=10. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> A有3个，N有2个：6!/(3!2!)=60。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 剩余ANANA：5!/(3!2!)=10。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Adjacent people",
+        "zh": "3. 相邻站位"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t02-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c05-t02-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c05-t02-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>14 distinct people sit in a row. Two specified people must sit together. How many arrangements?</p></div><div><b>(b)</b> <p>Choose and arrange 3 of 17 distinct objects. How many ordered selections?</p></div>",
-        "zh": "<div><b>(a)</b> <p>14 个互异人排成一行，指定两人必须相邻，有多少种？</p></div><div><b>(b)</b> <p>从 17 个互异物体中选3个并排列，有多少种？</p></div>"
+        "en": "<p>Six distinct people stand in a row, including A and B.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the number with A and B adjacent. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the number with A and B not adjacent. <small>[2]</small></div>",
+        "zh": "<p>六个不同的人站一排，包括A和B。</p><div style=\"margin:10px 0\"><b>(a)</b> 求A、B相邻的排列数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求A、B不相邻的排列数。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>2!×13! = 12454041600.</p><p><strong>Answer: 12454041600</strong></p></div><div><b>(b)</b> <p>17×16×15 = 4080.</p><p><strong>Answer: 4080</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>2!×13! = 12454041600。</p><p><strong>答案：12454041600</strong></p></div><div><b>(b)</b> <p>17×16×15 = 4080。</p><p><strong>答案：4080</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Treat AB as one block: 5!×2!=240. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 6!−240=480. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 把AB作一块：5!×2!=240。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 6!−240=480。 <small>[2]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Four-digit codes",
+        "zh": "4. 四位数字码"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t02-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t02-P4 · 非 Cambridge 真题"
+      },
+      "marks": 7,
+      "questionHtml": {
+        "en": "<p>Four-digit integers are formed from digits 0,1,2,3,4,5 without repetition.</p><div style=\"margin:10px 0\"><b>(a)</b> How many are possible? <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many are even? <small>[4]</small></div>",
+        "zh": "<p>用0、1、2、3、4、5组成不重复的四位整数。</p><div style=\"margin:10px 0\"><b>(a)</b> 共有多少？ <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 其中多少为偶数？ <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> First digit 5 choices; remaining 5×4×3; total 300. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Last 0: 5×4×3=60. Last 2 or 4: 2×4×4×3=96. Total 156. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 首位5种，后三位5×4×3种，共300。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 尾位0：60；尾位2或4：96；共156。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Separated letters",
+        "zh": "5. 分隔字母"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c05-t02-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t02-P5 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>Arrange the seven distinct letters A,B,C,D,E,F,G.</p><div style=\"margin:10px 0\"><b>(a)</b> How many arrangements have A before B? <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> How many have no two of A,B,C adjacent? <small>[4]</small></div>",
+        "zh": "<p>排列A、B、C、D、E、F、G七个不同字母。</p><div style=\"margin:10px 0\"><b>(a)</b> A在B之前的排列有多少？ <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A、B、C两两不相邻的排列有多少？ <small>[4]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Swap A and B to pair arrangements, so 7!/2=2520. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Arrange D,E,F,G in 4! ways. Choose 3 of 5 gaps and order A,B,C: 4!×C(5,3)×3!=1440. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 交换A、B形成一一配对，故7!/2=2520。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 先排其余四字母4!种；从5个空隙选3个并排列ABC：4!×C(5,3)×3!=1440。 <small>[4]</small></div>"
       }
     }
   ],

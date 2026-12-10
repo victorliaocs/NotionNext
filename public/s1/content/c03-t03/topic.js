@@ -325,59 +325,97 @@ window.MITS_CONTENT["c03-t03"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Raw measurements",
+        "zh": "1. 原始测量值"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t03-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t03-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t03-P1 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Data 9, 11, 13, 22. Using divisor n, find the variance.</p></div><div><b>(b)</b> <p>Data 12, 14, 16, 28. Using divisor n, find the standard deviation. Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数据 9, 11, 13, 22，使用分母 n，求 方差。</p></div><div><b>(b)</b> <p>数据 12, 14, 16, 28，使用分母 n，求 标准差。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Use divisor n for variance. </p><p>2, 4, 6, 8, 10</p><div style=\"margin:10px 0\"><b>(a)</b> Calculate the mean. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the variance and standard deviation. <small>[4]</small></div>",
+        "zh": "<p>计算方差时使用分母n。</p><p>2, 4, 6, 8, 10</p><div style=\"margin:10px 0\"><b>(a)</b> 求平均数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求方差及标准差。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(81+121+169+484)/4 − 13.75² = 24.6875.</p><p><strong>Answer: 24.6875</strong></p></div><div><b>(b)</b> <p>√38.75 ≈ 6.22495.</p><p><strong>Answer: 6.22495</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(81+121+169+484)/4 − 13.75² = 24.6875。</p><p><strong>答案：24.6875</strong></p></div><div><b>(b)</b> <p>√38.75 ≈ 6.22495。</p><p><strong>答案：6.22495</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Σfx=30, n=5; mean=6. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σfx²=220. Variance=220/5−(6)²=8; SD=√(8)≈2.83. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Σfx=30，n=5；平均数=6。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σfx²=220。方差=220/5−(6)²=8；标准差=√(8)≈2.83。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Frequency-weighted variation",
+        "zh": "2. 频数加权的离散程度"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t03-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t03-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 6,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Data 10, 12, 14, 24. Using divisor n, find the standard deviation. Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>Data 13, 15, 17, 30. Using divisor n, find the variance after multiplying every value by 3. Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数据 10, 12, 14, 24，使用分母 n，求 标准差。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>数据 13, 15, 17, 30，使用分母 n，求 每个值乘3后的方差。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Use divisor n for variance. </p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Calculate the mean. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the variance and standard deviation. <small>[4]</small></div>",
+        "zh": "<p>计算方差时使用分母n。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">2</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 求平均数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求方差及标准差。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>√29 ≈ 5.38516.</p><p><strong>Answer: 5.38516</strong></p></div><div><b>(b)</b> <p>3² × 44.1875 ≈ 397.688.</p><p><strong>Answer: 397.688</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>√29 ≈ 5.38516。</p><p><strong>答案：5.38516</strong></p></div><div><b>(b)</b> <p>3² × 44.1875 ≈ 397.688。</p><p><strong>答案：397.688</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Σfx=26, n=16; mean=13/8. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σfx²=56. Variance=56/16−(13/8)²=55/64; SD=√(55/64)≈0.927. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> Σfx=26，n=16；平均数=13/8。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σfx²=56。方差=56/16−(13/8)²=55/64；标准差=√(55/64)≈0.927。 <small>[4]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Grouped standard deviation",
+        "zh": "3. 分组标准差"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t03-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c03-t03-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c03-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 7,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Data 11, 13, 15, 26. Using divisor n, find the variance after multiplying every value by 3. Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>Data 14, 16, 18, 32. Using divisor n, find the variance.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数据 11, 13, 15, 26，使用分母 n，求 每个值乘3后的方差。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>数据 14, 16, 18, 32，使用分母 n，求 方差。</p></div>"
+        "en": "<p>Use class midpoints to estimate statistics for the table.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">12</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 40</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Find the estimated mean. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Estimate the standard deviation. <small>[4]</small></div>",
+        "zh": "<p>用组中值估计下表的统计量。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">4</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">12</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 40</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 估计平均数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 估计标准差。 <small>[4]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>3² × 33.6875 ≈ 303.188.</p><p><strong>Answer: 303.188</strong></p></div><div><b>(b)</b> <p>(196+256+324+1024)/4 − 20² = 50.</p><p><strong>Answer: 50</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>3² × 33.6875 ≈ 303.188。</p><p><strong>答案：303.188</strong></p></div><div><b>(b)</b> <p>(196+256+324+1024)/4 − 20² = 50。</p><p><strong>答案：50</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Using midpoints 5,15,25,35, Σfm=860, N=40; mean=43/2. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σfm²=21400; variance=21400/40−(43/2)²=291/4; SD≈8.53. <small>[4]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 组中值5、15、25、35，Σfm=860，N=40；平均数=43/2。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σfm²=21400；方差=21400/40−(43/2)²=291/4；标准差≈8.53。 <small>[4]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Coding observations",
+        "zh": "4. 数据编码"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c03-t03-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t03-P4 · 非 Cambridge 真题"
+      },
+      "marks": 6,
+      "questionHtml": {
+        "en": "<p>For a set of observations x, the mean is 18 and SD is 4. Define y=3x−7.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the mean and variance of y. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find its SD and explain why subtracting 7 does not affect spread. <small>[3]</small></div>",
+        "zh": "<p>数据x的平均数18，标准差4。定义y=3x−7。</p><div style=\"margin:10px 0\"><b>(a)</b> 求y的平均数及方差。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求其标准差并解释减7为何不影响离散程度。 <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Mean=3×18−7=47. Var(y)=3²×4²=144. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> SD=12. Subtracting a constant translates every value and its mean equally; deviations are unchanged. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 平均数=47；方差=3²×4²=144。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 标准差12；减常数使每个值与平均数等量平移，离差不变。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Combining summary statistics",
+        "zh": "5. 合并统计量"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c03-t03-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c03-t03-P5 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>Group A: n=10, Σx=60, Σx²=400. Group B: n=15, Σx=120, Σx²=1020. Use divisor n.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the combined mean. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the combined variance and SD. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Why is simply averaging the two SDs inappropriate? <small>[2]</small></div>",
+        "zh": "<p>A组：n=10，Σx=60，Σx²=400；B组：n=15，Σx=120，Σx²=1020。采用分母n。</p><div style=\"margin:10px 0\"><b>(a)</b> 求合并平均数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求合并方差和标准差。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 为何不能直接平均两个标准差？ <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> (60+120)/25=7.2. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σx²=1420; variance=1420/25−7.2²=4.96; SD≈2.23. <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> The sizes differ and combined variance also reflects differences between group means. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> (60+120)/25=7.2。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Σx²=1420；方差=1420/25−7.2²=4.96；标准差≈2.23。 <small>[4]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 样本量不同，合并方差还包含组间平均数差异。 <small>[2]</small></div>"
       }
     }
   ],

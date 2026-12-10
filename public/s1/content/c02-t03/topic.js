@@ -325,59 +325,97 @@ window.MITS_CONTENT["c02-t03"] = {
   "pastpapers": [
     {
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "1. Odd and even samples",
+        "zh": "1. 奇偶样本"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t03-P1 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c02-t03-P1 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c02-t03-P1 · 非 Cambridge 真题"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Find the median of 27, 19, 15, 12, 10.</p></div><div><b>(b)</b> <p>Find the median of 34, 30, 22, 18, 15, 13.</p></div>",
-        "zh": "<div><b>(a)</b> <p>求 27, 19, 15, 12, 10 的中位数。</p></div><div><b>(b)</b> <p>求 34, 30, 22, 18, 15, 13 的中位数。</p></div>"
+        "en": "<p>Seven waiting times are 18, 9, 15, 20, 11, 13, 25 minutes.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the median. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> A time of 16 is added. Find the new median. <small>[2]</small></div>",
+        "zh": "<p>七个等待时间为18、9、15、20、11、13、25分钟。</p><div style=\"margin:10px 0\"><b>(a)</b> 求中位数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 加入16分钟，求新中位数。 <small>[2]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>15 = 15.</p><p><strong>Answer: 15</strong></p></div><div><b>(b)</b> <p>(18+22)/2 = 20.</p><p><strong>Answer: 20</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>15 = 15。</p><p><strong>答案：15</strong></p></div><div><b>(b)</b> <p>(18+22)/2 = 20。</p><p><strong>答案：20</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Ordered: 9,11,13,15,18,20,25; fourth value =15. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Middle two of 8 are 15 and 16; median =15.5. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 排序：9、11、13、15、18、20、25；第4项为15。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 8个数据的中间两项为15、16；中位数15.5。 <small>[2]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "2. Median in a frequency table",
+        "zh": "2. 频数表的中位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t03-P2 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c02-t03-P2 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c02-t03-P2 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Find the median of 32, 28, 20, 16, 13, 11.</p></div><div><b>(b)</b> <p>Values 10, 20, 30, 40 have frequencies 14, 7, 12, 2. Find the median.</p></div>",
-        "zh": "<div><b>(a)</b> <p>求 32, 28, 20, 16, 13, 11 的中位数。</p></div><div><b>(b)</b> <p>数值 10, 20, 30, 40 对应频数 14, 7, 12, 2，求中位数。</p></div>"
+        "en": "<p>The number of goals in 32 matches is shown.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">8</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Write the cumulative frequencies. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the median goals. <small>[3]</small></div>",
+        "zh": "<p>32场比赛的进球数如下。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Value / 数值</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">0</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">1</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">2</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">3</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">4</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">Frequency / 频数</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">5</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">8</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">6</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">3</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 写出累积频数。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求进球数的中位数。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(16+20)/2 = 18.</p><p><strong>Answer: 18</strong></p></div><div><b>(b)</b> <p>Ordered middle position(s) of N=35 / 排序后中间位置 = 20.</p><p><strong>Answer: 20</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(16+20)/2 = 18。</p><p><strong>答案：18</strong></p></div><div><b>(b)</b> <p>Ordered middle position(s) of N=35 / 排序后中间位置 = 20。</p><p><strong>答案：20</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> 5,15,23,29,32. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Positions 16 and 17 both lie among the 2-goal matches; median = 2. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 5、15、23、29、32。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 第16、17项均为2球，中位数为2。 <small>[3]</small></div>"
       }
     },
     {
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "3. Grouped median",
+        "zh": "3. 分组中位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t03-P3 · not an official Cambridge question",
+        "en": "Math1234567 original exam-style practice · c02-t03-P3 · not an official Cambridge question",
         "zh": "Math1234567 原创考试风格练习 · c02-t03-P3 · 非 Cambridge 真题"
       },
-      "marks": 4,
+      "marks": 5,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Values 10, 20, 30, 40 have frequencies 12, 7, 12, 2. Find the median.</p></div><div><b>(b)</b> <p>Find the median of 32, 24, 20, 17, 15.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数值 10, 20, 30, 40 对应频数 12, 7, 12, 2，求中位数。</p></div><div><b>(b)</b> <p>求 32, 24, 20, 17, 15 的中位数。</p></div>"
+        "en": "<p>Times for 80 runners are grouped below. Assume uniformity within each class.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">12</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">32</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 50</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> Identify the median class. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Estimate the median by interpolation. <small>[3]</small></div>",
+        "zh": "<p>80名跑者的用时分组如下，假设组内均匀分布。</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;margin:10px 0;text-align:center\"><tr><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Class / 组</th><th style=\"border:1px solid #cbd5e1;padding:6px 10px;background:#eaf3ff;color:#17375c\">Frequency / 频数</th></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">0 ≤ x &lt; 10</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">12</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">10 ≤ x &lt; 20</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">20 ≤ x &lt; 30</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">32</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">30 ≤ x &lt; 50</td><td style=\"border:1px solid #cbd5e1;padding:6px 10px;\">18</td></tr></table></div><div style=\"margin:10px 0\"><b>(a)</b> 确定中位数组。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 用插值估计中位数。 <small>[3]</small></div>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered middle position(s) of N=33 / 排序后中间位置 = 20.</p><p><strong>Answer: 20</strong></p></div><div><b>(b)</b> <p>20 = 20.</p><p><strong>Answer: 20</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>Ordered middle position(s) of N=33 / 排序后中间位置 = 20。</p><p><strong>答案：20</strong></p></div><div><b>(b)</b> <p>20 = 20。</p><p><strong>答案：20</strong></p></div>"
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> N/2=40; cumulative frequencies 12,30,62,80, so 20–30. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> \\(20+10\\frac{40-30}{32}=23.125\\) minutes.  <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> N/2=40；累积频数12、30、62、80，故为20–30组。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> \\(20+10\\frac{40-30}{32}=23.125\\) 分钟。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "4. Unknown central observation",
+        "zh": "4. 未知中央观测值"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c02-t03-P4 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t03-P4 · 非 Cambridge 真题"
+      },
+      "marks": 5,
+      "questionHtml": {
+        "en": "<p>The ordered values are 3, 8, a, 16, 20, 27. Their median is 13.</p><div style=\"margin:10px 0\"><b>(a)</b> Find a. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> If the largest observation is doubled, what happens to the median and mean? <small>[3]</small></div>",
+        "zh": "<p>已排序数据为3、8、a、16、20、27，中位数为13。</p><div style=\"margin:10px 0\"><b>(a)</b> 求a。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 若最大值翻倍，中位数与平均数如何变化？ <small>[3]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> (a+16)/2=13, hence a=10. <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Median remains 13. Mean increases by (54−27)/6=4.5. <small>[3]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> (a+16)/2=13，故a=10。 <small>[2]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 中位数仍为13，平均数增加(54−27)/6=4.5。 <small>[3]</small></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "5. Robust measure of centre",
+        "zh": "5. 稳健的集中趋势指标"
+      },
+      "source": {
+        "en": "Math1234567 original exam-style practice · c02-t03-P5 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c02-t03-P5 · 非 Cambridge 真题"
+      },
+      "marks": 8,
+      "questionHtml": {
+        "en": "<p>Weekly salaries (units of £100) are 4, 5, 5, 6, 7, 8, 9. One additional salary is 40.</p><div style=\"margin:10px 0\"><b>(a)</b> Find the original mean and median. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Find the new mean and median. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Which better describes a typical salary here? Explain. <small>[2]</small></div>",
+        "zh": "<p>周薪（单位：100英镑）为4、5、5、6、7、8、9，另加入一个周薪40。</p><div style=\"margin:10px 0\"><b>(a)</b> 求原平均数与中位数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 求新平均数与中位数。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 哪一个更能表示典型薪资？解释。 <small>[2]</small></div>"
+      },
+      "solutionHtml": {
+        "en": "<div style=\"margin:10px 0\"><b>(a)</b> Sum=44; mean=44/7≈6.29; median=6. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> Mean=(44+40)/8=10.5; median=(6+7)/2=6.5. <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> Median: the extreme high salary changes the mean much more than the median. <small>[2]</small></div>",
+        "zh": "<div style=\"margin:10px 0\"><b>(a)</b> 总和44；平均数44/7≈6.29，中位数6。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(b)</b> 平均数=(44+40)/8=10.5；中位数=(6+7)/2=6.5。 <small>[3]</small></div><div style=\"margin:10px 0\"><b>(c)</b> 中位数：极端高薪对平均数的影响远大于对中位数的影响。 <small>[2]</small></div>"
       }
     }
   ],
