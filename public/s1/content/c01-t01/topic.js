@@ -7,7 +7,7 @@ window.MITS_CONTENT["c01-t01"] = {
         "zh": "数据类型"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4",
       "description": {
         "en": "Types of data · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "数据类型 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
