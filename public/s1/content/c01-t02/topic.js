@@ -1,18 +1,18 @@
 window.MITS_CONTENT = window.MITS_CONTENT || {};
 window.MITS_CONTENT["c01-t02"] = {
   "videos": [
-    {
-      "title": {
-        "en": "Temporary video · Cumulative frequency graphs",
-        "zh": "占位视频 · 累积频数图"
-      },
-      "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
-      "description": {
-        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
-        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
-      }
-    }
+   {
+  "title": {
+    "en": "Stem-and-leaf diagrams",
+    "zh": "茎叶图"
+  },
+  "type": "mp4",
+  "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4",
+  "description": {
+    "en": "Learn how to construct and interpret stem-and-leaf diagrams, organise discrete data, identify the median and range, and compare data distributions. Bilingual teaching video by Math1234567.",
+    "zh": "学习如何绘制和解读茎叶图、整理离散型数据、确定中位数和极差，以及比较不同的数据分布。Math1234567 双语数学教学视频。"
+  }
+}
   ],
   "labs": [
     {
