@@ -1,18 +1,18 @@
 window.MITS_CONTENT = window.MITS_CONTENT || {};
 window.MITS_CONTENT["c01-t03"] = {
   "videos": [
-{
-  "title": {
-    "en": "Histograms",
-    "zh": "直方图"
-  },
-  "type": "mp4",
-  "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4",
-  "description": {
-    "en": "Learn how to construct and interpret histograms, calculate frequency density, and represent grouped continuous data. Bilingual teaching video by Math1234567.",
-    "zh": "学习如何绘制和解读直方图、计算频数密度，以及表示分组连续型数据。Math1234567 双语数学教学视频。"
-  }
-}
+    {
+      "title": {
+        "en": "Histograms",
+        "zh": "直方图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4",
+      "description": {
+        "en": "Histograms · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
+        "zh": "直方图 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
+      }
+    }
   ],
   "labs": [
     {
@@ -383,3 +383,12 @@ window.MITS_CONTENT["c01-t03"] = {
   ],
   "references": []
 };
+
+// MITS AUTO PLACEHOLDER NOTICE BEGIN
+(function () {
+  var v = window.MITS_CONTENT["c01-t03"].videos[0];
+  if (v && typeof v.src === "string" && v.src.split(/[?#]/)[0].endsWith("/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4")) {
+    v.description = {en: "Temporary preview: this video is from Topic 1.4 (cumulative frequency graphs), not the current lesson.", zh: "临时预览：当前视频来自 1.4 累积频数图，并非本课对应视频。"};
+  }
+})();
+// MITS AUTO PLACEHOLDER NOTICE END

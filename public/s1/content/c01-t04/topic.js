@@ -3,14 +3,14 @@ window.MITS_CONTENT["c01-t04"] = {
   "videos": [
     {
       "title": {
-        "en": "Cumulative frequency graphs · bilingual video",
-        "zh": "累积频数图 · 双语视频"
+        "en": "Cumulative frequency graphs",
+        "zh": "累积频数图"
       },
       "type": "mp4",
       "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
       "description": {
-        "en": "Bilingual mathematics video · Math1234567",
-        "zh": "Math1234567 双语数学教学视频"
+        "en": "Cumulative frequency graphs · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
+        "zh": "累积频数图 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
       }
     }
   ],

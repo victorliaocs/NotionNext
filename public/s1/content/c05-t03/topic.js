@@ -3,14 +3,14 @@ window.MITS_CONTENT["c05-t03"] = {
   "videos": [
     {
       "title": {
-        "en": "Temporary video · Cumulative frequency graphs",
-        "zh": "占位视频 · 累积频数图"
+        "en": "Combinations",
+        "zh": "组合"
       },
       "type": "mp4",
       "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
       "description": {
-        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
-        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+        "en": "Combinations · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
+        "zh": "组合 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
       }
     }
   ],
@@ -383,3 +383,12 @@ window.MITS_CONTENT["c05-t03"] = {
   ],
   "references": []
 };
+
+// MITS AUTO PLACEHOLDER NOTICE BEGIN
+(function () {
+  var v = window.MITS_CONTENT["c05-t03"].videos[0];
+  if (v && typeof v.src === "string" && v.src.split(/[?#]/)[0].endsWith("/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4")) {
+    v.description = {en: "Temporary preview: this video is from Topic 1.4 (cumulative frequency graphs), not the current lesson.", zh: "临时预览：当前视频来自 1.4 累积频数图，并非本课对应视频。"};
+  }
+})();
+// MITS AUTO PLACEHOLDER NOTICE END
