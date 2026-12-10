@@ -1,0 +1,9 @@
+MITS 1.1 — 升级说明
+1. 已有 MITS 1.0：先备份整套文件夹；将升级包里的 index.html、quiz.html、engine 文件夹、docs 文件夹复制到原工程根目录，同名文件选择替换。不要覆盖 content；升级包不含 content。
+2. 已有素材及 topic.js 格式完全保留。双击原工程 index.html；独立答题可从 Quiz 标签进入，或打开 quiz.html?topic=c01-t04（本地建议使用教材内链接）。
+3. 全新安装：解压完整工程，1.4 已预装示例，视频仍须自行放入 content/c01-t04/video.mp4。已有素材的用户使用升级包，而不是覆盖整个工程。
+4. 正式二维码建议 https://www.math1234567.com/s1/quiz.html?topic=c01-t04 ，上线前验证实际 URL 和手机扫码；当前尚未部署。返回完整课程链接自动生成。
+5. 题库共享：同源同浏览器共享 localStorage，沿用旧版本存储键；本地 file:// 存储行为由浏览器决定，跨页同步建议使用 HTTP 本地服务器或实际部署。题库变更重置对应记录。不同设备不自动同步。
+6. Past Papers: 旧 src / solution 字段无需修改。HTML、PDF、图片支持内嵌；PDF/外链是否允许内嵌取决于浏览器或网站，保留打开原件入口。解析默认不加载，点击显示，再点击收起。可选新增 marks、questionHtml、solutionHtml 双语 HTML 字符串，直接在卡片内呈现；仅使用可信自制 HTML。原题及解析需合法授权。
+7. 独立测评支持 EN / 中文 / 双语（双语内容需题库提供），教材继续使用原有中英文切换。首次正确率与最终完成率分别记录，轮数与作答次数同时显示。
+8. 本地 HTTP 测试（可选）：在工程根目录打开终端，运行 python -m http.server 8000，再访问 http://localhost:8000/ 。部署时将整个目录上传。MathJax 公式排版需联网。

@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c06-t03"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "Expectation and variance of a discrete random variable · Explore method 1",
+        "zh": "离散随机变量的期望与方差 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "Expectation and variance of a discrete random variable · Explore methods 2–3",
+        "zh": "离散随机变量的期望与方差 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>Expectation and variance of a discrete random variable</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>Expectation is the probability-weighted mean of a random variable; variance measures its expected squared deviation from the mean. The expected value need not itself be a possible outcome.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(E(X)=\\sum xp,\\ E(X^2)=\\sum x^2p,\\ Var(X)=E(X^2)-[E(X)]^2\\).</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>X takes 0, 1, 3 with probabilities 0.18, 0.4, 0.42. Find E(X).</p><p>0×0.18+1×0.4+3×0.42 = 1.66.</p><p><strong>Answer: 1.66</strong></p><h4>Example 2</h4><p>X takes 0, 1, 3 with probabilities 0.2, 0.4, 0.4. Find E(X²).</p><p>0²×0.2+1²×0.4+3²×0.4 = 4.</p><p><strong>Answer: 4</strong></p><h4>Example 3</h4><p>X takes 0, 1, 3 with probabilities 0.22, 0.4, 0.38. Find Var(X).</p><p>3.82−1.54² = 1.4484.</p><p><strong>Answer: 1.4484</strong></p><h3>05 · Common errors and exam advice</h3><p>For aX+b, expectation becomes aE(X)+b and variance becomes a²Var(X). Never square probabilities in E(X²).</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>离散随机变量的期望与方差</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>期望是按概率加权的平均值；方差是离期望差平方的期望。期望本身不一定是可能取值。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">E(X)=Σxp；E(X²)=Σx²p；Var(X)=E(X²)−[E(X)]²。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>X取0、1、3，概率依次为 0.18, 0.4, 0.42。求 E(X)。</p><p>0×0.18+1×0.4+3×0.42 = 1.66。</p><p><strong>答案：1.66</strong></p><h4>例题 2</h4><p>X取0、1、3，概率依次为 0.2, 0.4, 0.4。求 E(X²)。</p><p>0²×0.2+1²×0.4+3²×0.4 = 4。</p><p><strong>答案：4</strong></p><h4>例题 3</h4><p>X取0、1、3，概率依次为 0.22, 0.4, 0.38。求 Var(X)。</p><p>3.82−1.54² = 1.4484。</p><p><strong>答案：1.4484</strong></p><h3>05 · 常见错误与考试建议</h3><p>aX+b的期望为aE(X)+b，方差为a²Var(X)；计算 E(X²) 时不要平方概率。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c06-t03-q01",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.1, 0.4, 0.5. Find E(X).",
+        "zh": "X取0、1、3，概率依次为 0.1, 0.4, 0.5。求 E(X)。"
+      },
+      "options": [
+        "0.95",
+        "1.9",
+        "2.9",
+        "3.8"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "0×0.1+1×0.4+3×0.5 = 1.9.",
+        "zh": "0×0.1+1×0.4+3×0.5 = 1.9。"
+      }
+    },
+    {
+      "id": "c06-t03-q02",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.1, 0.4, 0.5. Find E(X²).",
+        "zh": "X取0、1、3，概率依次为 0.1, 0.4, 0.5。求 E(X²)。"
+      },
+      "options": [
+        "5.9",
+        "9.8",
+        "4.9",
+        "2.45"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "0²×0.1+1²×0.4+3²×0.5 = 4.9.",
+        "zh": "0²×0.1+1²×0.4+3²×0.5 = 4.9。"
+      }
+    },
+    {
+      "id": "c06-t03-q03",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.1, 0.4, 0.5. Find Var(X).",
+        "zh": "X取0、1、3，概率依次为 0.1, 0.4, 0.5。求 Var(X)。"
+      },
+      "options": [
+        "0.645",
+        "2.29",
+        "1.29",
+        "2.58"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "4.9−1.9² = 1.29.",
+        "zh": "4.9−1.9² = 1.29。"
+      }
+    },
+    {
+      "id": "c06-t03-q04",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.12, 0.4, 0.48. Find E(X).",
+        "zh": "X取0、1、3，概率依次为 0.12, 0.4, 0.48。求 E(X)。"
+      },
+      "options": [
+        "0.92",
+        "1.84",
+        "2.84",
+        "3.68"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "0×0.12+1×0.4+3×0.48 = 1.84.",
+        "zh": "0×0.12+1×0.4+3×0.48 = 1.84。"
+      }
+    },
+    {
+      "id": "c06-t03-q05",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.12, 0.4, 0.48. Find E(X²).",
+        "zh": "X取0、1、3，概率依次为 0.12, 0.4, 0.48。求 E(X²)。"
+      },
+      "options": [
+        "9.44",
+        "5.72",
+        "2.36",
+        "4.72"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "0²×0.12+1²×0.4+3²×0.48 = 4.72.",
+        "zh": "0²×0.12+1²×0.4+3²×0.48 = 4.72。"
+      }
+    },
+    {
+      "id": "c06-t03-q06",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.12, 0.4, 0.48. Find Var(X).",
+        "zh": "X取0、1、3，概率依次为 0.12, 0.4, 0.48。求 Var(X)。"
+      },
+      "options": [
+        "1.3344",
+        "2.3344",
+        "2.6688",
+        "0.6672"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "4.72−1.84² = 1.3344.",
+        "zh": "4.72−1.84² = 1.3344。"
+      }
+    },
+    {
+      "id": "c06-t03-q07",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.14, 0.4, 0.46. Find E(X).",
+        "zh": "X取0、1、3，概率依次为 0.14, 0.4, 0.46。求 E(X)。"
+      },
+      "options": [
+        "1.78",
+        "2.78",
+        "3.56",
+        "0.89"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0×0.14+1×0.4+3×0.46 = 1.78.",
+        "zh": "0×0.14+1×0.4+3×0.46 = 1.78。"
+      }
+    },
+    {
+      "id": "c06-t03-q08",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.14, 0.4, 0.46. Find E(X²).",
+        "zh": "X取0、1、3，概率依次为 0.14, 0.4, 0.46。求 E(X²)。"
+      },
+      "options": [
+        "9.08",
+        "4.54",
+        "2.27",
+        "5.54"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "0²×0.14+1²×0.4+3²×0.46 = 4.54.",
+        "zh": "0²×0.14+1²×0.4+3²×0.46 = 4.54。"
+      }
+    },
+    {
+      "id": "c06-t03-q09",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.14, 0.4, 0.46. Find Var(X).",
+        "zh": "X取0、1、3，概率依次为 0.14, 0.4, 0.46。求 Var(X)。"
+      },
+      "options": [
+        "0.6858",
+        "1.3716",
+        "2.3716",
+        "2.7432"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "4.54−1.78² = 1.3716.",
+        "zh": "4.54−1.78² = 1.3716。"
+      }
+    },
+    {
+      "id": "c06-t03-q10",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.16, 0.4, 0.44. Find E(X).",
+        "zh": "X取0、1、3，概率依次为 0.16, 0.4, 0.44。求 E(X)。"
+      },
+      "options": [
+        "3.44",
+        "0.86",
+        "2.72",
+        "1.72"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "0×0.16+1×0.4+3×0.44 = 1.72.",
+        "zh": "0×0.16+1×0.4+3×0.44 = 1.72。"
+      }
+    },
+    {
+      "id": "c06-t03-q11",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.16, 0.4, 0.44. Find E(X²).",
+        "zh": "X取0、1、3，概率依次为 0.16, 0.4, 0.44。求 E(X²)。"
+      },
+      "options": [
+        "5.36",
+        "2.18",
+        "8.72",
+        "4.36"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "0²×0.16+1²×0.4+3²×0.44 = 4.36.",
+        "zh": "0²×0.16+1²×0.4+3²×0.44 = 4.36。"
+      }
+    },
+    {
+      "id": "c06-t03-q12",
+      "question": {
+        "en": "X takes 0, 1, 3 with probabilities 0.16, 0.4, 0.44. Find Var(X).",
+        "zh": "X取0、1、3，概率依次为 0.16, 0.4, 0.44。求 Var(X)。"
+      },
+      "options": [
+        "2.8032",
+        "0.7008",
+        "2.4016",
+        "1.4016"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "4.36−1.72² = 1.4016.",
+        "zh": "4.36−1.72² = 1.4016。"
+      }
+    },
+    {
+      "id": "c06-t03-concept-1",
+      "question": {
+        "en": "Does E(X) have to be a possible value of X?",
+        "zh": "E(X)必须是X的可能取值吗？"
+      },
+      "options": [
+        {
+          "en": "Only for positive x",
+          "zh": "仅正数取值"
+        },
+        {
+          "en": "No",
+          "zh": "否"
+        },
+        {
+          "en": "Yes",
+          "zh": "是"
+        },
+        {
+          "en": "Only for symmetric distributions",
+          "zh": "仅对称分布"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Expectation is a weighted average.",
+        "zh": "期望是加权平均。"
+      }
+    },
+    {
+      "id": "c06-t03-concept-2",
+      "question": {
+        "en": "What is Var(X+c) for a constant c?",
+        "zh": "常数c下Var(X+c)等于什么？"
+      },
+      "options": [
+        {
+          "en": "Var(X)+c",
+          "zh": "Var(X)+c"
+        },
+        {
+          "en": "c Var(X)",
+          "zh": "c Var(X)"
+        },
+        {
+          "en": "Var(X)+c²",
+          "zh": "Var(X)+c²"
+        },
+        {
+          "en": "Var(X)",
+          "zh": "Var(X)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Translation does not change spread.",
+        "zh": "平移不改变离散程度。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c06-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.24, 0.4, 0.36. Find E(X).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.3, 0.4, 0.3. Find E(X²).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.24, 0.4, 0.36。求 E(X)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.3, 0.4, 0.3。求 E(X²)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>0×0.24+1×0.4+3×0.36 = 1.48.</p><p><strong>Answer: 1.48</strong></p></div><div><b>(b)</b> <p>0²×0.3+1²×0.4+3²×0.3 = 3.1.</p><p><strong>Answer: 3.1</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0×0.24+1×0.4+3×0.36 = 1.48。</p><p><strong>答案：1.48</strong></p></div><div><b>(b)</b> <p>0²×0.3+1²×0.4+3²×0.3 = 3.1。</p><p><strong>答案：3.1</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c06-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.26, 0.4, 0.34. Find E(X²).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.32, 0.4, 0.28. Find Var(X).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.26, 0.4, 0.34。求 E(X²)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.32, 0.4, 0.28。求 Var(X)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>0²×0.26+1²×0.4+3²×0.34 = 3.46.</p><p><strong>Answer: 3.46</strong></p></div><div><b>(b)</b> <p>2.92−1.24² = 1.3824.</p><p><strong>Answer: 1.3824</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0²×0.26+1²×0.4+3²×0.34 = 3.46。</p><p><strong>答案：3.46</strong></p></div><div><b>(b)</b> <p>2.92−1.24² = 1.3824。</p><p><strong>答案：1.3824</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c06-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c06-t03-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>X takes 0, 1, 3 with probabilities 0.28, 0.4, 0.32. Find Var(X).</p></div><div><b>(b)</b> <p>X takes 0, 1, 3 with probabilities 0.34, 0.4, 0.26. Find E(X).</p></div>",
+        "zh": "<div><b>(a)</b> <p>X取0、1、3，概率依次为 0.28, 0.4, 0.32。求 Var(X)。</p></div><div><b>(b)</b> <p>X取0、1、3，概率依次为 0.34, 0.4, 0.26。求 E(X)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>3.28−1.36² = 1.4304.</p><p><strong>Answer: 1.4304</strong></p></div><div><b>(b)</b> <p>0×0.34+1×0.4+3×0.26 = 1.18.</p><p><strong>Answer: 1.18</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>3.28−1.36² = 1.4304。</p><p><strong>答案：1.4304</strong></p></div><div><b>(b)</b> <p>0×0.34+1×0.4+3×0.26 = 1.18。</p><p><strong>答案：1.18</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c04-t02"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "Mutually exclusive events and the addition law · Explore method 1",
+        "zh": "互斥事件与加法法则 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "Mutually exclusive events and the addition law · Explore methods 2–3",
+        "zh": "互斥事件与加法法则 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>Mutually exclusive events and the addition law</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>Mutually exclusive events cannot occur together. For general events, the intersection is subtracted when finding the union, because it would otherwise be counted twice.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\). If disjoint, intersection is zero.</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>A and B are mutually exclusive, P(A)=0.28, P(B)=0.35. Find P(A∪B).</p><p>0.28+0.35 = 0.63.</p><p><strong>Answer: 0.63</strong></p><h4>Example 2</h4><p>P(A)=0.3, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p><p>0.3+0.35−0.1 = 0.55.</p><p><strong>Answer: 0.55</strong></p><h4>Example 3</h4><p>P(A)=0.32, P(B)=0.35, P(A∪B)=0.57. Find P(A∩B).</p><p>0.32+0.35−0.57 = 0.1.</p><p><strong>Answer: 0.1</strong></p><h3>05 · Common errors and exam advice</h3><p>Mutually exclusive is not the same as independent. Nonzero disjoint events are dependent.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>互斥事件与加法法则</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>互斥事件不能同时发生。一般事件求并集时必须减去交集，避免重复计数。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">并集概率=P(A)+P(B)−P(A∩B)；互斥时交集为0。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>A与B互斥，P(A)=0.28，P(B)=0.35。求 P(A∪B)。</p><p>0.28+0.35 = 0.63。</p><p><strong>答案：0.63</strong></p><h4>例题 2</h4><p>P(A)=0.3，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p><p>0.3+0.35−0.1 = 0.55。</p><p><strong>答案：0.55</strong></p><h4>例题 3</h4><p>P(A)=0.32，P(B)=0.35，P(A∪B)=0.57。求 P(A∩B)。</p><p>0.32+0.35−0.57 = 0.1。</p><p><strong>答案：0.1</strong></p><h3>05 · 常见错误与考试建议</h3><p>互斥不等于独立；概率均非零的互斥事件不独立。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c04-t02-q01",
+      "question": {
+        "en": "A and B are mutually exclusive, P(A)=0.2, P(B)=0.35. Find P(A∪B).",
+        "zh": "A与B互斥，P(A)=0.2，P(B)=0.35。求 P(A∪B)。"
+      },
+      "options": [
+        "0.55",
+        "0.825",
+        "0.45",
+        "0.275"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0.2+0.35 = 0.55.",
+        "zh": "0.2+0.35 = 0.55。"
+      }
+    },
+    {
+      "id": "c04-t02-q02",
+      "question": {
+        "en": "P(A)=0.2, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).",
+        "zh": "P(A)=0.2，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。"
+      },
+      "options": [
+        "0.55",
+        "0.45",
+        "0.225",
+        "0.675"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "0.2+0.35−0.1 = 0.45.",
+        "zh": "0.2+0.35−0.1 = 0.45。"
+      }
+    },
+    {
+      "id": "c04-t02-q03",
+      "question": {
+        "en": "P(A)=0.2, P(B)=0.35, P(A∪B)=0.45. Find P(A∩B).",
+        "zh": "P(A)=0.2，P(B)=0.35，P(A∪B)=0.45。求 P(A∩B)。"
+      },
+      "options": [
+        "0.9",
+        "0.1",
+        "0.15",
+        "0.05"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "0.2+0.35−0.45 = 0.1.",
+        "zh": "0.2+0.35−0.45 = 0.1。"
+      }
+    },
+    {
+      "id": "c04-t02-q04",
+      "question": {
+        "en": "A and B are mutually exclusive, P(A)=0.22, P(B)=0.35. Find P(A∪B).",
+        "zh": "A与B互斥，P(A)=0.22，P(B)=0.35。求 P(A∪B)。"
+      },
+      "options": [
+        "0.57",
+        "0.43",
+        "0.285",
+        "0.855"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0.22+0.35 = 0.57.",
+        "zh": "0.22+0.35 = 0.57。"
+      }
+    },
+    {
+      "id": "c04-t02-q05",
+      "question": {
+        "en": "P(A)=0.22, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).",
+        "zh": "P(A)=0.22，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。"
+      },
+      "options": [
+        "0.53",
+        "0.235",
+        "0.705",
+        "0.47"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "0.22+0.35−0.1 = 0.47.",
+        "zh": "0.22+0.35−0.1 = 0.47。"
+      }
+    },
+    {
+      "id": "c04-t02-q06",
+      "question": {
+        "en": "P(A)=0.22, P(B)=0.35, P(A∪B)=0.47. Find P(A∩B).",
+        "zh": "P(A)=0.22，P(B)=0.35，P(A∪B)=0.47。求 P(A∩B)。"
+      },
+      "options": [
+        "0.9",
+        "0.15",
+        "0.05",
+        "0.1"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "0.22+0.35−0.47 = 0.1.",
+        "zh": "0.22+0.35−0.47 = 0.1。"
+      }
+    },
+    {
+      "id": "c04-t02-q07",
+      "question": {
+        "en": "A and B are mutually exclusive, P(A)=0.24, P(B)=0.35. Find P(A∪B).",
+        "zh": "A与B互斥，P(A)=0.24，P(B)=0.35。求 P(A∪B)。"
+      },
+      "options": [
+        "0.885",
+        "0.295",
+        "0.59",
+        "0.41"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "0.24+0.35 = 0.59.",
+        "zh": "0.24+0.35 = 0.59。"
+      }
+    },
+    {
+      "id": "c04-t02-q08",
+      "question": {
+        "en": "P(A)=0.24, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).",
+        "zh": "P(A)=0.24，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。"
+      },
+      "options": [
+        "0.245",
+        "0.51",
+        "0.49",
+        "0.735"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "0.24+0.35−0.1 = 0.49.",
+        "zh": "0.24+0.35−0.1 = 0.49。"
+      }
+    },
+    {
+      "id": "c04-t02-q09",
+      "question": {
+        "en": "P(A)=0.24, P(B)=0.35, P(A∪B)=0.49. Find P(A∩B).",
+        "zh": "P(A)=0.24，P(B)=0.35，P(A∪B)=0.49。求 P(A∩B)。"
+      },
+      "options": [
+        "0.1",
+        "0.9",
+        "0.15",
+        "0.05"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0.24+0.35−0.49 = 0.1.",
+        "zh": "0.24+0.35−0.49 = 0.1。"
+      }
+    },
+    {
+      "id": "c04-t02-q10",
+      "question": {
+        "en": "A and B are mutually exclusive, P(A)=0.26, P(B)=0.35. Find P(A∪B).",
+        "zh": "A与B互斥，P(A)=0.26，P(B)=0.35。求 P(A∪B)。"
+      },
+      "options": [
+        "0.915",
+        "0.305",
+        "0.39",
+        "0.61"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "0.26+0.35 = 0.61.",
+        "zh": "0.26+0.35 = 0.61。"
+      }
+    },
+    {
+      "id": "c04-t02-q11",
+      "question": {
+        "en": "P(A)=0.26, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).",
+        "zh": "P(A)=0.26，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。"
+      },
+      "options": [
+        "0.255",
+        "0.51",
+        "0.49",
+        "0.765"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "0.26+0.35−0.1 = 0.51.",
+        "zh": "0.26+0.35−0.1 = 0.51。"
+      }
+    },
+    {
+      "id": "c04-t02-q12",
+      "question": {
+        "en": "P(A)=0.26, P(B)=0.35, P(A∪B)=0.51. Find P(A∩B).",
+        "zh": "P(A)=0.26，P(B)=0.35，P(A∪B)=0.51。求 P(A∩B)。"
+      },
+      "options": [
+        "0.1",
+        "0.9",
+        "0.05",
+        "0.15"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0.26+0.35−0.51 = 0.1.",
+        "zh": "0.26+0.35−0.51 = 0.1。"
+      }
+    },
+    {
+      "id": "c04-t02-concept-1",
+      "question": {
+        "en": "If A and B are mutually exclusive, what is P(A∩B)?",
+        "zh": "A与B互斥，P(A∩B)是多少？"
+      },
+      "options": [
+        {
+          "en": "P(A)+P(B)",
+          "zh": "P(A)+P(B)"
+        },
+        {
+          "en": "P(A)P(B)",
+          "zh": "P(A)P(B)"
+        },
+        {
+          "en": "1",
+          "zh": "1"
+        },
+        {
+          "en": "0",
+          "zh": "0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "They cannot occur simultaneously.",
+        "zh": "它们不可能同时发生。"
+      }
+    },
+    {
+      "id": "c04-t02-concept-2",
+      "question": {
+        "en": "Why subtract P(A∩B) in the general addition law?",
+        "zh": "一般加法法则为什么减去交集概率？"
+      },
+      "options": [
+        {
+          "en": "It equals the complement",
+          "zh": "它等于补集"
+        },
+        {
+          "en": "It is always zero",
+          "zh": "它总为0"
+        },
+        {
+          "en": "It was counted twice",
+          "zh": "交集被计数两次"
+        },
+        {
+          "en": "It makes events independent",
+          "zh": "使事件独立"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The overlap is included in both marginal probabilities.",
+        "zh": "重叠部分在两个边缘概率中各计一次。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>A and B are mutually exclusive, P(A)=0.34, P(B)=0.35. Find P(A∪B).</p></div><div><b>(b)</b> <p>P(A)=0.4, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>A与B互斥，P(A)=0.34，P(B)=0.35。求 P(A∪B)。</p></div><div><b>(b)</b> <p>P(A)=0.4，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>0.34+0.35 = 0.69.</p><p><strong>Answer: 0.69</strong></p></div><div><b>(b)</b> <p>0.4+0.35−0.1 = 0.65.</p><p><strong>Answer: 0.65</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.34+0.35 = 0.69。</p><p><strong>答案：0.69</strong></p></div><div><b>(b)</b> <p>0.4+0.35−0.1 = 0.65。</p><p><strong>答案：0.65</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>P(A)=0.36, P(B)=0.35, P(A∩B)=0.1. Find P(A∪B).</p></div><div><b>(b)</b> <p>P(A)=0.42, P(B)=0.35, P(A∪B)=0.67. Find P(A∩B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>P(A)=0.36，P(B)=0.35，P(A∩B)=0.1。求 P(A∪B)。</p></div><div><b>(b)</b> <p>P(A)=0.42，P(B)=0.35，P(A∪B)=0.67。求 P(A∩B)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>0.36+0.35−0.1 = 0.61.</p><p><strong>Answer: 0.61</strong></p></div><div><b>(b)</b> <p>0.42+0.35−0.67 = 0.1.</p><p><strong>Answer: 0.1</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.36+0.35−0.1 = 0.61。</p><p><strong>答案：0.61</strong></p></div><div><b>(b)</b> <p>0.42+0.35−0.67 = 0.1。</p><p><strong>答案：0.1</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t02-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>P(A)=0.38, P(B)=0.35, P(A∪B)=0.63. Find P(A∩B).</p></div><div><b>(b)</b> <p>A and B are mutually exclusive, P(A)=0.44, P(B)=0.35. Find P(A∪B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>P(A)=0.38，P(B)=0.35，P(A∪B)=0.63。求 P(A∩B)。</p></div><div><b>(b)</b> <p>A与B互斥，P(A)=0.44，P(B)=0.35。求 P(A∪B)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>0.38+0.35−0.63 = 0.1.</p><p><strong>Answer: 0.1</strong></p></div><div><b>(b)</b> <p>0.44+0.35 = 0.79.</p><p><strong>Answer: 0.79</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.38+0.35−0.63 = 0.1。</p><p><strong>答案：0.1</strong></p></div><div><b>(b)</b> <p>0.44+0.35 = 0.79。</p><p><strong>答案：0.79</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

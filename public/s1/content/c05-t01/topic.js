@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c05-t01"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "The factorial function · Explore method 1",
+        "zh": "阶乘函数 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "The factorial function · Explore methods 2–3",
+        "zh": "阶乘函数 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>The factorial function</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>The factorial of a positive integer is the product of all positive integers up to it. By convention 0! = 1. Factorials count arrangements of distinct objects.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(n!=n(n-1)!,\\quad 0!=1\\).</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>Evaluate 8!.</p><p>8×7×…×1 = 40320.</p><p><strong>Answer: 40320</strong></p><h4>Example 2</h4><p>Simplify 9!/(7)!.</p><p>9×8 = 72.</p><p><strong>Answer: 72</strong></p><h4>Example 3</h4><p>How many arrangements are there of 9 distinct objects in a row?</p><p>9! = 362880.</p><p><strong>Answer: 362880</strong></p><h3>05 · Common errors and exam advice</h3><p>Cancel factorials before evaluating large numbers. Factorial is not a power.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>阶乘函数</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>正整数阶乘是从1到该数的乘积；规定 0!=1。阶乘可计算互异物体的排列数。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">n!=n(n−1)!；0!=1。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>计算 8!。</p><p>8×7×…×1 = 40320。</p><p><strong>答案：40320</strong></p><h4>例题 2</h4><p>化简 9!/(7)!。</p><p>9×8 = 72。</p><p><strong>答案：72</strong></p><h4>例题 3</h4><p>9 个互异物体排成一行有多少种排列？</p><p>9! = 362880。</p><p><strong>答案：362880</strong></p><h3>05 · 常见错误与考试建议</h3><p>大阶乘相除先约分；阶乘不是乘方。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c05-t01-q01",
+      "question": {
+        "en": "Evaluate 4!.",
+        "zh": "计算 4!。"
+      },
+      "options": [
+        "48",
+        "25",
+        "24",
+        "23"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "4×3×…×1 = 24.",
+        "zh": "4×3×…×1 = 24。"
+      }
+    },
+    {
+      "id": "c05-t01-q02",
+      "question": {
+        "en": "Simplify 4!/(2)!.",
+        "zh": "化简 4!/(2)!。"
+      },
+      "options": [
+        "13",
+        "12",
+        "11",
+        "24"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "4×3 = 12.",
+        "zh": "4×3 = 12。"
+      }
+    },
+    {
+      "id": "c05-t01-q03",
+      "question": {
+        "en": "How many arrangements are there of 3 distinct objects in a row?",
+        "zh": "3 个互异物体排成一行有多少种排列？"
+      },
+      "options": [
+        "12",
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "3! = 6.",
+        "zh": "3! = 6。"
+      }
+    },
+    {
+      "id": "c05-t01-q04",
+      "question": {
+        "en": "Evaluate 5!.",
+        "zh": "计算 5!。"
+      },
+      "options": [
+        "119",
+        "121",
+        "240",
+        "120"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "5×4×…×1 = 120.",
+        "zh": "5×4×…×1 = 120。"
+      }
+    },
+    {
+      "id": "c05-t01-q05",
+      "question": {
+        "en": "Simplify 5!/(3)!.",
+        "zh": "化简 5!/(3)!。"
+      },
+      "options": [
+        "21",
+        "19",
+        "40",
+        "20"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "5×4 = 20.",
+        "zh": "5×4 = 20。"
+      }
+    },
+    {
+      "id": "c05-t01-q06",
+      "question": {
+        "en": "How many arrangements are there of 4 distinct objects in a row?",
+        "zh": "4 个互异物体排成一行有多少种排列？"
+      },
+      "options": [
+        "24",
+        "48",
+        "23",
+        "25"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "4! = 24.",
+        "zh": "4! = 24。"
+      }
+    },
+    {
+      "id": "c05-t01-q07",
+      "question": {
+        "en": "Evaluate 6!.",
+        "zh": "计算 6!。"
+      },
+      "options": [
+        "720",
+        "719",
+        "721",
+        "1440"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "6×5×…×1 = 720.",
+        "zh": "6×5×…×1 = 720。"
+      }
+    },
+    {
+      "id": "c05-t01-q08",
+      "question": {
+        "en": "Simplify 6!/(4)!.",
+        "zh": "化简 6!/(4)!。"
+      },
+      "options": [
+        "29",
+        "30",
+        "60",
+        "31"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "6×5 = 30.",
+        "zh": "6×5 = 30。"
+      }
+    },
+    {
+      "id": "c05-t01-q09",
+      "question": {
+        "en": "How many arrangements are there of 5 distinct objects in a row?",
+        "zh": "5 个互异物体排成一行有多少种排列？"
+      },
+      "options": [
+        "119",
+        "240",
+        "120",
+        "121"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "5! = 120.",
+        "zh": "5! = 120。"
+      }
+    },
+    {
+      "id": "c05-t01-q10",
+      "question": {
+        "en": "Evaluate 7!.",
+        "zh": "计算 7!。"
+      },
+      "options": [
+        "5040",
+        "10080",
+        "5041",
+        "5039"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "7×6×…×1 = 5040.",
+        "zh": "7×6×…×1 = 5040。"
+      }
+    },
+    {
+      "id": "c05-t01-q11",
+      "question": {
+        "en": "Simplify 7!/(5)!.",
+        "zh": "化简 7!/(5)!。"
+      },
+      "options": [
+        "43",
+        "84",
+        "42",
+        "41"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "7×6 = 42.",
+        "zh": "7×6 = 42。"
+      }
+    },
+    {
+      "id": "c05-t01-q12",
+      "question": {
+        "en": "How many arrangements are there of 6 distinct objects in a row?",
+        "zh": "6 个互异物体排成一行有多少种排列？"
+      },
+      "options": [
+        "720",
+        "1440",
+        "721",
+        "719"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "6! = 720.",
+        "zh": "6! = 720。"
+      }
+    },
+    {
+      "id": "c05-t01-concept-1",
+      "question": {
+        "en": "What is 0!?",
+        "zh": "0!等于多少？"
+      },
+      "options": [
+        {
+          "en": "0",
+          "zh": "0"
+        },
+        {
+          "en": "1",
+          "zh": "1"
+        },
+        {
+          "en": "Undefined",
+          "zh": "无定义"
+        },
+        {
+          "en": "−1",
+          "zh": "−1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "By convention the empty product is 1.",
+        "zh": "空乘积规定为1。"
+      }
+    },
+    {
+      "id": "c05-t01-concept-2",
+      "question": {
+        "en": "What does n! count for n distinct objects?",
+        "zh": "n!计算n个互异物体的什么？"
+      },
+      "options": [
+        {
+          "en": "All linear arrangements",
+          "zh": "全部线性排列"
+        },
+        {
+          "en": "Only unordered groups of 2",
+          "zh": "仅无序二元组"
+        },
+        {
+          "en": "Only pairs",
+          "zh": "仅二人组"
+        },
+        {
+          "en": "The sum 1+…+n",
+          "zh": "1+…+n之和"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "There are n choices, then n−1, down to 1.",
+        "zh": "依次有n、n−1、…、1种选择。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c05-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Evaluate 11!.</p></div><div><b>(b)</b> <p>Simplify 14!/(12)!.</p></div>",
+        "zh": "<div><b>(a)</b> <p>计算 11!。</p></div><div><b>(b)</b> <p>化简 14!/(12)!。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>11×10×…×1 = 39916800.</p><p><strong>Answer: 39916800</strong></p></div><div><b>(b)</b> <p>14×13 = 182.</p><p><strong>Answer: 182</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>11×10×…×1 = 39916800。</p><p><strong>答案：39916800</strong></p></div><div><b>(b)</b> <p>14×13 = 182。</p><p><strong>答案：182</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c05-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Simplify 12!/(10)!.</p></div><div><b>(b)</b> <p>How many arrangements are there of 14 distinct objects in a row?</p></div>",
+        "zh": "<div><b>(a)</b> <p>化简 12!/(10)!。</p></div><div><b>(b)</b> <p>14 个互异物体排成一行有多少种排列？</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>12×11 = 132.</p><p><strong>Answer: 132</strong></p></div><div><b>(b)</b> <p>14! = 87178291200.</p><p><strong>Answer: 87178291200</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>12×11 = 132。</p><p><strong>答案：132</strong></p></div><div><b>(b)</b> <p>14! = 87178291200。</p><p><strong>答案：87178291200</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c05-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c05-t01-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>How many arrangements are there of 12 distinct objects in a row?</p></div><div><b>(b)</b> <p>Evaluate 16!.</p></div>",
+        "zh": "<div><b>(a)</b> <p>12 个互异物体排成一行有多少种排列？</p></div><div><b>(b)</b> <p>计算 16!。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>12! = 479001600.</p><p><strong>Answer: 479001600</strong></p></div><div><b>(b)</b> <p>16×15×…×1 = 20922789888000.</p><p><strong>Answer: 20922789888000</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>12! = 479001600。</p><p><strong>答案：479001600</strong></p></div><div><b>(b)</b> <p>16×15×…×1 = 20922789888000。</p><p><strong>答案：20922789888000</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

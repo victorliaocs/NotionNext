@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c04-t03"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "Independent events and the multiplication law · Explore method 1",
+        "zh": "独立事件与乘法法则 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "Independent events and the multiplication law · Explore methods 2–3",
+        "zh": "独立事件与乘法法则 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>Independent events and the multiplication law</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>Events are independent if the occurrence of one does not change the probability of the other. Their joint probability equals the product of their probabilities. Complements of independent events also satisfy independence.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(P(A\\cap B)=P(A)P(B)\\); for independent A,B, \\(P(A|B)=P(A)\\) when P(B)>0.</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>Independent events A and B have P(A)=0.4 and P(B)=0.4. Find P(A∩B).</p><p>0.4×0.4 = 0.16.</p><p><strong>Answer: 0.16</strong></p><h4>Example 2</h4><p>Independent events A and B have P(A)=0.45 and P(B)=0.4. Find P(Aᶜ∩B).</p><p>(1−0.45)×0.4 = 0.22.</p><p><strong>Answer: 0.22</strong></p><h4>Example 3</h4><p>Independent events A and B have P(A)=0.5 and P(B)=0.4. Find P(A∪B).</p><p>1−(1−0.5)×0.6 = 0.7.</p><p><strong>Answer: 0.7</strong></p><h3>05 · Common errors and exam advice</h3><p>Check independence before multiplying marginal probabilities. Use the complement for at least one.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>独立事件与乘法法则</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>若一个事件发生不改变另一事件概率，则二者独立。交集概率等于各自概率乘积；独立事件的对立事件也满足独立性。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">独立时 P(A∩B)=P(A)P(B)，若 P(B)>0，则 P(A|B)=P(A)。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>独立事件 A、B 的 P(A)=0.4、P(B)=0.4。求 P(A∩B)。</p><p>0.4×0.4 = 0.16。</p><p><strong>答案：0.16</strong></p><h4>例题 2</h4><p>独立事件 A、B 的 P(A)=0.45、P(B)=0.4。求 P(Aᶜ∩B)。</p><p>(1−0.45)×0.4 = 0.22。</p><p><strong>答案：0.22</strong></p><h4>例题 3</h4><p>独立事件 A、B 的 P(A)=0.5、P(B)=0.4。求 P(A∪B)。</p><p>1−(1−0.5)×0.6 = 0.7。</p><p><strong>答案：0.7</strong></p><h3>05 · 常见错误与考试建议</h3><p>先判断独立再乘边缘概率；至少一个事件可用对立事件求解。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c04-t03-q01",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.2 and P(B)=0.4. Find P(A∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.2、P(B)=0.4。求 P(A∩B)。"
+      },
+      "options": [
+        "0.04",
+        "0.92",
+        "0.08",
+        "0.12"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "0.2×0.4 = 0.08.",
+        "zh": "0.2×0.4 = 0.08。"
+      }
+    },
+    {
+      "id": "c04-t03-q02",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.2 and P(B)=0.4. Find P(Aᶜ∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.2、P(B)=0.4。求 P(Aᶜ∩B)。"
+      },
+      "options": [
+        "0.16",
+        "0.68",
+        "0.32",
+        "0.48"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "(1−0.2)×0.4 = 0.32.",
+        "zh": "(1−0.2)×0.4 = 0.32。"
+      }
+    },
+    {
+      "id": "c04-t03-q03",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.2 and P(B)=0.4. Find P(A∪B).",
+        "zh": "独立事件 A、B 的 P(A)=0.2、P(B)=0.4。求 P(A∪B)。"
+      },
+      "options": [
+        "0.52",
+        "0.26",
+        "0.48",
+        "0.78"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1−(1−0.2)×0.6 = 0.52.",
+        "zh": "1−(1−0.2)×0.6 = 0.52。"
+      }
+    },
+    {
+      "id": "c04-t03-q04",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.25 and P(B)=0.4. Find P(A∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.25、P(B)=0.4。求 P(A∩B)。"
+      },
+      "options": [
+        "0.15",
+        "0.05",
+        "0.1",
+        "0.9"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "0.25×0.4 = 0.1.",
+        "zh": "0.25×0.4 = 0.1。"
+      }
+    },
+    {
+      "id": "c04-t03-q05",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.25 and P(B)=0.4. Find P(Aᶜ∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.25、P(B)=0.4。求 P(Aᶜ∩B)。"
+      },
+      "options": [
+        "0.45",
+        "0.3",
+        "0.7",
+        "0.15"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(1−0.25)×0.4 = 0.3.",
+        "zh": "(1−0.25)×0.4 = 0.3。"
+      }
+    },
+    {
+      "id": "c04-t03-q06",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.25 and P(B)=0.4. Find P(A∪B).",
+        "zh": "独立事件 A、B 的 P(A)=0.25、P(B)=0.4。求 P(A∪B)。"
+      },
+      "options": [
+        "0.55",
+        "0.825",
+        "0.45",
+        "0.275"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1−(1−0.25)×0.6 = 0.55.",
+        "zh": "1−(1−0.25)×0.6 = 0.55。"
+      }
+    },
+    {
+      "id": "c04-t03-q07",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.3 and P(B)=0.4. Find P(A∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.3、P(B)=0.4。求 P(A∩B)。"
+      },
+      "options": [
+        "0.12",
+        "0.06",
+        "0.88",
+        "0.18"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0.3×0.4 = 0.12.",
+        "zh": "0.3×0.4 = 0.12。"
+      }
+    },
+    {
+      "id": "c04-t03-q08",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.3 and P(B)=0.4. Find P(Aᶜ∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.3、P(B)=0.4。求 P(Aᶜ∩B)。"
+      },
+      "options": [
+        "0.42",
+        "0.14",
+        "0.28",
+        "0.72"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "(1−0.3)×0.4 = 0.28.",
+        "zh": "(1−0.3)×0.4 = 0.28。"
+      }
+    },
+    {
+      "id": "c04-t03-q09",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.3 and P(B)=0.4. Find P(A∪B).",
+        "zh": "独立事件 A、B 的 P(A)=0.3、P(B)=0.4。求 P(A∪B)。"
+      },
+      "options": [
+        "0.42",
+        "0.29",
+        "0.58",
+        "0.87"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "1−(1−0.3)×0.6 = 0.58.",
+        "zh": "1−(1−0.3)×0.6 = 0.58。"
+      }
+    },
+    {
+      "id": "c04-t03-q10",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.35 and P(B)=0.4. Find P(A∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.35、P(B)=0.4。求 P(A∩B)。"
+      },
+      "options": [
+        "0.14",
+        "0.07",
+        "0.86",
+        "0.21"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0.35×0.4 = 0.14.",
+        "zh": "0.35×0.4 = 0.14。"
+      }
+    },
+    {
+      "id": "c04-t03-q11",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.35 and P(B)=0.4. Find P(Aᶜ∩B).",
+        "zh": "独立事件 A、B 的 P(A)=0.35、P(B)=0.4。求 P(Aᶜ∩B)。"
+      },
+      "options": [
+        "0.26",
+        "0.13",
+        "0.74",
+        "0.39"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "(1−0.35)×0.4 = 0.26.",
+        "zh": "(1−0.35)×0.4 = 0.26。"
+      }
+    },
+    {
+      "id": "c04-t03-q12",
+      "question": {
+        "en": "Independent events A and B have P(A)=0.35 and P(B)=0.4. Find P(A∪B).",
+        "zh": "独立事件 A、B 的 P(A)=0.35、P(B)=0.4。求 P(A∪B)。"
+      },
+      "options": [
+        "0.61",
+        "0.305",
+        "0.39",
+        "0.915"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1−(1−0.35)×0.6 = 0.61.",
+        "zh": "1−(1−0.35)×0.6 = 0.61。"
+      }
+    },
+    {
+      "id": "c04-t03-concept-1",
+      "question": {
+        "en": "Which identity characterises independence?",
+        "zh": "哪个等式刻画独立性？"
+      },
+      "options": [
+        {
+          "en": "P(A)=P(B)",
+          "zh": "P(A)=P(B)"
+        },
+        {
+          "en": "P(A∪B)=1",
+          "zh": "P(A∪B)=1"
+        },
+        {
+          "en": "P(A∩B)=0",
+          "zh": "P(A∩B)=0"
+        },
+        {
+          "en": "P(A∩B)=P(A)P(B)",
+          "zh": "P(A∩B)=P(A)P(B)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Independence makes the joint probability the product.",
+        "zh": "独立时联合概率为乘积。"
+      }
+    },
+    {
+      "id": "c04-t03-concept-2",
+      "question": {
+        "en": "Are two mutually exclusive events with positive probabilities independent?",
+        "zh": "两个概率均为正的互斥事件独立吗？"
+      },
+      "options": [
+        {
+          "en": "No",
+          "zh": "否"
+        },
+        {
+          "en": "Yes",
+          "zh": "是"
+        },
+        {
+          "en": "Only if equally likely",
+          "zh": "仅等可能时"
+        },
+        {
+          "en": "Only if P(A)+P(B)=1",
+          "zh": "仅概率和为1时"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The intersection is zero but the product is positive.",
+        "zh": "交集概率为0但乘积为正。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t03-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.55 and P(B)=0.4. Find P(A∩B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.7 and P(B)=0.4. Find P(Aᶜ∩B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.55、P(B)=0.4。求 P(A∩B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.7、P(B)=0.4。求 P(Aᶜ∩B)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>0.55×0.4 = 0.22.</p><p><strong>Answer: 0.22</strong></p></div><div><b>(b)</b> <p>(1−0.7)×0.4 = 0.12.</p><p><strong>Answer: 0.12</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>0.55×0.4 = 0.22。</p><p><strong>答案：0.22</strong></p></div><div><b>(b)</b> <p>(1−0.7)×0.4 = 0.12。</p><p><strong>答案：0.12</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t03-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.6 and P(B)=0.4. Find P(Aᶜ∩B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.75 and P(B)=0.4. Find P(A∪B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.6、P(B)=0.4。求 P(Aᶜ∩B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.75、P(B)=0.4。求 P(A∪B)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>(1−0.6)×0.4 = 0.16.</p><p><strong>Answer: 0.16</strong></p></div><div><b>(b)</b> <p>1−(1−0.75)×0.6 = 0.85.</p><p><strong>Answer: 0.85</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(1−0.6)×0.4 = 0.16。</p><p><strong>答案：0.16</strong></p></div><div><b>(b)</b> <p>1−(1−0.75)×0.6 = 0.85。</p><p><strong>答案：0.85</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t03-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t03-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Independent events A and B have P(A)=0.65 and P(B)=0.4. Find P(A∪B).</p></div><div><b>(b)</b> <p>Independent events A and B have P(A)=0.8 and P(B)=0.4. Find P(A∩B).</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立事件 A、B 的 P(A)=0.65、P(B)=0.4。求 P(A∪B)。</p></div><div><b>(b)</b> <p>独立事件 A、B 的 P(A)=0.8、P(B)=0.4。求 P(A∩B)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>1−(1−0.65)×0.6 = 0.79.</p><p><strong>Answer: 0.79</strong></p></div><div><b>(b)</b> <p>0.8×0.4 = 0.32.</p><p><strong>Answer: 0.32</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−(1−0.65)×0.6 = 0.79。</p><p><strong>答案：0.79</strong></p></div><div><b>(b)</b> <p>0.8×0.4 = 0.32。</p><p><strong>答案：0.32</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

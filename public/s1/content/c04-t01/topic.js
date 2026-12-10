@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c04-t01"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "Experiments, events and outcomes · Explore method 1",
+        "zh": "试验、事件与结果 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "Experiments, events and outcomes · Explore methods 2–3",
+        "zh": "试验、事件与结果 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>Experiments, events and outcomes</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>An experiment produces an outcome in a sample space. An event is a subset of the sample space. For equally likely outcomes, probability is the number of favourable outcomes divided by the total.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(0\\le P(A)\\le1,\\ P(A^c)=1-P(A)\\).</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>A bag has 7 red, 5 blue and 2 green balls. One is selected at random. Find P(red).</p><p>7/14 = 0.5.</p><p><strong>Answer: 0.5</strong></p><h4>Example 2</h4><p>A bag has 8 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.</p><p>(8+5)/15 ≈ 0.866667.</p><p><strong>Answer: 0.866667</strong></p><h4>Example 3</h4><p>A bag has 9 red, 5 blue and 2 green balls. Find P(not green).</p><p>1−2/16 = 0.875.</p><p><strong>Answer: 0.875</strong></p><h3>05 · Common errors and exam advice</h3><p>List outcomes systematically, and only use counting ratios when outcomes are equally likely.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>试验、事件与结果</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>试验产生样本空间中的一个结果；事件是样本空间的子集。等可能结果下，概率是有利结果数除以总结果数。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">概率在0与1之间；对立事件概率为1−P(A)。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>袋中红球 7 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。</p><p>7/14 = 0.5。</p><p><strong>答案：0.5</strong></p><h4>例题 2</h4><p>袋中红球 8 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。</p><p>(8+5)/15 ≈ 0.866667。</p><p><strong>答案：0.866667</strong></p><h4>例题 3</h4><p>袋中红球 9 个、蓝球 5 个、绿球 2 个，求 P(非绿)。</p><p>1−2/16 = 0.875。</p><p><strong>答案：0.875</strong></p><h3>05 · 常见错误与考试建议</h3><p>系统地列举结果；仅当结果等可能时才能使用计数比例。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c04-t01-q01",
+      "question": {
+        "en": "A bag has 3 red, 5 blue and 2 green balls. One is selected at random. Find P(red).",
+        "zh": "袋中红球 3 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。"
+      },
+      "options": [
+        "0.15",
+        "0.45",
+        "0.3",
+        "0.7"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "3/10 = 0.3.",
+        "zh": "3/10 = 0.3。"
+      }
+    },
+    {
+      "id": "c04-t01-q02",
+      "question": {
+        "en": "A bag has 3 red, 5 blue and 2 green balls. Find P(red or blue).",
+        "zh": "袋中红球 3 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。"
+      },
+      "options": [
+        "0.999999",
+        "0.2",
+        "0.8",
+        "0.4"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "(3+5)/10 = 0.8.",
+        "zh": "(3+5)/10 = 0.8。"
+      }
+    },
+    {
+      "id": "c04-t01-q03",
+      "question": {
+        "en": "A bag has 3 red, 5 blue and 2 green balls. Find P(not green).",
+        "zh": "袋中红球 3 个、蓝球 5 个、绿球 2 个，求 P(非绿)。"
+      },
+      "options": [
+        "0.2",
+        "0.4",
+        "0.999999",
+        "0.8"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "1−2/10 = 0.8.",
+        "zh": "1−2/10 = 0.8。"
+      }
+    },
+    {
+      "id": "c04-t01-q04",
+      "question": {
+        "en": "A bag has 4 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 4 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.363636",
+        "0.545454",
+        "0.636364",
+        "0.181818"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "4/11 ≈ 0.363636.",
+        "zh": "4/11 ≈ 0.363636。"
+      }
+    },
+    {
+      "id": "c04-t01-q05",
+      "question": {
+        "en": "A bag has 4 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 4 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.999999",
+        "0.818182",
+        "0.181818",
+        "0.409091"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(4+5)/11 ≈ 0.818182.",
+        "zh": "(4+5)/11 ≈ 0.818182。"
+      }
+    },
+    {
+      "id": "c04-t01-q06",
+      "question": {
+        "en": "A bag has 4 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 4 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.409091",
+        "0.818182",
+        "0.181818",
+        "0.999999"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "1−2/11 ≈ 0.818182.",
+        "zh": "1−2/11 ≈ 0.818182。"
+      }
+    },
+    {
+      "id": "c04-t01-q07",
+      "question": {
+        "en": "A bag has 5 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 5 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.583333",
+        "0.416667",
+        "0.208334",
+        "0.625001"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "5/12 ≈ 0.416667.",
+        "zh": "5/12 ≈ 0.416667。"
+      }
+    },
+    {
+      "id": "c04-t01-q08",
+      "question": {
+        "en": "A bag has 5 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 5 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.999999",
+        "0.833333",
+        "0.416666",
+        "0.166667"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(5+5)/12 ≈ 0.833333.",
+        "zh": "(5+5)/12 ≈ 0.833333。"
+      }
+    },
+    {
+      "id": "c04-t01-q09",
+      "question": {
+        "en": "A bag has 5 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 5 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.166667",
+        "0.999999",
+        "0.416666",
+        "0.833333"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "1−2/12 ≈ 0.833333.",
+        "zh": "1−2/12 ≈ 0.833333。"
+      }
+    },
+    {
+      "id": "c04-t01-q10",
+      "question": {
+        "en": "A bag has 6 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 6 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.230769",
+        "0.692307",
+        "0.538462",
+        "0.461538"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "6/13 ≈ 0.461538.",
+        "zh": "6/13 ≈ 0.461538。"
+      }
+    },
+    {
+      "id": "c04-t01-q11",
+      "question": {
+        "en": "A bag has 6 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 6 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.999999",
+        "0.846154",
+        "0.423077",
+        "0.153846"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(6+5)/13 ≈ 0.846154.",
+        "zh": "(6+5)/13 ≈ 0.846154。"
+      }
+    },
+    {
+      "id": "c04-t01-q12",
+      "question": {
+        "en": "A bag has 6 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.",
+        "zh": "袋中红球 6 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。"
+      },
+      "options": [
+        "0.153846",
+        "0.846154",
+        "0.423077",
+        "0.999999"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "1−2/13 ≈ 0.846154.",
+        "zh": "1−2/13 ≈ 0.846154。"
+      }
+    },
+    {
+      "id": "c04-t01-concept-1",
+      "question": {
+        "en": "When is favourable outcomes / total outcomes valid?",
+        "zh": "何时可用有利结果数/总结果数？"
+      },
+      "options": [
+        {
+          "en": "Always",
+          "zh": "总是"
+        },
+        {
+          "en": "Only for continuous data",
+          "zh": "仅连续数据"
+        },
+        {
+          "en": "Only for dependent events",
+          "zh": "仅相依事件"
+        },
+        {
+          "en": "All elementary outcomes are equally likely",
+          "zh": "所有基本结果等可能"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The counting ratio assumes equal probabilities.",
+        "zh": "计数比例要求等可能。"
+      }
+    },
+    {
+      "id": "c04-t01-concept-2",
+      "question": {
+        "en": "What is the probability of a certain event?",
+        "zh": "必然事件的概率是多少？"
+      },
+      "options": [
+        {
+          "en": "1",
+          "zh": "1"
+        },
+        {
+          "en": "0",
+          "zh": "0"
+        },
+        {
+          "en": "2",
+          "zh": "2"
+        },
+        {
+          "en": "0.5",
+          "zh": "0.5"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The full sample space has probability 1.",
+        "zh": "完整样本空间概率为1。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t01-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>A bag has 10 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 13 red, 5 blue and 2 green balls. Find P(red or blue).</p></div>",
+        "zh": "<div><b>(a)</b> <p>袋中红球 10 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 13 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>10/17 ≈ 0.588235.</p><p><strong>Answer: 0.588235</strong></p></div><div><b>(b)</b> <p>(13+5)/20 = 0.9.</p><p><strong>Answer: 0.9</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>10/17 ≈ 0.588235。</p><p><strong>答案：0.588235</strong></p></div><div><b>(b)</b> <p>(13+5)/20 = 0.9。</p><p><strong>答案：0.9</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t01-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>A bag has 11 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 14 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>袋中红球 11 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 14 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>(11+5)/18 ≈ 0.888889.</p><p><strong>Answer: 0.888889</strong></p></div><div><b>(b)</b> <p>1−2/21 ≈ 0.904762.</p><p><strong>Answer: 0.904762</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(11+5)/18 ≈ 0.888889。</p><p><strong>答案：0.888889</strong></p></div><div><b>(b)</b> <p>1−2/21 ≈ 0.904762。</p><p><strong>答案：0.904762</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c04-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c04-t01-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>A bag has 12 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 15 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.</p></div>",
+        "zh": "<div><b>(a)</b> <p>袋中红球 12 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 15 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>1−2/19 ≈ 0.894737.</p><p><strong>Answer: 0.894737</strong></p></div><div><b>(b)</b> <p>15/22 ≈ 0.681818.</p><p><strong>Answer: 0.681818</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−2/19 ≈ 0.894737。</p><p><strong>答案：0.894737</strong></p></div><div><b>(b)</b> <p>15/22 ≈ 0.681818。</p><p><strong>答案：0.681818</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

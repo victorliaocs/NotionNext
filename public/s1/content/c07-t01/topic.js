@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c07-t01"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "The binomial distribution · Explore method 1",
+        "zh": "二项分布 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "The binomial distribution · Explore methods 2–3",
+        "zh": "二项分布 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>The binomial distribution</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>A binomial variable counts successes in a fixed number n of independent Bernoulli trials, each with constant success probability p. The support is 0,1,…,n.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(P(X=r)={}^nC_r p^r(1-p)^{n-r},\\ E(X)=np,\\ Var(X)=np(1-p)\\).</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>X ~ B(10, 0.3). Find P(X=2). Give 3 significant figures.</p><p>C(10,2)×0.3²×0.7^8 ≈ 0.233.</p><p><strong>Answer: 0.233</strong></p><h4>Example 2</h4><p>X ~ B(11, 0.3). Find P(X≤2). Give 3 significant figures.</p><p>Σ(k=0…2) C(11,k)×0.3^k×0.7^(11−k) ≈ 0.313.</p><p><strong>Answer: 0.313</strong></p><h4>Example 3</h4><p>X ~ B(12, 0.3). Find P(X≥1). Give 3 significant figures.</p><p>1−0.7^12 ≈ 0.986.</p><p><strong>Answer: 0.986</strong></p><h3>05 · Common errors and exam advice</h3><p>For at least r use 1−P(X≤r−1). Check fixed n, independence, two outcomes and constant p.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>二项分布</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>二项随机变量计数固定 n 次独立伯努利试验中的成功次数，每次成功概率恒为 p。取值为0到n。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">P(X=r)=C(n,r)pʳ(1−p)ⁿ⁻ʳ；期望 np，方差 np(1−p)。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>X ~ B(10, 0.3)。求 P(X=2)。 保留3位有效数字。</p><p>C(10,2)×0.3²×0.7^8 ≈ 0.233。</p><p><strong>答案：0.233</strong></p><h4>例题 2</h4><p>X ~ B(11, 0.3)。求 P(X≤2)。 保留3位有效数字。</p><p>Σ(k=0…2) C(11,k)×0.3^k×0.7^(11−k) ≈ 0.313。</p><p><strong>答案：0.313</strong></p><h4>例题 3</h4><p>X ~ B(12, 0.3)。求 P(X≥1)。 保留3位有效数字。</p><p>1−0.7^12 ≈ 0.986。</p><p><strong>答案：0.986</strong></p><h3>05 · 常见错误与考试建议</h3><p>至少 r 用 1−P(X≤r−1)。检查固定次数、独立、两结果、恒定 p。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c07-t01-q01",
+      "question": {
+        "en": "X ~ B(6, 0.3). Find P(X=2). Give 3 significant figures.",
+        "zh": "X ~ B(6, 0.3)。求 P(X=2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.676",
+        "0.162",
+        "0.324",
+        "0.486"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "C(6,2)×0.3²×0.7^4 ≈ 0.324.",
+        "zh": "C(6,2)×0.3²×0.7^4 ≈ 0.324。"
+      }
+    },
+    {
+      "id": "c07-t01-q02",
+      "question": {
+        "en": "X ~ B(6, 0.3). Find P(X≤2). Give 3 significant figures.",
+        "zh": "X ~ B(6, 0.3)。求 P(X≤2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.372",
+        "0.744",
+        "0.256",
+        "0.999999"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Σ(k=0…2) C(6,k)×0.3^k×0.7^(6−k) ≈ 0.744.",
+        "zh": "Σ(k=0…2) C(6,k)×0.3^k×0.7^(6−k) ≈ 0.744。"
+      }
+    },
+    {
+      "id": "c07-t01-q03",
+      "question": {
+        "en": "X ~ B(6, 0.3). Find P(X≥1). Give 3 significant figures.",
+        "zh": "X ~ B(6, 0.3)。求 P(X≥1)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.441",
+        "0.882",
+        "0.118",
+        "0.999999"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "1−0.7^6 ≈ 0.882.",
+        "zh": "1−0.7^6 ≈ 0.882。"
+      }
+    },
+    {
+      "id": "c07-t01-q04",
+      "question": {
+        "en": "X ~ B(7, 0.3). Find P(X=2). Give 3 significant figures.",
+        "zh": "X ~ B(7, 0.3)。求 P(X=2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.318",
+        "0.682",
+        "0.159",
+        "0.477"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "C(7,2)×0.3²×0.7^5 ≈ 0.318.",
+        "zh": "C(7,2)×0.3²×0.7^5 ≈ 0.318。"
+      }
+    },
+    {
+      "id": "c07-t01-q05",
+      "question": {
+        "en": "X ~ B(7, 0.3). Find P(X≤2). Give 3 significant figures.",
+        "zh": "X ~ B(7, 0.3)。求 P(X≤2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.3235",
+        "0.9705",
+        "0.647",
+        "0.353"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Σ(k=0…2) C(7,k)×0.3^k×0.7^(7−k) ≈ 0.647.",
+        "zh": "Σ(k=0…2) C(7,k)×0.3^k×0.7^(7−k) ≈ 0.647。"
+      }
+    },
+    {
+      "id": "c07-t01-q06",
+      "question": {
+        "en": "X ~ B(7, 0.3). Find P(X≥1). Give 3 significant figures.",
+        "zh": "X ~ B(7, 0.3)。求 P(X≥1)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.918",
+        "0.999999",
+        "0.459",
+        "0.082"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1−0.7^7 ≈ 0.918.",
+        "zh": "1−0.7^7 ≈ 0.918。"
+      }
+    },
+    {
+      "id": "c07-t01-q07",
+      "question": {
+        "en": "X ~ B(8, 0.3). Find P(X=2). Give 3 significant figures.",
+        "zh": "X ~ B(8, 0.3)。求 P(X=2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.148",
+        "0.296",
+        "0.444",
+        "0.704"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "C(8,2)×0.3²×0.7^6 ≈ 0.296.",
+        "zh": "C(8,2)×0.3²×0.7^6 ≈ 0.296。"
+      }
+    },
+    {
+      "id": "c07-t01-q08",
+      "question": {
+        "en": "X ~ B(8, 0.3). Find P(X≤2). Give 3 significant figures.",
+        "zh": "X ~ B(8, 0.3)。求 P(X≤2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.448",
+        "0.828",
+        "0.552",
+        "0.276"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Σ(k=0…2) C(8,k)×0.3^k×0.7^(8−k) ≈ 0.552.",
+        "zh": "Σ(k=0…2) C(8,k)×0.3^k×0.7^(8−k) ≈ 0.552。"
+      }
+    },
+    {
+      "id": "c07-t01-q09",
+      "question": {
+        "en": "X ~ B(8, 0.3). Find P(X≥1). Give 3 significant figures.",
+        "zh": "X ~ B(8, 0.3)。求 P(X≥1)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.999999",
+        "0.942",
+        "0.058",
+        "0.471"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "1−0.7^8 ≈ 0.942.",
+        "zh": "1−0.7^8 ≈ 0.942。"
+      }
+    },
+    {
+      "id": "c07-t01-q10",
+      "question": {
+        "en": "X ~ B(9, 0.3). Find P(X=2). Give 3 significant figures.",
+        "zh": "X ~ B(9, 0.3)。求 P(X=2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.267",
+        "0.1335",
+        "0.4005",
+        "0.733"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "C(9,2)×0.3²×0.7^7 ≈ 0.267.",
+        "zh": "C(9,2)×0.3²×0.7^7 ≈ 0.267。"
+      }
+    },
+    {
+      "id": "c07-t01-q11",
+      "question": {
+        "en": "X ~ B(9, 0.3). Find P(X≤2). Give 3 significant figures.",
+        "zh": "X ~ B(9, 0.3)。求 P(X≤2)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.2315",
+        "0.6945",
+        "0.537",
+        "0.463"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Σ(k=0…2) C(9,k)×0.3^k×0.7^(9−k) ≈ 0.463.",
+        "zh": "Σ(k=0…2) C(9,k)×0.3^k×0.7^(9−k) ≈ 0.463。"
+      }
+    },
+    {
+      "id": "c07-t01-q12",
+      "question": {
+        "en": "X ~ B(9, 0.3). Find P(X≥1). Give 3 significant figures.",
+        "zh": "X ~ B(9, 0.3)。求 P(X≥1)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.96",
+        "0.999999",
+        "0.04",
+        "0.48"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1−0.7^9 ≈ 0.96.",
+        "zh": "1−0.7^9 ≈ 0.96。"
+      }
+    },
+    {
+      "id": "c07-t01-concept-1",
+      "question": {
+        "en": "Which condition is required for a binomial model?",
+        "zh": "二项模型要求哪个条件？"
+      },
+      "options": [
+        {
+          "en": "Fixed trial count and constant success probability",
+          "zh": "固定试验数和恒定成功概率"
+        },
+        {
+          "en": "Different probabilities every trial",
+          "zh": "每次概率不同"
+        },
+        {
+          "en": "Only one outcome",
+          "zh": "只有一种结果"
+        },
+        {
+          "en": "Stop at first success",
+          "zh": "首次成功即停止"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Binomial counts successes in a fixed number of independent Bernoulli trials.",
+        "zh": "二项变量计数固定次数独立伯努利试验的成功次数。"
+      }
+    },
+    {
+      "id": "c07-t01-concept-2",
+      "question": {
+        "en": "Which expression is P(X≥r)?",
+        "zh": "P(X≥r)的正确表达式是哪项？"
+      },
+      "options": [
+        {
+          "en": "1−P(X≤r)",
+          "zh": "1−P(X≤r)"
+        },
+        {
+          "en": "1−P(X≤r−1)",
+          "zh": "1−P(X≤r−1)"
+        },
+        {
+          "en": "P(X=r)",
+          "zh": "P(X=r)"
+        },
+        {
+          "en": "P(X≤r−1)",
+          "zh": "P(X≤r−1)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The complement of at least r is at most r−1.",
+        "zh": "至少r的补集是至多r−1。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c07-t01-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t01-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>X ~ B(13, 0.3). Find P(X=2). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(16, 0.3). Find P(X≤2). Give 3 significant figures.</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ B(13, 0.3)。求 P(X=2)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(16, 0.3)。求 P(X≤2)。 保留3位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>C(13,2)×0.3²×0.7^11 ≈ 0.139.</p><p><strong>Answer: 0.139</strong></p></div><div><b>(b)</b> <p>Σ(k=0…2) C(16,k)×0.3^k×0.7^(16−k) ≈ 0.0994.</p><p><strong>Answer: 0.0994</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>C(13,2)×0.3²×0.7^11 ≈ 0.139。</p><p><strong>答案：0.139</strong></p></div><div><b>(b)</b> <p>Σ(k=0…2) C(16,k)×0.3^k×0.7^(16−k) ≈ 0.0994。</p><p><strong>答案：0.0994</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c07-t01-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t01-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>X ~ B(14, 0.3). Find P(X≤2). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(17, 0.3). Find P(X≥1). Give 3 significant figures.</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ B(14, 0.3)。求 P(X≤2)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(17, 0.3)。求 P(X≥1)。 保留3位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>Σ(k=0…2) C(14,k)×0.3^k×0.7^(14−k) ≈ 0.161.</p><p><strong>Answer: 0.161</strong></p></div><div><b>(b)</b> <p>1−0.7^17 ≈ 0.998.</p><p><strong>Answer: 0.998</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>Σ(k=0…2) C(14,k)×0.3^k×0.7^(14−k) ≈ 0.161。</p><p><strong>答案：0.161</strong></p></div><div><b>(b)</b> <p>1−0.7^17 ≈ 0.998。</p><p><strong>答案：0.998</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c07-t01-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t01-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>X ~ B(15, 0.3). Find P(X≥1). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(18, 0.3). Find P(X=2). Give 3 significant figures.</p></div>",
+        "zh": "<div><b>(a)</b> <p>X ~ B(15, 0.3)。求 P(X≥1)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(18, 0.3)。求 P(X=2)。 保留3位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>1−0.7^15 ≈ 0.995.</p><p><strong>Answer: 0.995</strong></p></div><div><b>(b)</b> <p>C(18,2)×0.3²×0.7^16 ≈ 0.0458.</p><p><strong>Answer: 0.0458</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1−0.7^15 ≈ 0.995。</p><p><strong>答案：0.995</strong></p></div><div><b>(b)</b> <p>C(18,2)×0.3²×0.7^16 ≈ 0.0458。</p><p><strong>答案：0.0458</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

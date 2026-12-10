@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c01-t02"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "Representation of discrete data: stem-and-leaf diagrams · Explore method 1",
+        "zh": "离散数据的表示：茎叶图 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "Representation of discrete data: stem-and-leaf diagrams · Explore methods 2–3",
+        "zh": "离散数据的表示：茎叶图 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>Representation of discrete data: stem-and-leaf diagrams</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>A stem-and-leaf diagram splits each value into a stem and a leaf. Leaves in each row are ordered; the key fixes the place value. It retains the individual observations.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">2 | 7 = 27 (example key); count leaves, not stems.</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>Stem-and-leaf (key 2|4 = 24): 1 | 4, 7, 7; 2 | 4, 8; 3 | 1, 5; 4 | 6. How many values are there?</p><p>Count all 8 leaves = 8.</p><p><strong>Answer: 8</strong></p><h4>Example 2</h4><p>Stem-and-leaf (key 2|4 = 24): 1 | 5, 8, 8; 2 | 5, 9; 3 | 2, 6; 4 | 8. Find the range.</p><p>48 − 15 = 33.</p><p><strong>Answer: 33</strong></p><h4>Example 3</h4><p>Stem-and-leaf (key 2|4 = 24): 1 | 6, 9, 9; 2 | 6; 3 | 0, 3, 7; 5 | 0. Find the median.</p><p>(26 + 30)/2 = 28.</p><p><strong>Answer: 28</strong></p><h3>05 · Common errors and exam advice</h3><p>Include a key, repeat duplicate leaves, and keep an empty stem if needed. For a back-to-back diagram the left leaves run in reverse visual order.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>离散数据的表示：茎叶图</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>茎叶图将数值分为茎和叶，每行叶按序排列，键说明位值，并保留原始数据。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">示例键：2 | 7 = 27；数叶而不是茎。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>茎叶图（键 2|4 = 24）：1 | 4, 7, 7; 2 | 4, 8; 3 | 1, 5; 4 | 6。共有多少数据？</p><p>Count all 8 leaves = 8。</p><p><strong>答案：8</strong></p><h4>例题 2</h4><p>茎叶图（键 2|4 = 24）：1 | 5, 8, 8; 2 | 5, 9; 3 | 2, 6; 4 | 8。求极差。</p><p>48 − 15 = 33。</p><p><strong>答案：33</strong></p><h4>例题 3</h4><p>茎叶图（键 2|4 = 24）：1 | 6, 9, 9; 2 | 6; 3 | 0, 3, 7; 5 | 0。求中位数。</p><p>(26 + 30)/2 = 28。</p><p><strong>答案：28</strong></p><h3>05 · 常见错误与考试建议</h3><p>写键；重复数据不能省略；必要时保留空茎。背靠背茎叶图左侧叶的视觉顺序与右侧相反。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c01-t02-q01",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 0, 3, 3; 2 | 0, 4, 7; 3 | 1, 8. How many values are there?",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 0, 3, 3; 2 | 0, 4, 7; 3 | 1, 8。共有多少数据？"
+      },
+      "options": [
+        "8",
+        "16",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Count all 8 leaves = 8.",
+        "zh": "Count all 8 leaves = 8。"
+      }
+    },
+    {
+      "id": "c01-t02-q02",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 0, 3, 3; 2 | 0, 4, 7; 3 | 1, 8. Find the range.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 0, 3, 3; 2 | 0, 4, 7; 3 | 1, 8。求极差。"
+      },
+      "options": [
+        "28",
+        "56",
+        "27",
+        "29"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "38 − 10 = 28.",
+        "zh": "38 − 10 = 28。"
+      }
+    },
+    {
+      "id": "c01-t02-q03",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 0, 3, 3; 2 | 0, 4, 7; 3 | 1, 8. Find the median.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 0, 3, 3; 2 | 0, 4, 7; 3 | 1, 8。求中位数。"
+      },
+      "options": [
+        "23",
+        "22",
+        "21",
+        "44"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(20 + 24)/2 = 22.",
+        "zh": "(20 + 24)/2 = 22。"
+      }
+    },
+    {
+      "id": "c01-t02-q04",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 1, 4, 4; 2 | 1, 5, 8; 3 | 2; 4 | 0. How many values are there?",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 1, 4, 4; 2 | 1, 5, 8; 3 | 2; 4 | 0。共有多少数据？"
+      },
+      "options": [
+        "9",
+        "7",
+        "16",
+        "8"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Count all 8 leaves = 8.",
+        "zh": "Count all 8 leaves = 8。"
+      }
+    },
+    {
+      "id": "c01-t02-q05",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 1, 4, 4; 2 | 1, 5, 8; 3 | 2; 4 | 0. Find the range.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 1, 4, 4; 2 | 1, 5, 8; 3 | 2; 4 | 0。求极差。"
+      },
+      "options": [
+        "30",
+        "29",
+        "58",
+        "28"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "40 − 11 = 29.",
+        "zh": "40 − 11 = 29。"
+      }
+    },
+    {
+      "id": "c01-t02-q06",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 1, 4, 4; 2 | 1, 5, 8; 3 | 2; 4 | 0. Find the median.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 1, 4, 4; 2 | 1, 5, 8; 3 | 2; 4 | 0。求中位数。"
+      },
+      "options": [
+        "22",
+        "24",
+        "23",
+        "46"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "(21 + 25)/2 = 23.",
+        "zh": "(21 + 25)/2 = 23。"
+      }
+    },
+    {
+      "id": "c01-t02-q07",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 2, 5, 5; 2 | 2, 6, 9; 3 | 3; 4 | 2. How many values are there?",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 2, 5, 5; 2 | 2, 6, 9; 3 | 3; 4 | 2。共有多少数据？"
+      },
+      "options": [
+        "8",
+        "16",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Count all 8 leaves = 8.",
+        "zh": "Count all 8 leaves = 8。"
+      }
+    },
+    {
+      "id": "c01-t02-q08",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 2, 5, 5; 2 | 2, 6, 9; 3 | 3; 4 | 2. Find the range.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 2, 5, 5; 2 | 2, 6, 9; 3 | 3; 4 | 2。求极差。"
+      },
+      "options": [
+        "60",
+        "30",
+        "29",
+        "31"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "42 − 12 = 30.",
+        "zh": "42 − 12 = 30。"
+      }
+    },
+    {
+      "id": "c01-t02-q09",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 2, 5, 5; 2 | 2, 6, 9; 3 | 3; 4 | 2. Find the median.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 2, 5, 5; 2 | 2, 6, 9; 3 | 3; 4 | 2。求中位数。"
+      },
+      "options": [
+        "48",
+        "25",
+        "24",
+        "23"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "(22 + 26)/2 = 24.",
+        "zh": "(22 + 26)/2 = 24。"
+      }
+    },
+    {
+      "id": "c01-t02-q10",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 3, 6, 6; 2 | 3, 7; 3 | 0, 4; 4 | 4. How many values are there?",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 3, 6, 6; 2 | 3, 7; 3 | 0, 4; 4 | 4。共有多少数据？"
+      },
+      "options": [
+        "9",
+        "8",
+        "7",
+        "16"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Count all 8 leaves = 8.",
+        "zh": "Count all 8 leaves = 8。"
+      }
+    },
+    {
+      "id": "c01-t02-q11",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 3, 6, 6; 2 | 3, 7; 3 | 0, 4; 4 | 4. Find the range.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 3, 6, 6; 2 | 3, 7; 3 | 0, 4; 4 | 4。求极差。"
+      },
+      "options": [
+        "31",
+        "30",
+        "62",
+        "32"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "44 − 13 = 31.",
+        "zh": "44 − 13 = 31。"
+      }
+    },
+    {
+      "id": "c01-t02-q12",
+      "question": {
+        "en": "Stem-and-leaf (key 2|4 = 24): 1 | 3, 6, 6; 2 | 3, 7; 3 | 0, 4; 4 | 4. Find the median.",
+        "zh": "茎叶图（键 2|4 = 24）：1 | 3, 6, 6; 2 | 3, 7; 3 | 0, 4; 4 | 4。求中位数。"
+      },
+      "options": [
+        "25",
+        "26",
+        "24",
+        "50"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "(23 + 27)/2 = 25.",
+        "zh": "(23 + 27)/2 = 25。"
+      }
+    },
+    {
+      "id": "c01-t02-concept-1",
+      "question": {
+        "en": "Why is a key necessary?",
+        "zh": "为什么必须写茎叶图的键？"
+      },
+      "options": [
+        {
+          "en": "To specify place value",
+          "zh": "说明位值"
+        },
+        {
+          "en": "To calculate frequency density",
+          "zh": "计算频数密度"
+        },
+        {
+          "en": "To delete repeats",
+          "zh": "删除重复值"
+        },
+        {
+          "en": "To find probability",
+          "zh": "求概率"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The key tells us how to reconstruct an observation.",
+        "zh": "键说明如何还原原始观测值。"
+      }
+    },
+    {
+      "id": "c01-t02-concept-2",
+      "question": {
+        "en": "How should a repeated observation be represented?",
+        "zh": "重复观测值应如何表示？"
+      },
+      "options": [
+        {
+          "en": "Increase the stem",
+          "zh": "增大茎"
+        },
+        {
+          "en": "Omit it",
+          "zh": "省略"
+        },
+        {
+          "en": "Repeat its leaf",
+          "zh": "重复写叶"
+        },
+        {
+          "en": "Write it once only",
+          "zh": "只写一次"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Every observation contributes one leaf.",
+        "zh": "每个观测值对应一个叶。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c01-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t02-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Stem-and-leaf (key 2|4 = 24): 1 | 7; 2 | 0, 0, 7; 3 | 1, 4, 8; 5 | 2. How many values are there?</p></div><div><b>(b)</b> <p>Stem-and-leaf (key 2|4 = 24): 2 | 0, 3, 3; 3 | 0, 4, 7; 4 | 1; 5 | 8. Find the range.</p></div>",
+        "zh": "<div><b>(a)</b> <p>茎叶图（键 2|4 = 24）：1 | 7; 2 | 0, 0, 7; 3 | 1, 4, 8; 5 | 2。共有多少数据？</p></div><div><b>(b)</b> <p>茎叶图（键 2|4 = 24）：2 | 0, 3, 3; 3 | 0, 4, 7; 4 | 1; 5 | 8。求极差。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>Count all 8 leaves = 8.</p><p><strong>Answer: 8</strong></p></div><div><b>(b)</b> <p>58 − 20 = 38.</p><p><strong>Answer: 38</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>Count all 8 leaves = 8。</p><p><strong>答案：8</strong></p></div><div><b>(b)</b> <p>58 − 20 = 38。</p><p><strong>答案：38</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c01-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t02-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Stem-and-leaf (key 2|4 = 24): 1 | 8; 2 | 1, 1, 8; 3 | 2, 5, 9; 5 | 4. Find the range.</p></div><div><b>(b)</b> <p>Stem-and-leaf (key 2|4 = 24): 2 | 1, 4, 4; 3 | 1, 5, 8; 4 | 2; 6 | 0. Find the median.</p></div>",
+        "zh": "<div><b>(a)</b> <p>茎叶图（键 2|4 = 24）：1 | 8; 2 | 1, 1, 8; 3 | 2, 5, 9; 5 | 4。求极差。</p></div><div><b>(b)</b> <p>茎叶图（键 2|4 = 24）：2 | 1, 4, 4; 3 | 1, 5, 8; 4 | 2; 6 | 0。求中位数。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>54 − 18 = 36.</p><p><strong>Answer: 36</strong></p></div><div><b>(b)</b> <p>(31 + 35)/2 = 33.</p><p><strong>Answer: 33</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>54 − 18 = 36。</p><p><strong>答案：36</strong></p></div><div><b>(b)</b> <p>(31 + 35)/2 = 33。</p><p><strong>答案：33</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c01-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c01-t02-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Stem-and-leaf (key 2|4 = 24): 1 | 9; 2 | 2, 2, 9; 3 | 3, 6; 4 | 0; 5 | 6. Find the median.</p></div><div><b>(b)</b> <p>Stem-and-leaf (key 2|4 = 24): 2 | 2, 5, 5; 3 | 2, 6, 9; 4 | 3; 6 | 2. How many values are there?</p></div>",
+        "zh": "<div><b>(a)</b> <p>茎叶图（键 2|4 = 24）：1 | 9; 2 | 2, 2, 9; 3 | 3, 6; 4 | 0; 5 | 6。求中位数。</p></div><div><b>(b)</b> <p>茎叶图（键 2|4 = 24）：2 | 2, 5, 5; 3 | 2, 6, 9; 4 | 3; 6 | 2。共有多少数据？</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>(29 + 33)/2 = 31.</p><p><strong>Answer: 31</strong></p></div><div><b>(b)</b> <p>Count all 8 leaves = 8.</p><p><strong>Answer: 8</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(29 + 33)/2 = 31。</p><p><strong>答案：31</strong></p></div><div><b>(b)</b> <p>Count all 8 leaves = 8。</p><p><strong>答案：8</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};

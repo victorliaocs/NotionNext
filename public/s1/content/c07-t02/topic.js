@@ -1,0 +1,385 @@
+window.MITS_CONTENT = window.MITS_CONTENT || {};
+window.MITS_CONTENT["c07-t02"] = {
+  "videos": [
+    {
+      "title": {
+        "en": "Temporary video · Cumulative frequency graphs",
+        "zh": "占位视频 · 累积频数图"
+      },
+      "type": "mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "description": {
+        "en": "TEMPORARY: the shared video demonstrates Topic 1.4, not this topic. Replace videos[0].src before publication.",
+        "zh": "临时占位：该视频为1.4累积频数图，不是本知识点视频；正式发布前请替换 videos[0].src。"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "title": {
+        "en": "The geometric distribution · Explore method 1",
+        "zh": "几何分布 · 方法探究1"
+      },
+      "src": "lab01.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    },
+    {
+      "title": {
+        "en": "The geometric distribution · Explore methods 2–3",
+        "zh": "几何分布 · 方法探究2–3"
+      },
+      "src": "lab02.html",
+      "embed": true,
+      "description": {
+        "en": "Explore eight input scenarios; predict, visualise and reveal the calculation.",
+        "zh": "探索八种输入情境；预测、观察并显示计算过程。"
+      }
+    }
+  ],
+  "notes": {
+    "en": "<h2>The geometric distribution</h2><h3>01 · Learning objectives</h3><p>Explain the concept, apply the method to data, and interpret the result in context.</p><h3>02 · Core concepts</h3><p>A geometric variable counts the trial number of the first success in independent trials with constant success probability p. Its support begins at 1; no fixed final trial is imposed.</p><h3>03 · Key formula and method</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">\\(P(X=r)=(1-p)^{r-1}p,\\ P(X>r)=(1-p)^r,\\ E(X)=1/p\\).</div><h3>04 · Worked examples</h3><h4>Example 1</h4><p>Independent trials have success probability 0.32. X is the trial number of the first success. Find P(X=7). Give 3 significant figures.</p><p>(1−0.32)^6×0.32 ≈ 0.0316.</p><p><strong>Answer: 0.0316</strong></p><h4>Example 2</h4><p>Independent trials have success probability 0.35. X is the trial number of the first success. Find P(X&gt;8). Give 3 significant figures.</p><p>(1−0.35)^8 ≈ 0.0319.</p><p><strong>Answer: 0.0319</strong></p><h4>Example 3</h4><p>Independent trials have success probability 0.38. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p><p>1/0.38 ≈ 2.63.</p><p><strong>Answer: 2.63</strong></p><h3>05 · Common errors and exam advice</h3><p>A first success on trial r requires r−1 failures followed by success. Do not use a binomial coefficient.</p><h3>06 · Check your understanding</h3><p>Complete both labs and the mastery quiz. Reattempt every incorrect question; then attempt the exam-style practice without opening solutions.</p><h3>07 · Official exam resources</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge official past papers and specimen papers</a></p>",
+    "zh": "<h2>几何分布</h2><h3>01 · 学习目标</h3><p>解释核心概念，应用方法解决数据问题，并结合情境解释结果。</p><h3>02 · 核心知识</h3><p>几何随机变量记录独立且成功概率恒定的试验中首次成功的序号。取值从1开始，不固定总试验次数。</p><h3>03 · 核心公式与方法</h3><div style=\"padding:12px;border-left:4px solid #397bd5;background:#eaf3ff;color:#17375c\">P(X=r)=(1−p)ʳ⁻¹p；P(X>r)=(1−p)ʳ；期望 1/p。</div><h3>04 · 完整例题</h3><h4>例题 1</h4><p>独立试验每次成功概率 0.32，X 为首次成功的试验序号。求 P(X=7)。 保留3位有效数字。</p><p>(1−0.32)^6×0.32 ≈ 0.0316。</p><p><strong>答案：0.0316</strong></p><h4>例题 2</h4><p>独立试验每次成功概率 0.35，X 为首次成功的试验序号。求 P(X&gt;8)。 保留3位有效数字。</p><p>(1−0.35)^8 ≈ 0.0319。</p><p><strong>答案：0.0319</strong></p><h4>例题 3</h4><p>独立试验每次成功概率 0.38，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p><p>1/0.38 ≈ 2.63。</p><p><strong>答案：2.63</strong></p><h3>05 · 常见错误与考试建议</h3><p>第 r 次首次成功需前 r−1 次失败，第 r 次成功；无需二项式系数。</p><h3>06 · 自我检查</h3><p>完成两个互动实验及错题循环测评；重做每道错题，然后独立完成考试风格练习，最后查看解析。</p><h3>07 · 官方考试资源</h3><p><a href=\"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/\" target=\"_blank\" rel=\"noopener\">Cambridge 官方历年真题及样卷入口</a></p>"
+  },
+  "quiz": [
+    {
+      "id": "c07-t02-q01",
+      "question": {
+        "en": "Independent trials have success probability 0.2. X is the trial number of the first success. Find P(X=3). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.2，X 为首次成功的试验序号。求 P(X=3)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.872",
+        "0.128",
+        "0.192",
+        "0.064"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(1−0.2)^2×0.2 ≈ 0.128.",
+        "zh": "(1−0.2)^2×0.2 ≈ 0.128。"
+      }
+    },
+    {
+      "id": "c07-t02-q02",
+      "question": {
+        "en": "Independent trials have success probability 0.2. X is the trial number of the first success. Find P(X>3). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.2，X 为首次成功的试验序号。求 P(X>3)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.768",
+        "0.512",
+        "0.488",
+        "0.256"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(1−0.2)^3 ≈ 0.512.",
+        "zh": "(1−0.2)^3 ≈ 0.512。"
+      }
+    },
+    {
+      "id": "c07-t02-q03",
+      "question": {
+        "en": "Independent trials have success probability 0.2. X is the trial number of the first success. Find E(X). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.2，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。"
+      },
+      "options": [
+        "6",
+        "4",
+        "5",
+        "10"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "1/0.2 ≈ 5.",
+        "zh": "1/0.2 ≈ 5。"
+      }
+    },
+    {
+      "id": "c07-t02-q04",
+      "question": {
+        "en": "Independent trials have success probability 0.23. X is the trial number of the first success. Find P(X=4). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.23，X 为首次成功的试验序号。求 P(X=4)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.895",
+        "0.0525",
+        "0.105",
+        "0.1575"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "(1−0.23)^3×0.23 ≈ 0.105.",
+        "zh": "(1−0.23)^3×0.23 ≈ 0.105。"
+      }
+    },
+    {
+      "id": "c07-t02-q05",
+      "question": {
+        "en": "Independent trials have success probability 0.23. X is the trial number of the first success. Find P(X>4). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.23，X 为首次成功的试验序号。求 P(X>4)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.648",
+        "0.352",
+        "0.528",
+        "0.176"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(1−0.23)^4 ≈ 0.352.",
+        "zh": "(1−0.23)^4 ≈ 0.352。"
+      }
+    },
+    {
+      "id": "c07-t02-q06",
+      "question": {
+        "en": "Independent trials have success probability 0.23. X is the trial number of the first success. Find E(X). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.23，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。"
+      },
+      "options": [
+        "5.35",
+        "8.7",
+        "4.35",
+        "2.175"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "1/0.23 ≈ 4.35.",
+        "zh": "1/0.23 ≈ 4.35。"
+      }
+    },
+    {
+      "id": "c07-t02-q07",
+      "question": {
+        "en": "Independent trials have success probability 0.26. X is the trial number of the first success. Find P(X=5). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.26，X 为首次成功的试验序号。求 P(X=5)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.922",
+        "0.117",
+        "0.039",
+        "0.078"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "(1−0.26)^4×0.26 ≈ 0.078.",
+        "zh": "(1−0.26)^4×0.26 ≈ 0.078。"
+      }
+    },
+    {
+      "id": "c07-t02-q08",
+      "question": {
+        "en": "Independent trials have success probability 0.26. X is the trial number of the first success. Find P(X>5). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.26，X 为首次成功的试验序号。求 P(X>5)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.222",
+        "0.111",
+        "0.778",
+        "0.333"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "(1−0.26)^5 ≈ 0.222.",
+        "zh": "(1−0.26)^5 ≈ 0.222。"
+      }
+    },
+    {
+      "id": "c07-t02-q09",
+      "question": {
+        "en": "Independent trials have success probability 0.26. X is the trial number of the first success. Find E(X). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.26，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。"
+      },
+      "options": [
+        "3.85",
+        "7.7",
+        "4.85",
+        "1.925"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1/0.26 ≈ 3.85.",
+        "zh": "1/0.26 ≈ 3.85。"
+      }
+    },
+    {
+      "id": "c07-t02-q10",
+      "question": {
+        "en": "Independent trials have success probability 0.29. X is the trial number of the first success. Find P(X=6). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.29，X 为首次成功的试验序号。求 P(X=6)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.07845",
+        "0.0523",
+        "0.9477",
+        "0.02615"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "(1−0.29)^5×0.29 ≈ 0.0523.",
+        "zh": "(1−0.29)^5×0.29 ≈ 0.0523。"
+      }
+    },
+    {
+      "id": "c07-t02-q11",
+      "question": {
+        "en": "Independent trials have success probability 0.29. X is the trial number of the first success. Find P(X>6). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.29，X 为首次成功的试验序号。求 P(X>6)。 保留3位有效数字。"
+      },
+      "options": [
+        "0.128",
+        "0.064",
+        "0.872",
+        "0.192"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "(1−0.29)^6 ≈ 0.128.",
+        "zh": "(1−0.29)^6 ≈ 0.128。"
+      }
+    },
+    {
+      "id": "c07-t02-q12",
+      "question": {
+        "en": "Independent trials have success probability 0.29. X is the trial number of the first success. Find E(X). Give 3 significant figures.",
+        "zh": "独立试验每次成功概率 0.29，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。"
+      },
+      "options": [
+        "3.45",
+        "4.45",
+        "1.725",
+        "6.9"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "1/0.29 ≈ 3.45.",
+        "zh": "1/0.29 ≈ 3.45。"
+      }
+    },
+    {
+      "id": "c07-t02-concept-1",
+      "question": {
+        "en": "What is the smallest possible trial number for first success?",
+        "zh": "首次成功序号最小是多少？"
+      },
+      "options": [
+        {
+          "en": "0",
+          "zh": "0"
+        },
+        {
+          "en": "1",
+          "zh": "1"
+        },
+        {
+          "en": "2",
+          "zh": "2"
+        },
+        {
+          "en": "−1",
+          "zh": "−1"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Success may occur on the first trial.",
+        "zh": "首次试验即可成功。"
+      }
+    },
+    {
+      "id": "c07-t02-concept-2",
+      "question": {
+        "en": "What must happen before success on trial r?",
+        "zh": "第r次首次成功前必须发生什么？"
+      },
+      "options": [
+        {
+          "en": "r failures",
+          "zh": "r次失败"
+        },
+        {
+          "en": "r successes",
+          "zh": "r次成功"
+        },
+        {
+          "en": "r−1 failures",
+          "zh": "r−1次失败"
+        },
+        {
+          "en": "Exactly one earlier success",
+          "zh": "此前恰一次成功"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Every earlier trial must fail.",
+        "zh": "此前每次试验都必须失败。"
+      }
+    }
+  ],
+  "pastpapers": [
+    {
+      "title": {
+        "en": "Exam-style practice 1",
+        "zh": "考试风格练习 1"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c07-t02-P1 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t02-P1 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.41. X is the trial number of the first success. Find P(X=10). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.5. X is the trial number of the first success. Find P(X&gt;13). Give 3 significant figures.</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.41，X 为首次成功的试验序号。求 P(X=10)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.5，X 为首次成功的试验序号。求 P(X&gt;13)。 保留3位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>(1−0.41)^9×0.41 ≈ 0.00355.</p><p><strong>Answer: 0.00355</strong></p></div><div><b>(b)</b> <p>(1−0.5)^13 ≈ 0.000122.</p><p><strong>Answer: 0.000122</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(1−0.41)^9×0.41 ≈ 0.00355。</p><p><strong>答案：0.00355</strong></p></div><div><b>(b)</b> <p>(1−0.5)^13 ≈ 0.000122。</p><p><strong>答案：0.000122</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 2",
+        "zh": "考试风格练习 2"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c07-t02-P2 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t02-P2 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.44. X is the trial number of the first success. Find P(X&gt;11). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.53. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.44，X 为首次成功的试验序号。求 P(X&gt;11)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.53，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>(1−0.44)^11 ≈ 0.0017.</p><p><strong>Answer: 0.0017</strong></p></div><div><b>(b)</b> <p>1/0.53 ≈ 1.89.</p><p><strong>Answer: 1.89</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>(1−0.44)^11 ≈ 0.0017。</p><p><strong>答案：0.0017</strong></p></div><div><b>(b)</b> <p>1/0.53 ≈ 1.89。</p><p><strong>答案：1.89</strong></p></div>"
+      }
+    },
+    {
+      "title": {
+        "en": "Exam-style practice 3",
+        "zh": "考试风格练习 3"
+      },
+      "source": {
+        "en": "Original Math1234567 exam-style practice · c07-t02-P3 · not an official Cambridge question",
+        "zh": "Math1234567 原创考试风格练习 · c07-t02-P3 · 非 Cambridge 真题"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.47. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.56. X is the trial number of the first success. Find P(X=15). Give 3 significant figures.</p></div>",
+        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.47，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.56，X 为首次成功的试验序号。求 P(X=15)。 保留3位有效数字。</p></div>"
+      },
+      "solutionHtml": {
+        "en": "<div><b>(a)</b> <p>1/0.47 ≈ 2.13.</p><p><strong>Answer: 2.13</strong></p></div><div><b>(b)</b> <p>(1−0.56)^14×0.56 ≈ 5.71e-06.</p><p><strong>Answer: 5.71e-06</strong></p></div>",
+        "zh": "<div><b>(a)</b> <p>1/0.47 ≈ 2.13。</p><p><strong>答案：2.13</strong></p></div><div><b>(b)</b> <p>(1−0.56)^14×0.56 ≈ 5.71e-06。</p><p><strong>答案：5.71e-06</strong></p></div>"
+      }
+    }
+  ],
+  "references": []
+};
