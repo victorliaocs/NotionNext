@@ -7,7 +7,7 @@ window.MITS_CONTENT["c01-t03"] = {
         "zh": "直方图"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4",
       "description": {
         "en": "Histograms · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "直方图 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
