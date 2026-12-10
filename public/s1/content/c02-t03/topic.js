@@ -324,60 +324,133 @@ window.MITS_CONTENT["c02-t03"] = {
   ],
   "pastpapers": [
     {
+      "id": "c02-t03-QB-O1",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "The median",
+        "zh": "中位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t03-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c02-t03-P1 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Find the median of 27, 19, 15, 12, 10.</p></div><div><b>(b)</b> <p>Find the median of 34, 30, 22, 18, 15, 13.</p></div>",
-        "zh": "<div><b>(a)</b> <p>求 27, 19, 15, 12, 10 的中位数。</p></div><div><b>(b)</b> <p>求 34, 30, 22, 18, 15, 13 的中位数。</p></div>"
+        "en": "<p>Find the median of 10, 8, 6, 5, 3, 3, 2.</p>",
+        "zh": "<p>求数据 10, 8, 6, 5, 3, 3, 2 的中位数。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>15 = 15.</p><p><strong>Answer: 15</strong></p></div><div><b>(b)</b> <p>(18+22)/2 = 20.</p><p><strong>Answer: 20</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>15 = 15。</p><p><strong>答案：15</strong></p></div><div><b>(b)</b> <p>(18+22)/2 = 20。</p><p><strong>答案：20</strong></p></div>"
+        "en": "<p>Sort: 2, 3, 3, 5, 6, 8, 10. The fourth value is 5.</p>",
+        "zh": "<p>升序排列：2, 3, 3, 5, 6, 8, 10。第4个数为5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c02-t03"
       }
     },
     {
+      "id": "c02-t03-QB-O2",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "The median",
+        "zh": "中位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t03-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c02-t03-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Find the median of 32, 28, 20, 16, 13, 11.</p></div><div><b>(b)</b> <p>Values 10, 20, 30, 40 have frequencies 14, 7, 12, 2. Find the median.</p></div>",
-        "zh": "<div><b>(a)</b> <p>求 32, 28, 20, 16, 13, 11 的中位数。</p></div><div><b>(b)</b> <p>数值 10, 20, 30, 40 对应频数 14, 7, 12, 2，求中位数。</p></div>"
+        "en": "<p>Find the median of 13, 11, 9, 7, 6, 4, 4, 3.</p>",
+        "zh": "<p>求数据 13, 11, 9, 7, 6, 4, 4, 3 的中位数。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(16+20)/2 = 18.</p><p><strong>Answer: 18</strong></p></div><div><b>(b)</b> <p>Ordered middle position(s) of N=35 / 排序后中间位置 = 20.</p><p><strong>Answer: 20</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(16+20)/2 = 18。</p><p><strong>答案：18</strong></p></div><div><b>(b)</b> <p>Ordered middle position(s) of N=35 / 排序后中间位置 = 20。</p><p><strong>答案：20</strong></p></div>"
+        "en": "<p>Sort: 3, 4, 4, 6, 7, 9, 11, 13. Average the fourth and fifth values: (6+7)/2=6.5.</p>",
+        "zh": "<p>升序排列：3, 4, 4, 6, 7, 9, 11, 13。第4、5个数平均为6.5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c02-t03"
       }
     },
     {
+      "id": "c02-t03-QB-O3",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "The median",
+        "zh": "中位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c02-t03-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c02-t03-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Values 10, 20, 30, 40 have frequencies 12, 7, 12, 2. Find the median.</p></div><div><b>(b)</b> <p>Find the median of 32, 24, 20, 17, 15.</p></div>",
-        "zh": "<div><b>(a)</b> <p>数值 10, 20, 30, 40 对应频数 12, 7, 12, 2，求中位数。</p></div><div><b>(b)</b> <p>求 32, 24, 20, 17, 15 的中位数。</p></div>"
+        "en": "<p>Find the median of 12, 10, 8, 7, 5, 5, 4.</p>",
+        "zh": "<p>求数据 12, 10, 8, 7, 5, 5, 4 的中位数。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered middle position(s) of N=33 / 排序后中间位置 = 20.</p><p><strong>Answer: 20</strong></p></div><div><b>(b)</b> <p>20 = 20.</p><p><strong>Answer: 20</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>Ordered middle position(s) of N=33 / 排序后中间位置 = 20。</p><p><strong>答案：20</strong></p></div><div><b>(b)</b> <p>20 = 20。</p><p><strong>答案：20</strong></p></div>"
+        "en": "<p>Sort: 4, 5, 5, 7, 8, 10, 12. The fourth value is 7.</p>",
+        "zh": "<p>升序排列：4, 5, 5, 7, 8, 10, 12。第4个数为7。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c02-t03"
+      }
+    },
+    {
+      "id": "c02-t03-QB-O4",
+      "title": {
+        "en": "The median",
+        "zh": "中位数"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Find the median of 15, 13, 11, 9, 8, 6, 6, 5.</p>",
+        "zh": "<p>求数据 15, 13, 11, 9, 8, 6, 6, 5 的中位数。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>Sort: 5, 6, 6, 8, 9, 11, 13, 15. Average the fourth and fifth values: (8+9)/2=8.5.</p>",
+        "zh": "<p>升序排列：5, 6, 6, 8, 9, 11, 13, 15。第4、5个数平均为8.5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c02-t03"
+      }
+    },
+    {
+      "id": "c02-t03-QB-O5",
+      "title": {
+        "en": "The median",
+        "zh": "中位数"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Find the median of 14, 12, 10, 9, 7, 7, 6.</p>",
+        "zh": "<p>求数据 14, 12, 10, 9, 7, 7, 6 的中位数。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>Sort: 6, 7, 7, 9, 10, 12, 14. The fourth value is 9.</p>",
+        "zh": "<p>升序排列：6, 7, 7, 9, 10, 12, 14。第4个数为9。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c02-t03"
       }
     }
   ],

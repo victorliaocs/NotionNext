@@ -324,60 +324,133 @@ window.MITS_CONTENT["c04-t04"] = {
   ],
   "pastpapers": [
     {
+      "id": "c04-t04-QB-H957",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Conditional probability",
+        "zh": "条件概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t04-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c04-t04-P1 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q957 · p. 56 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第957题 · PDF第56页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>In a survey of 43 people, 21 like A, 25 like B and 13 like both. Find P(A|B).</p></div><div><b>(b)</b> <p>In a survey of 46 people, 24 like A, 28 like B and 16 like both. Find P(B|A). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>调查 43 人，喜欢A的 21 人、喜欢B的 25 人、两者都喜欢的 13 人。求 P(A|B)。</p></div><div><b>(b)</b> <p>调查 46 人，喜欢A的 24 人、喜欢B的 28 人、两者都喜欢的 16 人。求 P(B|A)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Two fair coins are tossed. Given that at least one head appears, find the probability of two heads.</p>",
+        "zh": "<p>抛两枚公平硬币。已知至少出现一个正面，求两个正面的概率。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>13/25 = 0.52.</p><p><strong>Answer: 0.52</strong></p></div><div><b>(b)</b> <p>16/24 ≈ 0.666667.</p><p><strong>Answer: 0.666667</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>13/25 = 0.52。</p><p><strong>答案：0.52</strong></p></div><div><b>(b)</b> <p>16/24 ≈ 0.666667。</p><p><strong>答案：0.666667</strong></p></div>"
+        "en": "<p>The conditional sample space is HH, HT, TH, with equally likely outcomes. Only HH qualifies, so the probability is 1/3.</p>",
+        "zh": "<p>条件样本空间为HH、HT、TH，三种等可能结果中仅HH满足条件，概率为1/3。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 957,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c04-t04"
       }
     },
     {
+      "id": "c04-t04-QB-O1",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Conditional probability",
+        "zh": "条件概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t04-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c04-t04-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>In a survey of 44 people, 22 like A, 26 like B and 14 like both. Find P(B|A). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>In a survey of 47 people, 25 like A, 29 like B and 17 like both. Find P(B|not A). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>调查 44 人，喜欢A的 22 人、喜欢B的 26 人、两者都喜欢的 14 人。求 P(B|A)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>调查 47 人，喜欢A的 25 人、喜欢B的 29 人、两者都喜欢的 17 人。求 P(B|非A)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>In a group of 20 students, 7 study physics, and 2 study both maths and physics. Given that a student studies physics, find the probability that they study maths.</p>",
+        "zh": "<p>20名学生中，7人学物理，2人同时学数学和物理。已知随机学生学物理，求其学数学的概率。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>14/22 ≈ 0.636364.</p><p><strong>Answer: 0.636364</strong></p></div><div><b>(b)</b> <p>12/22 ≈ 0.545455.</p><p><strong>Answer: 0.545455</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>14/22 ≈ 0.636364。</p><p><strong>答案：0.636364</strong></p></div><div><b>(b)</b> <p>12/22 ≈ 0.545455。</p><p><strong>答案：0.545455</strong></p></div>"
+        "en": "<p>\\(P(M\\mid P)=\\frac{P(M\\cap P)}{P(P)}\\)=2/7=2/7.</p>",
+        "zh": "<p>条件样本空间为7人，其中2人学数学，概率=2/7。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c04-t04"
       }
     },
     {
+      "id": "c04-t04-QB-O2",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Conditional probability",
+        "zh": "条件概率"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t04-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c04-t04-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>In a survey of 45 people, 23 like A, 27 like B and 15 like both. Find P(B|not A). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>In a survey of 48 people, 26 like A, 30 like B and 18 like both. Find P(A|B).</p></div>",
-        "zh": "<div><b>(a)</b> <p>调查 45 人，喜欢A的 23 人、喜欢B的 27 人、两者都喜欢的 15 人。求 P(B|非A)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>调查 48 人，喜欢A的 26 人、喜欢B的 30 人、两者都喜欢的 18 人。求 P(A|B)。</p></div>"
+        "en": "<p>In a group of 20 students, 8 study physics, and 3 study both maths and physics. Given that a student studies physics, find the probability that they study maths.</p>",
+        "zh": "<p>20名学生中，8人学物理，3人同时学数学和物理。已知随机学生学物理，求其学数学的概率。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>12/22 ≈ 0.545455.</p><p><strong>Answer: 0.545455</strong></p></div><div><b>(b)</b> <p>18/30 = 0.6.</p><p><strong>Answer: 0.6</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>12/22 ≈ 0.545455。</p><p><strong>答案：0.545455</strong></p></div><div><b>(b)</b> <p>18/30 = 0.6。</p><p><strong>答案：0.6</strong></p></div>"
+        "en": "<p>\\(P(M\\mid P)=\\frac{P(M\\cap P)}{P(P)}\\)=3/8=3/8.</p>",
+        "zh": "<p>条件样本空间为8人，其中3人学数学，概率=3/8。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c04-t04"
+      }
+    },
+    {
+      "id": "c04-t04-QB-O3",
+      "title": {
+        "en": "Conditional probability",
+        "zh": "条件概率"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>In a group of 20 students, 9 study physics, and 4 study both maths and physics. Given that a student studies physics, find the probability that they study maths.</p>",
+        "zh": "<p>20名学生中，9人学物理，4人同时学数学和物理。已知随机学生学物理，求其学数学的概率。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>\\(P(M\\mid P)=\\frac{P(M\\cap P)}{P(P)}\\)=4/9=4/9.</p>",
+        "zh": "<p>条件样本空间为9人，其中4人学数学，概率=4/9。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c04-t04"
+      }
+    },
+    {
+      "id": "c04-t04-QB-O4",
+      "title": {
+        "en": "Conditional probability",
+        "zh": "条件概率"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>In a group of 20 students, 10 study physics, and 5 study both maths and physics. Given that a student studies physics, find the probability that they study maths.</p>",
+        "zh": "<p>20名学生中，10人学物理，5人同时学数学和物理。已知随机学生学物理，求其学数学的概率。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>\\(P(M\\mid P)=\\frac{P(M\\cap P)}{P(P)}\\)=5/10=1/2.</p>",
+        "zh": "<p>条件样本空间为10人，其中5人学数学，概率=1/2。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c04-t04"
       }
     }
   ],

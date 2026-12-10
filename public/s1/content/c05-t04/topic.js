@@ -324,60 +324,133 @@ window.MITS_CONTENT["c05-t04"] = {
   ],
   "pastpapers": [
     {
+      "id": "c05-t04-QB-H138",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Problem solving with permutations and combinations",
+        "zh": "排列组合问题求解"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t04-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c05-t04-P1 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q138 · p. 7 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第138题 · PDF第7页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose 2 from 11 boys and 2 from 5 girls. How many committees?</p></div><div><b>(b)</b> <p>Choose 3 from 14 boys and 5 girls, with at least one boy. How many groups?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 11 名男生中选2名、5 名女生中选2名，有多少委员会？</p></div><div><b>(b)</b> <p>从 14 名男生、5 名女生中选3名，至少一名男生，有多少组？</p></div>"
+        "en": "<p>Ten distinct books are arranged on a shelf. The two heaviest must occupy opposite ends. Show that the number of arrangements is 80640.</p>",
+        "zh": "<p>10本不同的书排成一行，两本最重的书必须位于两端。证明共有80640种排列。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(11,2)×C(5,2) = 550.</p><p><strong>Answer: 550</strong></p></div><div><b>(b)</b> <p>C(19,3)−C(5,3) = 959.</p><p><strong>Answer: 959</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(11,2)×C(5,2) = 550。</p><p><strong>答案：550</strong></p></div><div><b>(b)</b> <p>C(19,3)−C(5,3) = 959。</p><p><strong>答案：959</strong></p></div>"
+        "en": "<p>Choose the order of the end books in 2 ways and arrange the remaining 8 in 8! ways: 2×8!=80640.</p>",
+        "zh": "<p>两端书有2种排列，其余8本有8!种，共 2×8!=80640。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 138,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c05-t04"
       }
     },
     {
+      "id": "c05-t04-QB-O1",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Problem solving with permutations and combinations",
+        "zh": "排列组合问题求解"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t04-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c05-t04-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose 3 from 12 boys and 5 girls, with at least one boy. How many groups?</p></div><div><b>(b)</b> <p>A group of 3 is selected uniformly from 15 boys and 5 girls. Find P(exactly 2 boys). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 12 名男生、5 名女生中选3名，至少一名男生，有多少组？</p></div><div><b>(b)</b> <p>从 15 名男生、5 名女生中等可能选3人，求恰有2名男生的概率。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>6 distinct students stand in a line. Two specified students must stand together. Count the arrangements.</p>",
+        "zh": "<p>6名不同学生排成一行，指定两人必须相邻，求排列数。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(17,3)−C(5,3) = 670.</p><p><strong>Answer: 670</strong></p></div><div><b>(b)</b> <p>C(15,2)×C(5,1)/C(20,3) ≈ 0.460526.</p><p><strong>Answer: 0.460526</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(17,3)−C(5,3) = 670。</p><p><strong>答案：670</strong></p></div><div><b>(b)</b> <p>C(15,2)×C(5,1)/C(20,3) ≈ 0.460526。</p><p><strong>答案：0.460526</strong></p></div>"
+        "en": "<p>Treat the pair as one block: 5! arrangements. Internal order has 2 choices, giving 240.</p>",
+        "zh": "<p>将两人捆绑为一个整体，5!种；内部2种，总计240。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t04"
       }
     },
     {
+      "id": "c05-t04-QB-O2",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Problem solving with permutations and combinations",
+        "zh": "排列组合问题求解"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t04-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c05-t04-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A group of 3 is selected uniformly from 13 boys and 5 girls. Find P(exactly 2 boys). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>Choose 2 from 16 boys and 2 from 5 girls. How many committees?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 13 名男生、5 名女生中等可能选3人，求恰有2名男生的概率。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>从 16 名男生中选2名、5 名女生中选2名，有多少委员会？</p></div>"
+        "en": "<p>7 distinct students stand in a line. Two specified students must stand together. Count the arrangements.</p>",
+        "zh": "<p>7名不同学生排成一行，指定两人必须相邻，求排列数。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(13,2)×C(5,1)/C(18,3) ≈ 0.477941.</p><p><strong>Answer: 0.477941</strong></p></div><div><b>(b)</b> <p>C(16,2)×C(5,2) = 1200.</p><p><strong>Answer: 1200</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(13,2)×C(5,1)/C(18,3) ≈ 0.477941。</p><p><strong>答案：0.477941</strong></p></div><div><b>(b)</b> <p>C(16,2)×C(5,2) = 1200。</p><p><strong>答案：1200</strong></p></div>"
+        "en": "<p>Treat the pair as one block: 6! arrangements. Internal order has 2 choices, giving 1440.</p>",
+        "zh": "<p>将两人捆绑为一个整体，6!种；内部2种，总计1440。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t04"
+      }
+    },
+    {
+      "id": "c05-t04-QB-O3",
+      "title": {
+        "en": "Problem solving with permutations and combinations",
+        "zh": "排列组合问题求解"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>8 distinct students stand in a line. Two specified students must stand together. Count the arrangements.</p>",
+        "zh": "<p>8名不同学生排成一行，指定两人必须相邻，求排列数。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>Treat the pair as one block: 7! arrangements. Internal order has 2 choices, giving 10080.</p>",
+        "zh": "<p>将两人捆绑为一个整体，7!种；内部2种，总计10080。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t04"
+      }
+    },
+    {
+      "id": "c05-t04-QB-O4",
+      "title": {
+        "en": "Problem solving with permutations and combinations",
+        "zh": "排列组合问题求解"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>9 distinct students stand in a line. Two specified students must stand together. Count the arrangements.</p>",
+        "zh": "<p>9名不同学生排成一行，指定两人必须相邻，求排列数。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>Treat the pair as one block: 8! arrangements. Internal order has 2 choices, giving 80640.</p>",
+        "zh": "<p>将两人捆绑为一个整体，8!种；内部2种，总计80640。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t04"
       }
     }
   ],

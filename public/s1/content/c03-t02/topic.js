@@ -324,60 +324,133 @@ window.MITS_CONTENT["c03-t02"] = {
   ],
   "pastpapers": [
     {
+      "id": "c03-t02-QB-H1932",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "The interquartile range and percentiles",
+        "zh": "四分位距与百分位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t02-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c03-t02-P1 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q1932 · p. 115 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第1932题 · PDF第115页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered data: 9, 11, 13, 15, 17, 28, 32, 36. Using medians of the lower and upper halves, find Q1.</p></div><div><b>(b)</b> <p>Ordered data: 12, 14, 16, 18, 20, 34, 38, 42. Using medians of the lower and upper halves, find Q3.</p></div>",
-        "zh": "<div><b>(a)</b> <p>排序数据：9, 11, 13, 15, 17, 28, 32, 36。采用上下半组中位数法求 Q1。</p></div><div><b>(b)</b> <p>排序数据：12, 14, 16, 18, 20, 34, 38, 42。采用上下半组中位数法求 Q3。</p></div>"
+        "en": "<p>Give an integer dataset whose interquartile range equals its range. Use the median-of-halves convention excluding the median.</p>",
+        "zh": "<p>给出一个整数数据集，使其四分位距等于极差（奇数数据两半不含中位数）。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(11+13)/2 = 12.</p><p><strong>Answer: 12</strong></p></div><div><b>(b)</b> <p>(34+38)/2 = 36.</p><p><strong>Answer: 36</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(11+13)/2 = 12。</p><p><strong>答案：12</strong></p></div><div><b>(b)</b> <p>(34+38)/2 = 36。</p><p><strong>答案：36</strong></p></div>"
+        "en": "<p>For 0,0,1,2,2, Q₁=0 and Q₃=2. IQR=2, range=2−0=2. Thus IQR need not be strictly smaller than range.</p>",
+        "zh": "<p>取0,0,1,2,2，下四分位数0，上四分位数2；IQR=2，极差也为2，因此不一定严格小于极差。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 1932,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c03-t02"
       }
     },
     {
+      "id": "c03-t02-QB-O1",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "The interquartile range and percentiles",
+        "zh": "四分位距与百分位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t02-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c03-t02-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered data: 10, 12, 14, 16, 18, 30, 34, 38. Using medians of the lower and upper halves, find Q3.</p></div><div><b>(b)</b> <p>Ordered data: 13, 15, 17, 19, 21, 36, 40, 44. Using medians of the lower and upper halves, find the IQR.</p></div>",
-        "zh": "<div><b>(a)</b> <p>排序数据：10, 12, 14, 16, 18, 30, 34, 38。采用上下半组中位数法求 Q3。</p></div><div><b>(b)</b> <p>排序数据：13, 15, 17, 19, 21, 36, 40, 44。采用上下半组中位数法求 四分位距。</p></div>"
+        "en": "<p>For 1, 3, 4, 5, 7, 8, 11, find Q₁, Q₂, Q₃ and IQR. Exclude the median from each half.</p>",
+        "zh": "<p>对数据 1, 3, 4, 5, 7, 8, 11，求Q₁、Q₂、Q₃和四分位距（两半不含中位数）。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(30+34)/2 = 32.</p><p><strong>Answer: 32</strong></p></div><div><b>(b)</b> <p>38 − 16 = 22.</p><p><strong>Answer: 22</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(30+34)/2 = 32。</p><p><strong>答案：32</strong></p></div><div><b>(b)</b> <p>38 − 16 = 22。</p><p><strong>答案：22</strong></p></div>"
+        "en": "<p>Lower half 1, 3, 4, upper half 7, 8, 11. Q₁=3, median=5, Q₃=8; IQR=8−3=5.</p>",
+        "zh": "<p>下半部分1, 3, 4，上半部分7, 8, 11。Q₁=3，中位数=5，Q₃=8；IQR=5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c03-t02"
       }
     },
     {
+      "id": "c03-t02-QB-O2",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "The interquartile range and percentiles",
+        "zh": "四分位距与百分位数"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c03-t02-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c03-t02-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Ordered data: 11, 13, 15, 17, 19, 32, 36, 40. Using medians of the lower and upper halves, find the IQR.</p></div><div><b>(b)</b> <p>Ordered data: 14, 16, 18, 20, 22, 38, 42, 46. Using medians of the lower and upper halves, find Q1.</p></div>",
-        "zh": "<div><b>(a)</b> <p>排序数据：11, 13, 15, 17, 19, 32, 36, 40。采用上下半组中位数法求 四分位距。</p></div><div><b>(b)</b> <p>排序数据：14, 16, 18, 20, 22, 38, 42, 46。采用上下半组中位数法求 Q1。</p></div>"
+        "en": "<p>For 2, 4, 5, 6, 8, 9, 12, find Q₁, Q₂, Q₃ and IQR. Exclude the median from each half.</p>",
+        "zh": "<p>对数据 2, 4, 5, 6, 8, 9, 12，求Q₁、Q₂、Q₃和四分位距（两半不含中位数）。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>34 − 14 = 20.</p><p><strong>Answer: 20</strong></p></div><div><b>(b)</b> <p>(16+18)/2 = 17.</p><p><strong>Answer: 17</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>34 − 14 = 20。</p><p><strong>答案：20</strong></p></div><div><b>(b)</b> <p>(16+18)/2 = 17。</p><p><strong>答案：17</strong></p></div>"
+        "en": "<p>Lower half 2, 4, 5, upper half 8, 9, 12. Q₁=4, median=6, Q₃=9; IQR=9−4=5.</p>",
+        "zh": "<p>下半部分2, 4, 5，上半部分8, 9, 12。Q₁=4，中位数=6，Q₃=9；IQR=5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c03-t02"
+      }
+    },
+    {
+      "id": "c03-t02-QB-O3",
+      "title": {
+        "en": "The interquartile range and percentiles",
+        "zh": "四分位距与百分位数"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<p>For 3, 5, 6, 7, 9, 10, 13, find Q₁, Q₂, Q₃ and IQR. Exclude the median from each half.</p>",
+        "zh": "<p>对数据 3, 5, 6, 7, 9, 10, 13，求Q₁、Q₂、Q₃和四分位距（两半不含中位数）。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>Lower half 3, 5, 6, upper half 9, 10, 13. Q₁=5, median=7, Q₃=10; IQR=10−5=5.</p>",
+        "zh": "<p>下半部分3, 5, 6，上半部分9, 10, 13。Q₁=5，中位数=7，Q₃=10；IQR=5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c03-t02"
+      }
+    },
+    {
+      "id": "c03-t02-QB-O4",
+      "title": {
+        "en": "The interquartile range and percentiles",
+        "zh": "四分位距与百分位数"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<p>For 4, 6, 7, 8, 10, 11, 14, find Q₁, Q₂, Q₃ and IQR. Exclude the median from each half.</p>",
+        "zh": "<p>对数据 4, 6, 7, 8, 10, 11, 14，求Q₁、Q₂、Q₃和四分位距（两半不含中位数）。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>Lower half 4, 6, 7, upper half 10, 11, 14. Q₁=6, median=8, Q₃=11; IQR=11−6=5.</p>",
+        "zh": "<p>下半部分4, 6, 7，上半部分10, 11, 14。Q₁=6，中位数=8，Q₃=11；IQR=5。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c03-t02"
       }
     }
   ],

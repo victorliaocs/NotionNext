@@ -324,60 +324,133 @@ window.MITS_CONTENT["c07-t01"] = {
   ],
   "pastpapers": [
     {
+      "id": "c07-t01-QB-H203",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "The binomial distribution",
+        "zh": "二项分布"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t01-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c07-t01-P1 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q203 · p. 11 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第203题 · PDF第11页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(13, 0.3). Find P(X=2). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(16, 0.3). Find P(X≤2). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(13, 0.3)。求 P(X=2)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(16, 0.3)。求 P(X≤2)。 保留3位有效数字。</p></div>"
+        "en": "<p>Four fair coins are tossed. Without using the binomial formula, show that the probability of two tails is 3/8.</p>",
+        "zh": "<p>抛四枚公平硬币，不使用二项分布公式，证明恰有两个反面的概率为3/8。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(13,2)×0.3²×0.7^11 ≈ 0.139.</p><p><strong>Answer: 0.139</strong></p></div><div><b>(b)</b> <p>Σ(k=0…2) C(16,k)×0.3^k×0.7^(16−k) ≈ 0.0994.</p><p><strong>Answer: 0.0994</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(13,2)×0.3²×0.7^11 ≈ 0.139。</p><p><strong>答案：0.139</strong></p></div><div><b>(b)</b> <p>Σ(k=0…2) C(16,k)×0.3^k×0.7^(16−k) ≈ 0.0994。</p><p><strong>答案：0.0994</strong></p></div>"
+        "en": "<p>There are 16 equiprobable outcomes. The six with two tails are TTHH,THTH,THHT,HTTH,HTHT,HHTT. Thus 6/16=3/8.</p>",
+        "zh": "<p>16种等可能结果中，恰有两个反面的有 TTHH,THTH,THHT,HTTH,HTHT,HHTT 六种，因此6/16=3/8。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 203,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c07-t01"
       }
     },
     {
+      "id": "c07-t01-QB-H1373",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "The binomial distribution",
+        "zh": "二项分布"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t01-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c07-t01-P2 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q1373 · p. 81 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第1373题 · PDF第81页 · 题意改写"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(14, 0.3). Find P(X≤2). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(17, 0.3). Find P(X≥1). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(14, 0.3)。求 P(X≤2)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(17, 0.3)。求 P(X≥1)。 保留3位有效数字。</p></div>"
+        "en": "<p>Show that X~B(5,1/3) has two modes.</p>",
+        "zh": "<p>证明 X~B(5,1/3) 有两个众数。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Σ(k=0…2) C(14,k)×0.3^k×0.7^(14−k) ≈ 0.161.</p><p><strong>Answer: 0.161</strong></p></div><div><b>(b)</b> <p>1−0.7^17 ≈ 0.998.</p><p><strong>Answer: 0.998</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>Σ(k=0…2) C(14,k)×0.3^k×0.7^(14−k) ≈ 0.161。</p><p><strong>答案：0.161</strong></p></div><div><b>(b)</b> <p>1−0.7^17 ≈ 0.998。</p><p><strong>答案：0.998</strong></p></div>"
+        "en": "<p>The probabilities for x=0,…,5, with denominator 243, have numerators 32,80,80,40,10,1. Their equal maxima occur at x=1 and x=2.</p>",
+        "zh": "<p>x=0至5的概率统一为分母243，分子依次32,80,80,40,10,1。最大概率在1和2处取得。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 1373,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c07-t01"
       }
     },
     {
+      "id": "c07-t01-QB-H343",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "The binomial distribution",
+        "zh": "二项分布"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t01-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c07-t01-P3 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q343 · p. 17 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第343题 · PDF第17页 · 题意改写"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>X ~ B(15, 0.3). Find P(X≥1). Give 3 significant figures.</p></div><div><b>(b)</b> <p>X ~ B(18, 0.3). Find P(X=2). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>X ~ B(15, 0.3)。求 P(X≥1)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>X ~ B(18, 0.3)。求 P(X=2)。 保留3位有效数字。</p></div>"
+        "en": "<p>Let X~B(2n,1/2). Prove that P(X=n+k)=P(X=n−k) for integer k with |k|≤n.</p>",
+        "zh": "<p>设X~B(2n,1/2)，证明整数k满足|k|≤n时P(X=n+k)=P(X=n−k)。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−0.7^15 ≈ 0.995.</p><p><strong>Answer: 0.995</strong></p></div><div><b>(b)</b> <p>C(18,2)×0.3²×0.7^16 ≈ 0.0458.</p><p><strong>Answer: 0.0458</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−0.7^15 ≈ 0.995。</p><p><strong>答案：0.995</strong></p></div><div><b>(b)</b> <p>C(18,2)×0.3²×0.7^16 ≈ 0.0458。</p><p><strong>答案：0.0458</strong></p></div>"
+        "en": "<p>Both probabilities are a binomial coefficient multiplied by (1/2)^(2n). By symmetry \\(\\binom{2n}{n+k}=\\binom{2n}{n-k}\\), so they are equal.</p>",
+        "zh": "<p>两个概率都等于组合数乘(1/2)^(2n)。利用组合数对称性 \\(\\binom{2n}{n+k}=\\binom{2n}{n-k}\\)，两者相等。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 343,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c07-t01"
+      }
+    },
+    {
+      "id": "c07-t01-QB-O1",
+      "title": {
+        "en": "The binomial distribution",
+        "zh": "二项分布"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<p>Let X~B(6,1/3). Find P(X=2), E(X) and Var(X).</p>",
+        "zh": "<p>设 X~B(6,1/3)，求 P(X=2)、期望与方差。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>\\(P(X=r)=\\binom nr p^r(1-p)^{n-r}\\); P(X=2)=80/243≈0.329218; E(X)=2, Var(X)=4/3.</p>",
+        "zh": "<p>代入二项概率公式得 P(X=2)=80/243≈0.329218；期望=2，方差=4/3。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t01"
+      }
+    },
+    {
+      "id": "c07-t01-QB-O2",
+      "title": {
+        "en": "The binomial distribution",
+        "zh": "二项分布"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 4,
+      "questionHtml": {
+        "en": "<p>Let X~B(7,1/3). Find P(X=2), E(X) and Var(X).</p>",
+        "zh": "<p>设 X~B(7,1/3)，求 P(X=2)、期望与方差。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>\\(P(X=r)=\\binom nr p^r(1-p)^{n-r}\\); P(X=2)=224/729≈0.30727; E(X)=7/3, Var(X)=14/9.</p>",
+        "zh": "<p>代入二项概率公式得 P(X=2)=224/729≈0.30727；期望=7/3，方差=14/9。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t01"
       }
     }
   ],

@@ -468,60 +468,133 @@ window.MITS_CONTENT["c01-t01"] = {
   ],
   "pastpapers": [
     {
+      "id": "c01-t01-QB-O1",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Types of data",
+        "zh": "数据类型"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t01-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c01-t01-P1 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classify the variable: number of calls.</p></div><div><b>(b)</b> <p>Classify the variable: journey time.</p></div>",
-        "zh": "<div><b>(a)</b> <p>判断变量类型：来电数。</p></div><div><b>(b)</b> <p>判断变量类型：旅行时间。</p></div>"
+        "en": "<p>Classify number of siblings as discrete numerical, continuous numerical, or categorical. Explain.</p>",
+        "zh": "<p>判断兄弟姐妹人数是离散数值、连续数值还是分类数据，并解释。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>It is a count with separated possible values.</p><p><strong>Answer: Discrete</strong></p></div><div><b>(b)</b> <p>It is measured on a continuum, even if rounded.</p><p><strong>Answer: Continuous</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>它是计数，取值彼此分离。</p><p><strong>答案：离散型</strong></p></div><div><b>(b)</b> <p>它是连续测量量，即使记录时四舍五入。</p><p><strong>答案：连续型</strong></p></div>"
+        "en": "<p>discrete: It is a count with integer values.</p>",
+        "zh": "<p>离散：计数只能取整数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t01"
       }
     },
     {
+      "id": "c01-t01-QB-O2",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Types of data",
+        "zh": "数据类型"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t01-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c01-t01-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classify the variable: height of a plant.</p></div><div><b>(b)</b> <p>Classify the variable: nationality category.</p></div>",
-        "zh": "<div><b>(a)</b> <p>判断变量类型：植物高度。</p></div><div><b>(b)</b> <p>判断变量类型：国籍类别。</p></div>"
+        "en": "<p>Classify length of a leaf as discrete numerical, continuous numerical, or categorical. Explain.</p>",
+        "zh": "<p>判断叶片长度是离散数值、连续数值还是分类数据，并解释。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>It is measured on a continuum, even if rounded.</p><p><strong>Answer: Continuous</strong></p></div><div><b>(b)</b> <p>It records a category rather than a numerical magnitude.</p><p><strong>Answer: Categorical</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>它是连续测量量，即使记录时四舍五入。</p><p><strong>答案：连续型</strong></p></div><div><b>(b)</b> <p>它记录类别而非数值大小。</p><p><strong>答案：类别型</strong></p></div>"
+        "en": "<p>continuous: It can take any value within a measurement interval.</p>",
+        "zh": "<p>连续：可在测量区间内连续取值。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t01"
       }
     },
     {
+      "id": "c01-t01-QB-O3",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Types of data",
+        "zh": "数据类型"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t01-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c01-t01-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Classify the variable: blood group.</p></div><div><b>(b)</b> <p>Classify the variable: number of siblings.</p></div>",
-        "zh": "<div><b>(a)</b> <p>判断变量类型：血型。</p></div><div><b>(b)</b> <p>判断变量类型：兄弟姐妹人数。</p></div>"
+        "en": "<p>Classify blood group as discrete numerical, continuous numerical, or categorical. Explain.</p>",
+        "zh": "<p>判断血型是离散数值、连续数值还是分类数据，并解释。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>It records a category rather than a numerical magnitude.</p><p><strong>Answer: Categorical</strong></p></div><div><b>(b)</b> <p>It is a count with separated possible values.</p><p><strong>Answer: Discrete</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>它记录类别而非数值大小。</p><p><strong>答案：类别型</strong></p></div><div><b>(b)</b> <p>它是计数，取值彼此分离。</p><p><strong>答案：离散型</strong></p></div>"
+        "en": "<p>categorical: It labels categories, not numerical magnitudes.</p>",
+        "zh": "<p>分类：它表示类别而非数值大小。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t01"
+      }
+    },
+    {
+      "id": "c01-t01-QB-O4",
+      "title": {
+        "en": "Types of data",
+        "zh": "数据类型"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Classify race finishing position as discrete numerical, continuous numerical, or categorical. Explain.</p>",
+        "zh": "<p>判断比赛名次是离散数值、连续数值还是分类数据，并解释。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>ordinal categorical: Ranks have order but differences need not measure equal performance.</p>",
+        "zh": "<p>有序分类：名次有顺序，但差值不代表等量的成绩差。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t01"
+      }
+    },
+    {
+      "id": "c01-t01-QB-O5",
+      "title": {
+        "en": "Types of data",
+        "zh": "数据类型"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Classify number of emails per day as discrete numerical, continuous numerical, or categorical. Explain.</p>",
+        "zh": "<p>判断每日邮件数是离散数值、连续数值还是分类数据，并解释。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>discrete: It is a nonnegative integer count.</p>",
+        "zh": "<p>离散：它是非负整数计数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t01"
       }
     }
   ],

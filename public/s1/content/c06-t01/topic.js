@@ -324,60 +324,133 @@ window.MITS_CONTENT["c06-t01"] = {
   ],
   "pastpapers": [
     {
+      "id": "c06-t01-QB-O1",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Discrete random variables",
+        "zh": "离散随机变量"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t01-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c06-t01-P1 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A fair coin is tossed 9 times. X counts heads. How many possible values can X take?</p></div><div><b>(b)</b> <p>A fair coin is tossed 12 times. X counts heads. Find P(X=0). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>公平硬币抛 9 次，X 为正面次数。X有多少种可能取值？</p></div><div><b>(b)</b> <p>公平硬币抛 12 次，X 为正面次数。求 P(X=0)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>3 coins are tossed; X is the number of heads. State its possible values and explain why X is discrete.</p>",
+        "zh": "<p>抛3枚硬币，X为正面数。写出可能取值并解释为何是离散变量。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>9+1 = 10.</p><p><strong>Answer: 10</strong></p></div><div><b>(b)</b> <p>(1/2)^12 ≈ 0.000244141.</p><p><strong>Answer: 0.000244141</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>9+1 = 10。</p><p><strong>答案：10</strong></p></div><div><b>(b)</b> <p>(1/2)^12 ≈ 0.000244141。</p><p><strong>答案：0.000244141</strong></p></div>"
+        "en": "<p>X∈{0,1,…,3}. It counts heads; only finitely many integer values are possible.</p>",
+        "zh": "<p>X∈{0,1,…,3}。它是计数变量，取有限个整数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c06-t01"
       }
     },
     {
+      "id": "c06-t01-QB-O2",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Discrete random variables",
+        "zh": "离散随机变量"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t01-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c06-t01-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A fair coin is tossed 10 times. X counts heads. Find P(X=0). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A fair coin is tossed 13 times. X counts heads. Find P(X≥1). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>公平硬币抛 10 次，X 为正面次数。求 P(X=0)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>公平硬币抛 13 次，X 为正面次数。求 P(X≥1)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>4 coins are tossed; X is the number of heads. State its possible values and explain why X is discrete.</p>",
+        "zh": "<p>抛4枚硬币，X为正面数。写出可能取值并解释为何是离散变量。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1/2)^10 ≈ 0.000976562.</p><p><strong>Answer: 0.000976562</strong></p></div><div><b>(b)</b> <p>1−(1/2)^13 ≈ 0.999878.</p><p><strong>Answer: 0.999878</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1/2)^10 ≈ 0.000976562。</p><p><strong>答案：0.000976562</strong></p></div><div><b>(b)</b> <p>1−(1/2)^13 ≈ 0.999878。</p><p><strong>答案：0.999878</strong></p></div>"
+        "en": "<p>X∈{0,1,…,4}. It counts heads; only finitely many integer values are possible.</p>",
+        "zh": "<p>X∈{0,1,…,4}。它是计数变量，取有限个整数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c06-t01"
       }
     },
     {
+      "id": "c06-t01-QB-O3",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Discrete random variables",
+        "zh": "离散随机变量"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c06-t01-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c06-t01-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A fair coin is tossed 11 times. X counts heads. Find P(X≥1). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A fair coin is tossed 14 times. X counts heads. How many possible values can X take?</p></div>",
-        "zh": "<div><b>(a)</b> <p>公平硬币抛 11 次，X 为正面次数。求 P(X≥1)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>公平硬币抛 14 次，X 为正面次数。X有多少种可能取值？</p></div>"
+        "en": "<p>5 coins are tossed; X is the number of heads. State its possible values and explain why X is discrete.</p>",
+        "zh": "<p>抛5枚硬币，X为正面数。写出可能取值并解释为何是离散变量。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−(1/2)^11 ≈ 0.999512.</p><p><strong>Answer: 0.999512</strong></p></div><div><b>(b)</b> <p>14+1 = 15.</p><p><strong>Answer: 15</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−(1/2)^11 ≈ 0.999512。</p><p><strong>答案：0.999512</strong></p></div><div><b>(b)</b> <p>14+1 = 15。</p><p><strong>答案：15</strong></p></div>"
+        "en": "<p>X∈{0,1,…,5}. It counts heads; only finitely many integer values are possible.</p>",
+        "zh": "<p>X∈{0,1,…,5}。它是计数变量，取有限个整数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c06-t01"
+      }
+    },
+    {
+      "id": "c06-t01-QB-O4",
+      "title": {
+        "en": "Discrete random variables",
+        "zh": "离散随机变量"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>6 coins are tossed; X is the number of heads. State its possible values and explain why X is discrete.</p>",
+        "zh": "<p>抛6枚硬币，X为正面数。写出可能取值并解释为何是离散变量。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>X∈{0,1,…,6}. It counts heads; only finitely many integer values are possible.</p>",
+        "zh": "<p>X∈{0,1,…,6}。它是计数变量，取有限个整数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c06-t01"
+      }
+    },
+    {
+      "id": "c06-t01-QB-O5",
+      "title": {
+        "en": "Discrete random variables",
+        "zh": "离散随机变量"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>7 coins are tossed; X is the number of heads. State its possible values and explain why X is discrete.</p>",
+        "zh": "<p>抛7枚硬币，X为正面数。写出可能取值并解释为何是离散变量。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>X∈{0,1,…,7}. It counts heads; only finitely many integer values are possible.</p>",
+        "zh": "<p>X∈{0,1,…,7}。它是计数变量，取有限个整数。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c06-t01"
       }
     }
   ],

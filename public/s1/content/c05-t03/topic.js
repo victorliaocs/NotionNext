@@ -324,60 +324,133 @@ window.MITS_CONTENT["c05-t03"] = {
   ],
   "pastpapers": [
     {
+      "id": "c05-t03-QB-H164",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Combinations",
+        "zh": "组合"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t03-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c05-t03-P1 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q164 · p. 8 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第164题 · PDF第8页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>How many unordered groups of 3 can be chosen from 13 people?</p></div><div><b>(b)</b> <p>How many distinct pairs can be formed from 16 people?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 13 人中选3人组成无序小组，有多少种？</p></div><div><b>(b)</b> <p>16 人可组成多少不同的二人组？</p></div>"
+        "en": "<p>Find the natural number n satisfying \\(\\binom n2=15\\).</p>",
+        "zh": "<p>求满足 \\(\\binom n2=15\\) 的自然数 n。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>13!/(3!×10!) = 286.</p><p><strong>Answer: 286</strong></p></div><div><b>(b)</b> <p>16×15/2 = 120.</p><p><strong>Answer: 120</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>13!/(3!×10!) = 286。</p><p><strong>答案：286</strong></p></div><div><b>(b)</b> <p>16×15/2 = 120。</p><p><strong>答案：120</strong></p></div>"
+        "en": "<p>n(n−1)/2=15, so n²−n−30=(n−6)(n+5)=0. Only n=6 is admissible.</p>",
+        "zh": "<p>n(n−1)/2=15，得 (n−6)(n+5)=0。自然数解 n=6。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 164,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c05-t03"
       }
     },
     {
+      "id": "c05-t03-QB-O1",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Combinations",
+        "zh": "组合"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t03-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c05-t03-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>How many distinct pairs can be formed from 14 people?</p></div><div><b>(b)</b> <p>Choose a group of 3 from 17 people including one specified person. How many groups?</p></div>",
-        "zh": "<div><b>(a)</b> <p>14 人可组成多少不同的二人组？</p></div><div><b>(b)</b> <p>从 17 人中选3人，必须包含指定一人，有多少种？</p></div>"
+        "en": "<p>Choose a committee of 3 from 6 people. How many possible committees?</p>",
+        "zh": "<p>从6人中选3人组成委员会，有多少种？</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>14×13/2 = 91.</p><p><strong>Answer: 91</strong></p></div><div><b>(b)</b> <p>C(16,2) = 120.</p><p><strong>Answer: 120</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>14×13/2 = 91。</p><p><strong>答案：91</strong></p></div><div><b>(b)</b> <p>C(16,2) = 120。</p><p><strong>答案：120</strong></p></div>"
+        "en": "<p>\\(\\binom{6}{3}=\\frac{6!}{3!3!}\\)=20. Order does not matter.</p>",
+        "zh": "<p>不考虑顺序，排列数除以3!，组合数=20。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t03"
       }
     },
     {
+      "id": "c05-t03-QB-O2",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Combinations",
+        "zh": "组合"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c05-t03-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c05-t03-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Choose a group of 3 from 15 people including one specified person. How many groups?</p></div><div><b>(b)</b> <p>How many unordered groups of 3 can be chosen from 18 people?</p></div>",
-        "zh": "<div><b>(a)</b> <p>从 15 人中选3人，必须包含指定一人，有多少种？</p></div><div><b>(b)</b> <p>从 18 人中选3人组成无序小组，有多少种？</p></div>"
+        "en": "<p>Choose a committee of 3 from 7 people. How many possible committees?</p>",
+        "zh": "<p>从7人中选3人组成委员会，有多少种？</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>C(14,2) = 91.</p><p><strong>Answer: 91</strong></p></div><div><b>(b)</b> <p>18!/(3!×15!) = 816.</p><p><strong>Answer: 816</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>C(14,2) = 91。</p><p><strong>答案：91</strong></p></div><div><b>(b)</b> <p>18!/(3!×15!) = 816。</p><p><strong>答案：816</strong></p></div>"
+        "en": "<p>\\(\\binom{7}{3}=\\frac{7!}{3!4!}\\)=35. Order does not matter.</p>",
+        "zh": "<p>不考虑顺序，排列数除以3!，组合数=35。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t03"
+      }
+    },
+    {
+      "id": "c05-t03-QB-O3",
+      "title": {
+        "en": "Combinations",
+        "zh": "组合"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Choose a committee of 3 from 8 people. How many possible committees?</p>",
+        "zh": "<p>从8人中选3人组成委员会，有多少种？</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>\\(\\binom{8}{3}=\\frac{8!}{3!5!}\\)=56. Order does not matter.</p>",
+        "zh": "<p>不考虑顺序，排列数除以3!，组合数=56。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t03"
+      }
+    },
+    {
+      "id": "c05-t03-QB-O4",
+      "title": {
+        "en": "Combinations",
+        "zh": "组合"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Choose a committee of 3 from 9 people. How many possible committees?</p>",
+        "zh": "<p>从9人中选3人组成委员会，有多少种？</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>\\(\\binom{9}{3}=\\frac{9!}{3!6!}\\)=84. Order does not matter.</p>",
+        "zh": "<p>不考虑顺序，排列数除以3!，组合数=84。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c05-t03"
       }
     }
   ],

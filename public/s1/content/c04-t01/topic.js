@@ -324,60 +324,133 @@ window.MITS_CONTENT["c04-t01"] = {
   ],
   "pastpapers": [
     {
+      "id": "c04-t01-QB-H26",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Experiments, events and outcomes",
+        "zh": "试验、事件与结果"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t01-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c04-t01-P1 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q26 · p. 2 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第26题 · PDF第2页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag has 10 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 13 red, 5 blue and 2 green balls. Find P(red or blue).</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 10 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 13 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。</p></div>"
+        "en": "<p>Two fair six-sided dice are rolled. Find the probability that their total is 8.</p>",
+        "zh": "<p>掷两枚公平六面骰子，求点数和为 8 的概率。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>10/17 ≈ 0.588235.</p><p><strong>Answer: 0.588235</strong></p></div><div><b>(b)</b> <p>(13+5)/20 = 0.9.</p><p><strong>Answer: 0.9</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>10/17 ≈ 0.588235。</p><p><strong>答案：0.588235</strong></p></div><div><b>(b)</b> <p>(13+5)/20 = 0.9。</p><p><strong>答案：0.9</strong></p></div>"
+        "en": "<p>There are 36 equally likely ordered outcomes. The favourable pairs are (2,6),(3,5),(4,4),(5,3),(6,2). Probability = 5/36.</p>",
+        "zh": "<p>共有36种等可能有序结果，满足条件的5种为 (2,6),(3,5),(4,4),(5,3),(6,2)，故概率为5/36。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 26,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c04-t01"
       }
     },
     {
+      "id": "c04-t01-QB-H38",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Experiments, events and outcomes",
+        "zh": "试验、事件与结果"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t01-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c04-t01-P2 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q38 · p. 3 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第38题 · PDF第3页 · 题意改写"
       },
       "marks": 4,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag has 11 red, 5 blue and 2 green balls. Find P(red or blue). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 14 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 11 个、蓝球 5 个、绿球 2 个，求 P(红或蓝)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 14 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Three fair coins are tossed. List the sample space and find the probability of exactly two heads.</p>",
+        "zh": "<p>抛三枚公平硬币。列出样本空间并求恰有两个正面的概率。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(11+5)/18 ≈ 0.888889.</p><p><strong>Answer: 0.888889</strong></p></div><div><b>(b)</b> <p>1−2/21 ≈ 0.904762.</p><p><strong>Answer: 0.904762</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(11+5)/18 ≈ 0.888889。</p><p><strong>答案：0.888889</strong></p></div><div><b>(b)</b> <p>1−2/21 ≈ 0.904762。</p><p><strong>答案：0.904762</strong></p></div>"
+        "en": "<p>The outcomes are HHH,HHT,HTH,THH,HTT,THT,TTH,TTT. Three of eight have exactly two heads, giving 3/8.</p>",
+        "zh": "<p>八种结果为 HHH,HHT,HTH,THH,HTT,THT,TTH,TTT。其中三种恰有两个正面，故概率3/8。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 38,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c04-t01"
       }
     },
     {
+      "id": "c04-t01-QB-H180",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Experiments, events and outcomes",
+        "zh": "试验、事件与结果"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c04-t01-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c04-t01-P3 · 非 Cambridge 真题"
+        "en": "Giles Hayter · Five Thousand Questions · Q180 · p. 9 · adapted wording",
+        "zh": "Giles Hayter · 5000题题库 · 第180题 · PDF第9页 · 题意改写"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>A bag has 12 red, 5 blue and 2 green balls. Find P(not green). Give up to 6 significant figures if needed.</p></div><div><b>(b)</b> <p>A bag has 15 red, 5 blue and 2 green balls. One is selected at random. Find P(red). Give up to 6 significant figures if needed.</p></div>",
-        "zh": "<div><b>(a)</b> <p>袋中红球 12 个、蓝球 5 个、绿球 2 个，求 P(非绿)。 必要时保留6位有效数字。</p></div><div><b>(b)</b> <p>袋中红球 15 个、蓝球 5 个、绿球 2 个，随机取一球。求 P(红)。 必要时保留6位有效数字。</p></div>"
+        "en": "<p>Two fair dice are rolled. Which is more probable: two sixes, or one five and one six?</p>",
+        "zh": "<p>掷两枚公平骰子，两个6与一个5一个6哪个事件概率更大？</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1−2/19 ≈ 0.894737.</p><p><strong>Answer: 0.894737</strong></p></div><div><b>(b)</b> <p>15/22 ≈ 0.681818.</p><p><strong>Answer: 0.681818</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1−2/19 ≈ 0.894737。</p><p><strong>答案：0.894737</strong></p></div><div><b>(b)</b> <p>15/22 ≈ 0.681818。</p><p><strong>答案：0.681818</strong></p></div>"
+        "en": "<p>Two sixes: 1/36. One five and one six: 2/36, because there are two ordered outcomes. The latter is more likely.</p>",
+        "zh": "<p>两个6为1/36；一个5一个6为2/36，因为有两种次序。因此后者概率更大。</p>"
+      },
+      "bankMeta": {
+        "sourceId": 180,
+        "origin": "source_adaptation",
+        "review": "curated_needs_review",
+        "topic": "c04-t01"
+      }
+    },
+    {
+      "id": "c04-t01-QB-O1",
+      "title": {
+        "en": "Experiments, events and outcomes",
+        "zh": "试验、事件与结果"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Two fair dice are rolled. List the ordered pairs giving a sum of 4 and find its probability.</p>",
+        "zh": "<p>掷两枚公平骰子，列出点数和为4的有序对并求概率。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>36 equally likely pairs. Favourable: [(1, 3), (2, 2), (3, 1)]. Probability=3/36=1/12.</p>",
+        "zh": "<p>36种等可能结果，符合条件的有[(1, 3), (2, 2), (3, 1)]，概率=1/12。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c04-t01"
+      }
+    },
+    {
+      "id": "c04-t01-QB-O2",
+      "title": {
+        "en": "Experiments, events and outcomes",
+        "zh": "试验、事件与结果"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Two fair dice are rolled. List the ordered pairs giving a sum of 5 and find its probability.</p>",
+        "zh": "<p>掷两枚公平骰子，列出点数和为5的有序对并求概率。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>36 equally likely pairs. Favourable: [(1, 4), (2, 3), (3, 2), (4, 1)]. Probability=4/36=1/9.</p>",
+        "zh": "<p>36种等可能结果，符合条件的有[(1, 4), (2, 3), (3, 2), (4, 1)]，概率=1/9。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c04-t01"
       }
     }
   ],

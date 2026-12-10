@@ -324,60 +324,133 @@ window.MITS_CONTENT["c07-t02"] = {
   ],
   "pastpapers": [
     {
+      "id": "c07-t02-QB-O1",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "The geometric distribution",
+        "zh": "几何分布"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t02-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c07-t02-P1 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.41. X is the trial number of the first success. Find P(X=10). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.5. X is the trial number of the first success. Find P(X&gt;13). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.41，X 为首次成功的试验序号。求 P(X=10)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.5，X 为首次成功的试验序号。求 P(X&gt;13)。 保留3位有效数字。</p></div>"
+        "en": "<p>Independent trials have success probability 1/4. X is the trial number of the first success. Find P(X=3) and P(X>3).</p>",
+        "zh": "<p>独立重复试验成功概率1/4，X表示首次成功的试验次数。求P(X=3)与P(X>3)。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1−0.41)^9×0.41 ≈ 0.00355.</p><p><strong>Answer: 0.00355</strong></p></div><div><b>(b)</b> <p>(1−0.5)^13 ≈ 0.000122.</p><p><strong>Answer: 0.000122</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1−0.41)^9×0.41 ≈ 0.00355。</p><p><strong>答案：0.00355</strong></p></div><div><b>(b)</b> <p>(1−0.5)^13 ≈ 0.000122。</p><p><strong>答案：0.000122</strong></p></div>"
+        "en": "<p>First two fail, third succeeds: (1−p)²p=9/64. First three fail: (1−p)³=27/64.</p>",
+        "zh": "<p>前两次失败第三次成功：9/64；前三次均失败：27/64。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t02"
       }
     },
     {
+      "id": "c07-t02-QB-O2",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "The geometric distribution",
+        "zh": "几何分布"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t02-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c07-t02-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.44. X is the trial number of the first success. Find P(X&gt;11). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.53. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.44，X 为首次成功的试验序号。求 P(X&gt;11)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.53，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p></div>"
+        "en": "<p>Independent trials have success probability 1/5. X is the trial number of the first success. Find P(X=3) and P(X>3).</p>",
+        "zh": "<p>独立重复试验成功概率1/5，X表示首次成功的试验次数。求P(X=3)与P(X>3)。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>(1−0.44)^11 ≈ 0.0017.</p><p><strong>Answer: 0.0017</strong></p></div><div><b>(b)</b> <p>1/0.53 ≈ 1.89.</p><p><strong>Answer: 1.89</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>(1−0.44)^11 ≈ 0.0017。</p><p><strong>答案：0.0017</strong></p></div><div><b>(b)</b> <p>1/0.53 ≈ 1.89。</p><p><strong>答案：1.89</strong></p></div>"
+        "en": "<p>First two fail, third succeeds: (1−p)²p=16/125. First three fail: (1−p)³=64/125.</p>",
+        "zh": "<p>前两次失败第三次成功：16/125；前三次均失败：64/125。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t02"
       }
     },
     {
+      "id": "c07-t02-QB-O3",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "The geometric distribution",
+        "zh": "几何分布"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c07-t02-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c07-t02-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Independent trials have success probability 0.47. X is the trial number of the first success. Find E(X). Give 3 significant figures.</p></div><div><b>(b)</b> <p>Independent trials have success probability 0.56. X is the trial number of the first success. Find P(X=15). Give 3 significant figures.</p></div>",
-        "zh": "<div><b>(a)</b> <p>独立试验每次成功概率 0.47，X 为首次成功的试验序号。求 E(X)。 保留3位有效数字。</p></div><div><b>(b)</b> <p>独立试验每次成功概率 0.56，X 为首次成功的试验序号。求 P(X=15)。 保留3位有效数字。</p></div>"
+        "en": "<p>Independent trials have success probability 1/6. X is the trial number of the first success. Find P(X=3) and P(X>3).</p>",
+        "zh": "<p>独立重复试验成功概率1/6，X表示首次成功的试验次数。求P(X=3)与P(X>3)。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>1/0.47 ≈ 2.13.</p><p><strong>Answer: 2.13</strong></p></div><div><b>(b)</b> <p>(1−0.56)^14×0.56 ≈ 5.71e-06.</p><p><strong>Answer: 5.71e-06</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>1/0.47 ≈ 2.13。</p><p><strong>答案：2.13</strong></p></div><div><b>(b)</b> <p>(1−0.56)^14×0.56 ≈ 5.71e-06。</p><p><strong>答案：5.71e-06</strong></p></div>"
+        "en": "<p>First two fail, third succeeds: (1−p)²p=25/216. First three fail: (1−p)³=125/216.</p>",
+        "zh": "<p>前两次失败第三次成功：25/216；前三次均失败：125/216。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t02"
+      }
+    },
+    {
+      "id": "c07-t02-QB-O4",
+      "title": {
+        "en": "The geometric distribution",
+        "zh": "几何分布"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Independent trials have success probability 1/7. X is the trial number of the first success. Find P(X=3) and P(X>3).</p>",
+        "zh": "<p>独立重复试验成功概率1/7，X表示首次成功的试验次数。求P(X=3)与P(X>3)。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>First two fail, third succeeds: (1−p)²p=36/343. First three fail: (1−p)³=216/343.</p>",
+        "zh": "<p>前两次失败第三次成功：36/343；前三次均失败：216/343。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t02"
+      }
+    },
+    {
+      "id": "c07-t02-QB-O5",
+      "title": {
+        "en": "The geometric distribution",
+        "zh": "几何分布"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>Independent trials have success probability 1/8. X is the trial number of the first success. Find P(X=3) and P(X>3).</p>",
+        "zh": "<p>独立重复试验成功概率1/8，X表示首次成功的试验次数。求P(X=3)与P(X>3)。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>First two fail, third succeeds: (1−p)²p=49/512. First three fail: (1−p)³=343/512.</p>",
+        "zh": "<p>前两次失败第三次成功：49/512；前三次均失败：343/512。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c07-t02"
       }
     }
   ],

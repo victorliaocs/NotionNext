@@ -468,60 +468,133 @@ window.MITS_CONTENT["c01-t05"] = {
   ],
   "pastpapers": [
     {
+      "id": "c01-t05-QB-O1",
       "title": {
-        "en": "Exam-style practice 1",
-        "zh": "考试风格练习 1"
+        "en": "Comparing different data representations",
+        "zh": "比较不同的数据表示方法"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t05-P1 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c01-t05-P1 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Which display is most appropriate to recover every original listed observation?</p></div><div><b>(b)</b> <p>Which display is most appropriate to read the median of a large grouped sample?</p></div>",
-        "zh": "<div><b>(a)</b> <p>哪种图最适合恢复所有原始列出的观测值？</p></div><div><b>(b)</b> <p>哪种图最适合读取大样本分组中位数？</p></div>"
+        "en": "<p>A survey records 40 exact heights and the number of pets owned by each respondent. Which display (histogram or stem-and-leaf) suits a large grouped height dataset? Which retains individual pet counts? Explain.</p>",
+        "zh": "<p>调查记录40人的身高和宠物数量。直方图与茎叶图中，哪种适合大量分组身高数据？哪种保留个体宠物数量？解释。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Stem-and-leaf is the appropriate display for this purpose.</p><p><strong>Answer: Stem-and-leaf</strong></p></div><div><b>(b)</b> <p>Cumulative frequency is the appropriate display for this purpose.</p><p><strong>Answer: Cumulative frequency</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>茎叶图最适合此目的。</p><p><strong>答案：茎叶图</strong></p></div><div><b>(b)</b> <p>累积频数图最适合此目的。</p><p><strong>答案：累积频数图</strong></p></div>"
+        "en": "<p>A histogram shows the grouped continuous distribution by area. A stem-and-leaf diagram retains individual numerical values; for many counts a frequency table may be more compact.</p>",
+        "zh": "<p>直方图以面积展示分组连续数据分布；茎叶图保留每一个数值。数据量很大时，频数表也可能更简洁。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t05"
       }
     },
     {
+      "id": "c01-t05-QB-O2",
       "title": {
-        "en": "Exam-style practice 2",
-        "zh": "考试风格练习 2"
+        "en": "Comparing different data representations",
+        "zh": "比较不同的数据表示方法"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t05-P2 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c01-t05-P2 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Which display is most appropriate to estimate quartiles from grouped times?</p></div><div><b>(b)</b> <p>Which display is most appropriate to use adjacent rectangles with unequal widths?</p></div>",
-        "zh": "<div><b>(a)</b> <p>哪种图最适合从分组时间估计四分位数？</p></div><div><b>(b)</b> <p>哪种图最适合用不等宽相邻矩形表示数据？</p></div>"
+        "en": "<p>A survey records 60 exact heights and the number of pets owned by each respondent. Which display (histogram or stem-and-leaf) suits a large grouped height dataset? Which retains individual pet counts? Explain.</p>",
+        "zh": "<p>调查记录60人的身高和宠物数量。直方图与茎叶图中，哪种适合大量分组身高数据？哪种保留个体宠物数量？解释。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Cumulative frequency is the appropriate display for this purpose.</p><p><strong>Answer: Cumulative frequency</strong></p></div><div><b>(b)</b> <p>Histogram is the appropriate display for this purpose.</p><p><strong>Answer: Histogram</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>累积频数图最适合此目的。</p><p><strong>答案：累积频数图</strong></p></div><div><b>(b)</b> <p>直方图最适合此目的。</p><p><strong>答案：直方图</strong></p></div>"
+        "en": "<p>A histogram shows the grouped continuous distribution by area. A stem-and-leaf diagram retains individual numerical values; for many counts a frequency table may be more compact.</p>",
+        "zh": "<p>直方图以面积展示分组连续数据分布；茎叶图保留每一个数值。数据量很大时，频数表也可能更简洁。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t05"
       }
     },
     {
+      "id": "c01-t05-QB-O3",
       "title": {
-        "en": "Exam-style practice 3",
-        "zh": "考试风格练习 3"
+        "en": "Comparing different data representations",
+        "zh": "比较不同的数据表示方法"
       },
       "source": {
-        "en": "Original Math1234567 exam-style practice · c01-t05-P3 · not an official Cambridge question",
-        "zh": "Math1234567 原创考试风格练习 · c01-t05-P3 · 非 Cambridge 真题"
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
       },
-      "marks": 4,
+      "marks": 3,
       "questionHtml": {
-        "en": "<div><b>(a)</b> <p>Which display is most appropriate to display a grouped continuous distribution by area?</p></div><div><b>(b)</b> <p>Which display is most appropriate to read individual test scores?</p></div>",
-        "zh": "<div><b>(a)</b> <p>哪种图最适合以面积显示分组连续数据？</p></div><div><b>(b)</b> <p>哪种图最适合读出每个考试分数？</p></div>"
+        "en": "<p>A survey records 80 exact heights and the number of pets owned by each respondent. Which display (histogram or stem-and-leaf) suits a large grouped height dataset? Which retains individual pet counts? Explain.</p>",
+        "zh": "<p>调查记录80人的身高和宠物数量。直方图与茎叶图中，哪种适合大量分组身高数据？哪种保留个体宠物数量？解释。</p>"
       },
       "solutionHtml": {
-        "en": "<div><b>(a)</b> <p>Histogram is the appropriate display for this purpose.</p><p><strong>Answer: Histogram</strong></p></div><div><b>(b)</b> <p>Stem-and-leaf is the appropriate display for this purpose.</p><p><strong>Answer: Stem-and-leaf</strong></p></div>",
-        "zh": "<div><b>(a)</b> <p>直方图最适合此目的。</p><p><strong>答案：直方图</strong></p></div><div><b>(b)</b> <p>茎叶图最适合此目的。</p><p><strong>答案：茎叶图</strong></p></div>"
+        "en": "<p>A histogram shows the grouped continuous distribution by area. A stem-and-leaf diagram retains individual numerical values; for many counts a frequency table may be more compact.</p>",
+        "zh": "<p>直方图以面积展示分组连续数据分布；茎叶图保留每一个数值。数据量很大时，频数表也可能更简洁。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t05"
+      }
+    },
+    {
+      "id": "c01-t05-QB-O4",
+      "title": {
+        "en": "Comparing different data representations",
+        "zh": "比较不同的数据表示方法"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>A survey records 100 exact heights and the number of pets owned by each respondent. Which display (histogram or stem-and-leaf) suits a large grouped height dataset? Which retains individual pet counts? Explain.</p>",
+        "zh": "<p>调查记录100人的身高和宠物数量。直方图与茎叶图中，哪种适合大量分组身高数据？哪种保留个体宠物数量？解释。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>A histogram shows the grouped continuous distribution by area. A stem-and-leaf diagram retains individual numerical values; for many counts a frequency table may be more compact.</p>",
+        "zh": "<p>直方图以面积展示分组连续数据分布；茎叶图保留每一个数值。数据量很大时，频数表也可能更简洁。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t05"
+      }
+    },
+    {
+      "id": "c01-t05-QB-O5",
+      "title": {
+        "en": "Comparing different data representations",
+        "zh": "比较不同的数据表示方法"
+      },
+      "source": {
+        "en": "Math1234567 · Original exam-style practice",
+        "zh": "Math1234567 · 原创考试风格练习"
+      },
+      "marks": 3,
+      "questionHtml": {
+        "en": "<p>A survey records 120 exact heights and the number of pets owned by each respondent. Which display (histogram or stem-and-leaf) suits a large grouped height dataset? Which retains individual pet counts? Explain.</p>",
+        "zh": "<p>调查记录120人的身高和宠物数量。直方图与茎叶图中，哪种适合大量分组身高数据？哪种保留个体宠物数量？解释。</p>"
+      },
+      "solutionHtml": {
+        "en": "<p>A histogram shows the grouped continuous distribution by area. A stem-and-leaf diagram retains individual numerical values; for many counts a frequency table may be more compact.</p>",
+        "zh": "<p>直方图以面积展示分组连续数据分布；茎叶图保留每一个数值。数据量很大时，频数表也可能更简洁。</p>"
+      },
+      "bankMeta": {
+        "sourceId": null,
+        "origin": "original",
+        "review": "computed_template",
+        "topic": "c01-t05"
       }
     }
   ],
