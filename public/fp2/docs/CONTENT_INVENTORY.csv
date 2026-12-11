@@ -1,0 +1,38 @@
+﻿ID,Number,English,中文,Kind,Textbook page,Videos,Labs,MCQ,Exam practice
+c19-intro,19·Intro,What are hyperbolic functions?,什么是双曲函数？,intro,430,1,1,10,3
+c19-t01,19.1,Exponential forms of hyperbolic functions,双曲函数的指数形式,topic,430,1,2,15,5
+c19-t02,19.2,Hyperbolic identities,双曲恒等式,topic,436,1,2,15,5
+c19-t03,19.3,Inverse hyperbolic functions,反双曲函数,topic,438,1,2,15,5
+c19-t04,19.4,Logarithmic form for inverse hyperbolic functions,反双曲函数的对数形式,topic,440,1,2,15,5
+c19-review,R19,End-of-chapter review exercise 19,第 19 章章末复习,review,444,1,1,20,6
+c20-intro,20·Intro,What else can we do with matrices?,矩阵还有哪些应用？,intro,446,1,1,10,3
+c20-t01,20.1,Eigenvalues and eigenvectors,特征值与特征向量,topic,446,1,2,15,5
+c20-t02,20.2,Matrix algebra,矩阵代数,topic,452,1,2,15,5
+c20-t03,20.3,Diagonalisation,对角化,topic,459,1,2,15,5
+c20-t04,20.4,Systems of equations,方程组,topic,463,1,2,15,5
+c20-review,R20,End-of-chapter review exercise 20,第 20 章章末复习,review,469,1,1,20,6
+c21-intro,21·Intro,What else can we do with differentiation?,微分还有哪些应用？,intro,471,1,1,10,3
+c21-t01,21.1,Implicit functions,隐函数,topic,471,1,2,15,5
+c21-t02,21.2,Parametric equations,参数方程,topic,476,1,2,15,5
+c21-t03,21.3,Hyperbolic and inverse functions,双曲函数与反函数的微分,topic,479,1,2,15,5
+c21-t04,21.4,Maclaurin series,麦克劳林级数,topic,486,1,2,15,5
+c21-review,R21,End-of-chapter review exercise 21,第 21 章章末复习,review,494,1,1,20,6
+c22-intro,22·Intro,What is integration?,什么是积分？,intro,496,1,1,10,3
+c22-t01,22.1,Integration techniques,积分技巧,topic,496,1,2,15,5
+c22-t02,22.2,Reduction formulae,递推积分公式,topic,501,1,2,15,5
+c22-t03,22.3,Arc length and surface areas,弧长与旋转曲面面积,topic,507,1,2,15,5
+c22-t04,22.4,Limits of areas,面积的极限,topic,513,1,2,15,5
+c22-review,R22,End-of-chapter review exercise 22,第 22 章章末复习,review,520,1,1,20,6
+c23-intro,23·Intro,What are complex numbers?,什么是复数？,intro,522,1,1,10,3
+c23-t01,23.1,de Moivre’s theorem,棣莫弗定理,topic,522,1,2,15,5
+c23-t02,23.2,Powers of sine and cosine,正弦与余弦的幂,topic,526,1,2,15,5
+c23-t03,23.3,The roots of unity,单位根,topic,529,1,2,15,5
+c23-t04,23.4,Complex summations,复数求和,topic,534,1,2,15,5
+c23-review,R23,End-of-chapter review exercise 23,第 23 章章末复习,review,540,1,1,20,6
+c24-intro,24·Intro,What are differential equations?,什么是微分方程？,intro,542,1,1,10,3
+c24-t01,24.1,First order differential equations,一阶微分方程,topic,542,1,2,15,5
+c24-t02,24.2,Second order differential equations: The homogeneous case,二阶齐次微分方程,topic,547,1,2,15,5
+c24-t03,24.3,Second order differential equations: The inhomogeneous case,二阶非齐次微分方程,topic,554,1,2,15,5
+c24-t04,24.4,Substitution methods for differential equations,微分方程的代换法,topic,562,1,2,15,5
+c24-review,R24,End-of-chapter review exercise 24,第 24 章章末复习,review,572,1,1,20,6
+cross-review-4,CR4,Cross-topic review exercise 4,跨章节综合复习 4,review,573,1,1,20,6

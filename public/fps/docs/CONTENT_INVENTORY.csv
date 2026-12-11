@@ -1,0 +1,35 @@
+﻿Topic ID,Number,Title,Kind,MCQ,Labs,Exam practice,Videos
+c08-intro,8·Intro,What are continuous random variables?,intro,8,1,3,1
+c08-t01,8.1,The probability density function,topic,14,2,5,1
+c08-t02,8.2,The cumulative distribution function,topic,14,2,5,1
+c08-t03,8.3,Calculating E(g(X)) for a continuous random variable,topic,14,2,5,1
+c08-t04,8.4,Finding the probability density function and cumulative distribution function of Y = g(X),topic,14,2,5,1
+c08-review,R8,End-of-chapter review exercise 8,review,12,1,5,1
+c09-intro,9·Intro,Hypothesis testing and making inferences,intro,8,1,3,1
+c09-t01,9.1,t-distribution,topic,14,2,5,1
+c09-t02,9.2,Hypothesis tests concerning the difference in means,topic,14,2,5,1
+c09-t03,9.3,Paired t-tests,topic,14,2,5,1
+c09-t04,9.4,Confidence intervals for the mean of a small sample,topic,14,2,5,1
+c09-t05,9.5,Confidence intervals for the difference in means,topic,14,2,5,1
+c09-review,R9,End-of-chapter review exercise 9,review,12,1,5,1
+c10-intro,10·Intro,Testing statistical models,intro,8,1,3,1
+c10-t01,10.1,Forming hypotheses,topic,14,2,5,1
+c10-t02,10.2,Goodness of fit for discrete distributions,topic,14,2,5,1
+c10-t03,10.3,Goodness of fit for continuous distributions,topic,14,2,5,1
+c10-t04,10.4,Testing association through contingency tables,topic,14,2,5,1
+c10-review,R10,End-of-chapter review exercise 10,review,12,1,5,1
+c11-intro,11·Intro,Hypothesis testing with few distributional assumptions,intro,8,1,3,1
+c11-t01,11.1,Non-parametric tests,topic,14,2,5,1
+c11-t02,11.2,Single-sample sign test,topic,14,2,5,1
+c11-t03,11.3,Single-sample Wilcoxon signed-rank test,topic,14,2,5,1
+c11-t04,11.4,Paired-sample sign test,topic,14,2,5,1
+c11-t05,11.5,Wilcoxon matched-pairs signed-rank test,topic,14,2,5,1
+c11-t06,11.6,Wilcoxon rank-sum test,topic,14,2,5,1
+c11-review,R11,End-of-chapter review exercise 11,review,12,1,5,1
+c12-intro,12·Intro,Redefining probability distributions,intro,8,1,3,1
+c12-t01,12.1,The probability generating function,topic,14,2,5,1
+c12-t02,12.2,Mean (E(X)) and variance (Var(X)) using the probability generating function,topic,14,2,5,1
+c12-t03,12.3,The sum of independent random variables,topic,14,2,5,1
+c12-t04,12.4,Three or more random variables,topic,14,2,5,1
+c12-review,R12,End-of-chapter review exercise 12,review,12,1,5,1
+cross-02,X2,Cross-topic review exercise 2,cross,23,1,10,1

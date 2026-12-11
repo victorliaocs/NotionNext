@@ -1,0 +1,35 @@
+﻿Topic ID,Topic,Title,Config file,Current video URL,Status
+c08-intro,8·Intro,What are continuous random variables?,content/c08-intro/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c08-t01,8.1,The probability density function,content/c08-t01/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c08-t02,8.2,The cumulative distribution function,content/c08-t02/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+c08-t03,8.3,Calculating E(g(X)) for a continuous random variable,content/c08-t03/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03
+c08-t04,8.4,Finding the probability density function and cumulative distribution function of Y = g(X),content/c08-t04/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,Temporary S1 c08-t02
+c08-review,R8,End-of-chapter review exercise 8,content/c08-review/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c09-intro,9·Intro,Hypothesis testing and making inferences,content/c09-intro/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c09-t01,9.1,t-distribution,content/c09-t01/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+c09-t02,9.2,Hypothesis tests concerning the difference in means,content/c09-t02/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03
+c09-t03,9.3,Paired t-tests,content/c09-t03/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,Temporary S1 c08-t02
+c09-t04,9.4,Confidence intervals for the mean of a small sample,content/c09-t04/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c09-t05,9.5,Confidence intervals for the difference in means,content/c09-t05/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c09-review,R9,End-of-chapter review exercise 9,content/c09-review/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+c10-intro,10·Intro,Testing statistical models,content/c10-intro/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03
+c10-t01,10.1,Forming hypotheses,content/c10-t01/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,Temporary S1 c08-t02
+c10-t02,10.2,Goodness of fit for discrete distributions,content/c10-t02/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c10-t03,10.3,Goodness of fit for continuous distributions,content/c10-t03/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c10-t04,10.4,Testing association through contingency tables,content/c10-t04/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+c10-review,R10,End-of-chapter review exercise 10,content/c10-review/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03
+c11-intro,11·Intro,Hypothesis testing with few distributional assumptions,content/c11-intro/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,Temporary S1 c08-t02
+c11-t01,11.1,Non-parametric tests,content/c11-t01/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c11-t02,11.2,Single-sample sign test,content/c11-t02/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c11-t03,11.3,Single-sample Wilcoxon signed-rank test,content/c11-t03/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+c11-t04,11.4,Paired-sample sign test,content/c11-t04/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03
+c11-t05,11.5,Wilcoxon matched-pairs signed-rank test,content/c11-t05/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,Temporary S1 c08-t02
+c11-t06,11.6,Wilcoxon rank-sum test,content/c11-t06/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c11-review,R11,End-of-chapter review exercise 11,content/c11-review/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c12-intro,12·Intro,Redefining probability distributions,content/c12-intro/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+c12-t01,12.1,The probability generating function,content/c12-t01/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03
+c12-t02,12.2,Mean (E(X)) and variance (Var(X)) using the probability generating function,content/c12-t02/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,Temporary S1 c08-t02
+c12-t03,12.3,The sum of independent random variables,content/c12-t03/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,Temporary S1 c01-review
+c12-t04,12.4,Three or more random variables,content/c12-t04/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,Temporary S1 c01-t01
+c12-review,R12,End-of-chapter review exercise 12,content/c12-review/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,Temporary S1 c01-t02
+cross-02,X2,Cross-topic review exercise 2,content/cross-02/topic.js,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,Temporary S1 c01-t03

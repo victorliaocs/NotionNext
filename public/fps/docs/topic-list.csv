@@ -1,0 +1,35 @@
+﻿ID,Number,English title,Chinese title,Textbook page,Type
+c08-intro,8·Intro,What are continuous random variables?,什么是连续随机变量？,157,intro
+c08-t01,8.1,The probability density function,概率密度函数,157,topic
+c08-t02,8.2,The cumulative distribution function,累积分布函数,163,topic
+c08-t03,8.3,Calculating E(g(X)) for a continuous random variable,计算连续随机变量的 E(g(X)),176,topic
+c08-t04,8.4,Finding the probability density function and cumulative distribution function of Y = g(X),求 Y = g(X) 的概率密度与累积分布函数,180,topic
+c08-review,R8,End-of-chapter review exercise 8,第 8 章章末复习,191,review
+c09-intro,9·Intro,Hypothesis testing and making inferences,假设检验与统计推断,193,intro
+c09-t01,9.1,t-distribution,t 分布,193,topic
+c09-t02,9.2,Hypothesis tests concerning the difference in means,关于均值差的假设检验,200,topic
+c09-t03,9.3,Paired t-tests,配对 t 检验,206,topic
+c09-t04,9.4,Confidence intervals for the mean of a small sample,小样本均值的置信区间,209,topic
+c09-t05,9.5,Confidence intervals for the difference in means,均值差的置信区间,212,topic
+c09-review,R9,End-of-chapter review exercise 9,第 9 章章末复习,220,review
+c10-intro,10·Intro,Testing statistical models,检验统计模型,222,intro
+c10-t01,10.1,Forming hypotheses,建立假设,222,topic
+c10-t02,10.2,Goodness of fit for discrete distributions,离散分布的拟合优度检验,228,topic
+c10-t03,10.3,Goodness of fit for continuous distributions,连续分布的拟合优度检验,232,topic
+c10-t04,10.4,Testing association through contingency tables,列联表的关联性检验,237,topic
+c10-review,R10,End-of-chapter review exercise 10,第 10 章章末复习,249,review
+c11-intro,11·Intro,Hypothesis testing with few distributional assumptions,较少分布假设下的假设检验,251,intro
+c11-t01,11.1,Non-parametric tests,非参数检验,251,topic
+c11-t02,11.2,Single-sample sign test,单样本符号检验,252,topic
+c11-t03,11.3,Single-sample Wilcoxon signed-rank test,单样本 Wilcoxon 符号秩检验,255,topic
+c11-t04,11.4,Paired-sample sign test,配对样本符号检验,261,topic
+c11-t05,11.5,Wilcoxon matched-pairs signed-rank test,Wilcoxon 配对符号秩检验,263,topic
+c11-t06,11.6,Wilcoxon rank-sum test,Wilcoxon 秩和检验,267,topic
+c11-review,R11,End-of-chapter review exercise 11,第 11 章章末复习,277,review
+c12-intro,12·Intro,Redefining probability distributions,重新表示概率分布,280,intro
+c12-t01,12.1,The probability generating function,概率生成函数,280,topic
+c12-t02,12.2,Mean (E(X)) and variance (Var(X)) using the probability generating function,利用概率生成函数求期望与方差,287,topic
+c12-t03,12.3,The sum of independent random variables,独立随机变量之和,292,topic
+c12-t04,12.4,Three or more random variables,三个或更多随机变量,298,topic
+c12-review,R12,End-of-chapter review exercise 12,第 12 章章末复习,304,review
+cross-02,X2,Cross-topic review exercise 2,跨章节复习 2,305,cross

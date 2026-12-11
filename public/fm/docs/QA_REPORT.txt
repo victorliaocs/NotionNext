@@ -1,0 +1,8 @@
+Math1234567 · Further Mechanics · MITS 1.1
+PASS: All 29 content entries have topic.js, bilingual notes, video slot, labs, quiz and original exam-style exercises.
+PASS: Node.js syntax checks for all JavaScript files and inline scripts (including all 45 labs).
+PASS: 440 MCQ IDs are unique, each with 4 distinct options and a valid answer index.
+PASS: All 45 local lab paths exist, each containing 8 non-empty precomputed visual scenarios.
+PASS: 140 exam-style practice items; 29 video slots use exact S1 URLs (4 distinct borrowed URLs).
+PASS: Independent localStorage namespace mits-fm-v1; no edits to original s1, fps or fp1 archives.
+LIMIT: Browser navigations to local HTTP and intercepted test origin were blocked by administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR). No browser end-to-end pass is claimed. External video playback and MathJax CDN not tested. Generated numerical variants have not been independently reviewed question by question. Labs are discrete scenario exploration, not continuous dynamics simulations.

@@ -1,0 +1,7 @@
+FP2 static QA
+PASS: 37 content routes and matching topic.js files; every page has bilingual notes.
+PASS: JavaScript syntax (engine, topic files, all embedded HTML scripts) via node --check.
+PASS: 61 lab files, 8 scenarios each, nonempty visual data.
+PASS: 560 unique MCQ IDs, four distinct options and valid zero-based correct indices.
+PASS: 180 original exam-style practice items; 37 temporary video slots sourced from S1.
+LIMITATION: Headless browser navigation returned ERR_BLOCKED_BY_ADMINISTRATOR; runtime end-to-end checks, external video and MathJax playback/loading not verified. No independent full mathematical audit; parameter-generated exercises should be reviewed before classroom use.

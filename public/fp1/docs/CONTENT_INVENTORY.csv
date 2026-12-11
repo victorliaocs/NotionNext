@@ -1,0 +1,36 @@
+﻿ID,Number,English,中文,Kind,Textbook page,Videos,Labs,MCQ,Exam practice
+c01-intro,1·Intro,What are polynomials?,什么是多项式？,intro,2,1,1,10,3
+c01-t01,1.1,Quadratics,二次方程,topic,2,1,2,15,5
+c01-t02,1.2,Cubics,三次方程,topic,5,1,2,15,5
+c01-t03,1.3,Quartics,四次方程,topic,8,1,2,15,5
+c01-t04,1.4,Substitutions,根的变换与代换,topic,10,1,2,15,5
+c01-review,R1,End-of-chapter review exercise 1,第 1 章章末复习,review,15,1,1,20,6
+c02-intro,2·Intro,What are rational functions?,什么是有理函数？,intro,17,1,1,10,3
+c02-t01,2.1,Vertical asymptotes,垂直渐近线,topic,17,1,2,15,5
+c02-t02,2.2,Oblique asymptotes,斜渐近线,topic,25,1,2,15,5
+c02-t03,2.3,Inequalities,有理不等式,topic,30,1,2,15,5
+c02-t04,2.4,Relationships between curves,曲线之间的关系,topic,35,1,2,15,5
+c02-review,R2,End-of-chapter review exercise 2,第 2 章章末复习,review,45,1,1,20,6
+c03-intro,3·Intro,What is the summation of series?,什么是级数求和？,intro,47,1,1,10,3
+c03-t01,3.1,"The summation formulae Σr, Σr², Σr³",自然数、平方及立方和公式,topic,47,1,2,15,5
+c03-t02,3.2,Converging series,收敛级数,topic,52,1,2,15,5
+c03-review,R3,End-of-chapter review exercise 3,第 3 章章末复习,review,58,1,1,20,6
+c04-intro,4·Intro,What are matrices?,什么是矩阵？,intro,60,1,1,10,3
+c04-t01,4.1,Matrix operations,矩阵运算,topic,60,1,2,15,5
+c04-t02,4.2,The inverse matrix,逆矩阵,topic,66,1,2,15,5
+c04-t03,4.3,Determinants,行列式,topic,73,1,2,15,5
+c04-t04,4.4,Matrix transformations,矩阵变换,topic,77,1,2,15,5
+c04-review,R4,End-of-chapter review exercise 4,第 4 章章末复习,review,93,1,1,20,6
+c05-intro,5·Intro,What are polar coordinates?,什么是极坐标？,intro,95,1,1,10,3
+c05-t01,5.1,The polar system,极坐标系统,topic,95,1,2,15,5
+c05-t02,5.2,Applications of polar coordinates,极坐标的应用,topic,104,1,2,15,5
+c05-review,R5,End-of-chapter review exercise 5,第 5 章章末复习,review,118,1,1,20,6
+c06-intro,6·Intro,Why do we need vectors?,为什么需要向量？,intro,120,1,1,10,3
+c06-t01,6.1,The vector product rule,向量积（叉积）,topic,120,1,2,15,5
+c06-t02,6.2,Vector equation of a line,直线的向量方程,topic,124,1,2,15,5
+c06-t03,6.3,Planes,平面,topic,129,1,2,15,5
+c06-review,R6,End-of-chapter review exercise 6,第 6 章章末复习,review,140,1,1,20,6
+c07-intro,7·Intro,What is proof?,什么是证明？,intro,142,1,1,10,3
+c07-t01,7.1,The inductive process,归纳证明过程,topic,142,1,2,15,5
+c07-t02,7.2,Proof by Induction for Divisibility,整除性的归纳证明,topic,148,1,2,15,5
+c07-review,R7,End-of-chapter review exercise 7,第 7 章章末复习,review,153,1,1,20,6

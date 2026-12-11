@@ -1,0 +1,38 @@
+﻿ID,Number,English,中文,Borrowed S1 topic,Temporary URL,JS path
+c19-intro,19·Intro,What are hyperbolic functions?,什么是双曲函数？,c01-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c19-intro/topic.js
+c19-t01,19.1,Exponential forms of hyperbolic functions,双曲函数的指数形式,c01-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,content/c19-t01/topic.js
+c19-t02,19.2,Hyperbolic identities,双曲恒等式,c01-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,content/c19-t02/topic.js
+c19-t03,19.3,Inverse hyperbolic functions,反双曲函数,c01-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,content/c19-t03/topic.js
+c19-t04,19.4,Logarithmic form for inverse hyperbolic functions,反双曲函数的对数形式,c01-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c19-t04/topic.js
+c19-review,R19,End-of-chapter review exercise 19,第 19 章章末复习,c01-t05,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c19-review/topic.js
+c20-intro,20·Intro,What else can we do with matrices?,矩阵还有哪些应用？,c02-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c20-intro/topic.js
+c20-t01,20.1,Eigenvalues and eigenvectors,特征值与特征向量,c02-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c20-t01/topic.js
+c20-t02,20.2,Matrix algebra,矩阵代数,c02-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c20-t02/topic.js
+c20-t03,20.3,Diagonalisation,对角化,c02-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c20-t03/topic.js
+c20-t04,20.4,Systems of equations,方程组,c03-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c20-t04/topic.js
+c20-review,R20,End-of-chapter review exercise 20,第 20 章章末复习,c03-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c20-review/topic.js
+c21-intro,21·Intro,What else can we do with differentiation?,微分还有哪些应用？,c03-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c21-intro/topic.js
+c21-t01,21.1,Implicit functions,隐函数,c03-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c21-t01/topic.js
+c21-t02,21.2,Parametric equations,参数方程,c04-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c21-t02/topic.js
+c21-t03,21.3,Hyperbolic and inverse functions,双曲函数与反函数的微分,c04-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c21-t03/topic.js
+c21-t04,21.4,Maclaurin series,麦克劳林级数,c04-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c21-t04/topic.js
+c21-review,R21,End-of-chapter review exercise 21,第 21 章章末复习,c04-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c21-review/topic.js
+c22-intro,22·Intro,What is integration?,什么是积分？,c04-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c22-intro/topic.js
+c22-t01,22.1,Integration techniques,积分技巧,c04-t05,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c22-t01/topic.js
+c22-t02,22.2,Reduction formulae,递推积分公式,c05-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c22-t02/topic.js
+c22-t03,22.3,Arc length and surface areas,弧长与旋转曲面面积,c05-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c22-t03/topic.js
+c22-t04,22.4,Limits of areas,面积的极限,c05-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c22-t04/topic.js
+c22-review,R22,End-of-chapter review exercise 22,第 22 章章末复习,c05-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c22-review/topic.js
+c23-intro,23·Intro,What are complex numbers?,什么是复数？,c05-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c23-intro/topic.js
+c23-t01,23.1,de Moivre’s theorem,棣莫弗定理,c06-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c23-t01/topic.js
+c23-t02,23.2,Powers of sine and cosine,正弦与余弦的幂,c06-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c23-t02/topic.js
+c23-t03,23.3,The roots of unity,单位根,c06-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c23-t03/topic.js
+c23-t04,23.4,Complex summations,复数求和,c06-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c23-t04/topic.js
+c23-review,R23,End-of-chapter review exercise 23,第 23 章章末复习,c07-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c23-review/topic.js
+c24-intro,24·Intro,What are differential equations?,什么是微分方程？,c07-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c24-intro/topic.js
+c24-t01,24.1,First order differential equations,一阶微分方程,c07-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c24-t01/topic.js
+c24-t02,24.2,Second order differential equations: The homogeneous case,二阶齐次微分方程,c08-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c24-t02/topic.js
+c24-t03,24.3,Second order differential equations: The inhomogeneous case,二阶非齐次微分方程,c08-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c24-t03/topic.js
+c24-t04,24.4,Substitution methods for differential equations,微分方程的代换法,c08-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,content/c24-t04/topic.js
+c24-review,R24,End-of-chapter review exercise 24,第 24 章章末复习,c08-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c24-review/topic.js
+cross-review-4,CR4,Cross-topic review exercise 4,跨章节综合复习 4,c08-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/cross-review-4/topic.js

@@ -1,0 +1,284 @@
+[
+  {
+    "en": "13  Projectiles",
+    "zh": "13  抛体运动",
+    "page": 308,
+    "items": [
+      {
+        "id": "c13-intro",
+        "num": "13·Intro",
+        "en": "What are projectiles?",
+        "zh": "什么是抛体？",
+        "page": 309,
+        "kind": "intro"
+      },
+      {
+        "id": "c13-t01",
+        "num": "13.1",
+        "en": "Motion in the vertical plane",
+        "zh": "竖直平面内的运动",
+        "page": 309,
+        "kind": "topic"
+      },
+      {
+        "id": "c13-t02",
+        "num": "13.2",
+        "en": "The Cartesian equation of the trajectory",
+        "zh": "轨迹的直角坐标方程",
+        "page": 314,
+        "kind": "topic"
+      },
+      {
+        "id": "c13-review",
+        "num": "R13",
+        "en": "End-of-chapter review exercise 13",
+        "zh": "第 13 章章末复习",
+        "page": 320,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "14  Equilibrium of a rigid body",
+    "zh": "14  刚体平衡",
+    "page": 321,
+    "items": [
+      {
+        "id": "c14-intro",
+        "num": "14·Intro",
+        "en": "What is equilibrium?",
+        "zh": "什么是平衡？",
+        "page": 322,
+        "kind": "intro"
+      },
+      {
+        "id": "c14-t01",
+        "num": "14.1",
+        "en": "The moment of a force",
+        "zh": "力矩",
+        "page": 322,
+        "kind": "topic"
+      },
+      {
+        "id": "c14-t02",
+        "num": "14.2",
+        "en": "Centres of mass of rods and laminas",
+        "zh": "细杆与薄片的质心",
+        "page": 326,
+        "kind": "topic"
+      },
+      {
+        "id": "c14-t03",
+        "num": "14.3",
+        "en": "Centres of mass of solids",
+        "zh": "立体的质心",
+        "page": 336,
+        "kind": "topic"
+      },
+      {
+        "id": "c14-t04",
+        "num": "14.4",
+        "en": "Objects in equilibrium",
+        "zh": "物体的平衡",
+        "page": 340,
+        "kind": "topic"
+      },
+      {
+        "id": "c14-review",
+        "num": "R14",
+        "en": "End-of-chapter review exercise 14",
+        "zh": "第 14 章章末复习",
+        "page": 350,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "15  Circular motion",
+    "zh": "15  圆周运动",
+    "page": 351,
+    "items": [
+      {
+        "id": "c15-intro",
+        "num": "15·Intro",
+        "en": "What is circular motion?",
+        "zh": "什么是圆周运动？",
+        "page": 352,
+        "kind": "intro"
+      },
+      {
+        "id": "c15-t01",
+        "num": "15.1",
+        "en": "Horizontal circles",
+        "zh": "水平圆周运动",
+        "page": 353,
+        "kind": "topic"
+      },
+      {
+        "id": "c15-t02",
+        "num": "15.2",
+        "en": "The 3-dimensional case",
+        "zh": "三维情形",
+        "page": 358,
+        "kind": "topic"
+      },
+      {
+        "id": "c15-t03",
+        "num": "15.3",
+        "en": "Vertical circles",
+        "zh": "竖直圆周运动",
+        "page": 364,
+        "kind": "topic"
+      },
+      {
+        "id": "c15-review",
+        "num": "R15",
+        "en": "End-of-chapter review exercise 15",
+        "zh": "第 15 章章末复习",
+        "page": 376,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "16  Hooke’s law",
+    "zh": "16  胡克定律",
+    "page": 377,
+    "items": [
+      {
+        "id": "c16-intro",
+        "num": "16·Intro",
+        "en": "What is Hooke’s law?",
+        "zh": "什么是胡克定律？",
+        "page": 378,
+        "kind": "intro"
+      },
+      {
+        "id": "c16-t01",
+        "num": "16.1",
+        "en": "Hooke’s law",
+        "zh": "胡克定律",
+        "page": 378,
+        "kind": "topic"
+      },
+      {
+        "id": "c16-t02",
+        "num": "16.2",
+        "en": "Elastic potential energy",
+        "zh": "弹性势能",
+        "page": 383,
+        "kind": "topic"
+      },
+      {
+        "id": "c16-t03",
+        "num": "16.3",
+        "en": "The work–energy principle",
+        "zh": "功—能原理",
+        "page": 387,
+        "kind": "topic"
+      },
+      {
+        "id": "c16-review",
+        "num": "R16",
+        "en": "End-of-chapter review exercise 16",
+        "zh": "第 16 章章末复习",
+        "page": 393,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "17  Linear motion under a variable force",
+    "zh": "17  变力作用下的直线运动",
+    "page": 394,
+    "items": [
+      {
+        "id": "c17-intro",
+        "num": "17·Intro",
+        "en": "When do variable forces affect linear motion?",
+        "zh": "变力如何影响直线运动？",
+        "page": 395,
+        "kind": "intro"
+      },
+      {
+        "id": "c17-t01",
+        "num": "17.1",
+        "en": "Acceleration with respect to time",
+        "zh": "加速度与时间的关系",
+        "page": 395,
+        "kind": "topic"
+      },
+      {
+        "id": "c17-t02",
+        "num": "17.2",
+        "en": "Acceleration with respect to displacement",
+        "zh": "加速度与位移的关系",
+        "page": 400,
+        "kind": "topic"
+      },
+      {
+        "id": "c17-review",
+        "num": "R17",
+        "en": "End-of-chapter review exercise 17",
+        "zh": "第 17 章章末复习",
+        "page": 406,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "18  Momentum",
+    "zh": "18  动量",
+    "page": 407,
+    "items": [
+      {
+        "id": "c18-intro",
+        "num": "18·Intro",
+        "en": "What is momentum?",
+        "zh": "什么是动量？",
+        "page": 408,
+        "kind": "intro"
+      },
+      {
+        "id": "c18-t01",
+        "num": "18.1",
+        "en": "Impulse and the conservation of momentum",
+        "zh": "冲量与动量守恒",
+        "page": 408,
+        "kind": "topic"
+      },
+      {
+        "id": "c18-t02",
+        "num": "18.2",
+        "en": "Oblique collisions and other examples",
+        "zh": "斜碰撞及其他例子",
+        "page": 416,
+        "kind": "topic"
+      },
+      {
+        "id": "c18-review",
+        "num": "R18",
+        "en": "End-of-chapter review exercise 18",
+        "zh": "第 18 章章末复习",
+        "page": 426,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 3",
+    "zh": "跨章节综合复习 3",
+    "page": 427,
+    "items": [
+      {
+        "id": "cross-review-3",
+        "num": "CR3",
+        "en": "Cross-topic review exercise 3",
+        "zh": "跨章节综合复习 3",
+        "page": 427,
+        "kind": "review"
+      }
+    ],
+    "single": true
+  }
+]

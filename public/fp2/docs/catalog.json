@@ -1,0 +1,348 @@
+[
+  {
+    "en": "19  Hyperbolic functions",
+    "zh": "19  双曲函数",
+    "page": 429,
+    "items": [
+      {
+        "id": "c19-intro",
+        "num": "19·Intro",
+        "en": "What are hyperbolic functions?",
+        "zh": "什么是双曲函数？",
+        "page": 430,
+        "kind": "intro"
+      },
+      {
+        "id": "c19-t01",
+        "num": "19.1",
+        "en": "Exponential forms of hyperbolic functions",
+        "zh": "双曲函数的指数形式",
+        "page": 430,
+        "kind": "topic"
+      },
+      {
+        "id": "c19-t02",
+        "num": "19.2",
+        "en": "Hyperbolic identities",
+        "zh": "双曲恒等式",
+        "page": 436,
+        "kind": "topic"
+      },
+      {
+        "id": "c19-t03",
+        "num": "19.3",
+        "en": "Inverse hyperbolic functions",
+        "zh": "反双曲函数",
+        "page": 438,
+        "kind": "topic"
+      },
+      {
+        "id": "c19-t04",
+        "num": "19.4",
+        "en": "Logarithmic form for inverse hyperbolic functions",
+        "zh": "反双曲函数的对数形式",
+        "page": 440,
+        "kind": "topic"
+      },
+      {
+        "id": "c19-review",
+        "num": "R19",
+        "en": "End-of-chapter review exercise 19",
+        "zh": "第 19 章章末复习",
+        "page": 444,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "20  Matrices 2",
+    "zh": "20  矩阵 2",
+    "page": 445,
+    "items": [
+      {
+        "id": "c20-intro",
+        "num": "20·Intro",
+        "en": "What else can we do with matrices?",
+        "zh": "矩阵还有哪些应用？",
+        "page": 446,
+        "kind": "intro"
+      },
+      {
+        "id": "c20-t01",
+        "num": "20.1",
+        "en": "Eigenvalues and eigenvectors",
+        "zh": "特征值与特征向量",
+        "page": 446,
+        "kind": "topic"
+      },
+      {
+        "id": "c20-t02",
+        "num": "20.2",
+        "en": "Matrix algebra",
+        "zh": "矩阵代数",
+        "page": 452,
+        "kind": "topic"
+      },
+      {
+        "id": "c20-t03",
+        "num": "20.3",
+        "en": "Diagonalisation",
+        "zh": "对角化",
+        "page": 459,
+        "kind": "topic"
+      },
+      {
+        "id": "c20-t04",
+        "num": "20.4",
+        "en": "Systems of equations",
+        "zh": "方程组",
+        "page": 463,
+        "kind": "topic"
+      },
+      {
+        "id": "c20-review",
+        "num": "R20",
+        "en": "End-of-chapter review exercise 20",
+        "zh": "第 20 章章末复习",
+        "page": 469,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "21  Differentiation",
+    "zh": "21  微分",
+    "page": 470,
+    "items": [
+      {
+        "id": "c21-intro",
+        "num": "21·Intro",
+        "en": "What else can we do with differentiation?",
+        "zh": "微分还有哪些应用？",
+        "page": 471,
+        "kind": "intro"
+      },
+      {
+        "id": "c21-t01",
+        "num": "21.1",
+        "en": "Implicit functions",
+        "zh": "隐函数",
+        "page": 471,
+        "kind": "topic"
+      },
+      {
+        "id": "c21-t02",
+        "num": "21.2",
+        "en": "Parametric equations",
+        "zh": "参数方程",
+        "page": 476,
+        "kind": "topic"
+      },
+      {
+        "id": "c21-t03",
+        "num": "21.3",
+        "en": "Hyperbolic and inverse functions",
+        "zh": "双曲函数与反函数的微分",
+        "page": 479,
+        "kind": "topic"
+      },
+      {
+        "id": "c21-t04",
+        "num": "21.4",
+        "en": "Maclaurin series",
+        "zh": "麦克劳林级数",
+        "page": 486,
+        "kind": "topic"
+      },
+      {
+        "id": "c21-review",
+        "num": "R21",
+        "en": "End-of-chapter review exercise 21",
+        "zh": "第 21 章章末复习",
+        "page": 494,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "22  Integration",
+    "zh": "22  积分",
+    "page": 495,
+    "items": [
+      {
+        "id": "c22-intro",
+        "num": "22·Intro",
+        "en": "What is integration?",
+        "zh": "什么是积分？",
+        "page": 496,
+        "kind": "intro"
+      },
+      {
+        "id": "c22-t01",
+        "num": "22.1",
+        "en": "Integration techniques",
+        "zh": "积分技巧",
+        "page": 496,
+        "kind": "topic"
+      },
+      {
+        "id": "c22-t02",
+        "num": "22.2",
+        "en": "Reduction formulae",
+        "zh": "递推积分公式",
+        "page": 501,
+        "kind": "topic"
+      },
+      {
+        "id": "c22-t03",
+        "num": "22.3",
+        "en": "Arc length and surface areas",
+        "zh": "弧长与旋转曲面面积",
+        "page": 507,
+        "kind": "topic"
+      },
+      {
+        "id": "c22-t04",
+        "num": "22.4",
+        "en": "Limits of areas",
+        "zh": "面积的极限",
+        "page": 513,
+        "kind": "topic"
+      },
+      {
+        "id": "c22-review",
+        "num": "R22",
+        "en": "End-of-chapter review exercise 22",
+        "zh": "第 22 章章末复习",
+        "page": 520,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "23  Complex numbers",
+    "zh": "23  复数",
+    "page": 521,
+    "items": [
+      {
+        "id": "c23-intro",
+        "num": "23·Intro",
+        "en": "What are complex numbers?",
+        "zh": "什么是复数？",
+        "page": 522,
+        "kind": "intro"
+      },
+      {
+        "id": "c23-t01",
+        "num": "23.1",
+        "en": "de Moivre’s theorem",
+        "zh": "棣莫弗定理",
+        "page": 522,
+        "kind": "topic"
+      },
+      {
+        "id": "c23-t02",
+        "num": "23.2",
+        "en": "Powers of sine and cosine",
+        "zh": "正弦与余弦的幂",
+        "page": 526,
+        "kind": "topic"
+      },
+      {
+        "id": "c23-t03",
+        "num": "23.3",
+        "en": "The roots of unity",
+        "zh": "单位根",
+        "page": 529,
+        "kind": "topic"
+      },
+      {
+        "id": "c23-t04",
+        "num": "23.4",
+        "en": "Complex summations",
+        "zh": "复数求和",
+        "page": 534,
+        "kind": "topic"
+      },
+      {
+        "id": "c23-review",
+        "num": "R23",
+        "en": "End-of-chapter review exercise 23",
+        "zh": "第 23 章章末复习",
+        "page": 540,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "24  Differential equations",
+    "zh": "24  微分方程",
+    "page": 541,
+    "items": [
+      {
+        "id": "c24-intro",
+        "num": "24·Intro",
+        "en": "What are differential equations?",
+        "zh": "什么是微分方程？",
+        "page": 542,
+        "kind": "intro"
+      },
+      {
+        "id": "c24-t01",
+        "num": "24.1",
+        "en": "First order differential equations",
+        "zh": "一阶微分方程",
+        "page": 542,
+        "kind": "topic"
+      },
+      {
+        "id": "c24-t02",
+        "num": "24.2",
+        "en": "Second order differential equations: The homogeneous case",
+        "zh": "二阶齐次微分方程",
+        "page": 547,
+        "kind": "topic"
+      },
+      {
+        "id": "c24-t03",
+        "num": "24.3",
+        "en": "Second order differential equations: The inhomogeneous case",
+        "zh": "二阶非齐次微分方程",
+        "page": 554,
+        "kind": "topic"
+      },
+      {
+        "id": "c24-t04",
+        "num": "24.4",
+        "en": "Substitution methods for differential equations",
+        "zh": "微分方程的代换法",
+        "page": 562,
+        "kind": "topic"
+      },
+      {
+        "id": "c24-review",
+        "num": "R24",
+        "en": "End-of-chapter review exercise 24",
+        "zh": "第 24 章章末复习",
+        "page": 572,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 4",
+    "zh": "跨章节综合复习 4",
+    "page": 573,
+    "items": [
+      {
+        "id": "cross-review-4",
+        "num": "CR4",
+        "en": "Cross-topic review exercise 4",
+        "zh": "跨章节综合复习 4",
+        "page": 573,
+        "kind": "review"
+      }
+    ],
+    "single": true
+  }
+]

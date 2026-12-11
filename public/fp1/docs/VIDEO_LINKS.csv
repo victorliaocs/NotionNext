@@ -1,0 +1,36 @@
+﻿ID,Number,English,中文,Borrowed S1 topic,Temporary URL,JS path
+c01-intro,1·Intro,What are polynomials?,什么是多项式？,c01-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c01-intro/topic.js
+c01-t01,1.1,Quadratics,二次方程,c01-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/301150ca5001834830673799930/B0Xj12SmstcA.mp4,content/c01-t01/topic.js
+c01-t02,1.2,Cubics,三次方程,c01-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/bb32e4375001834830753021709/Gk3SAi3l3kkA.mp4,content/c01-t02/topic.js
+c01-t03,1.3,Quartics,四次方程,c01-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/7fc528a45001834831704798731/XvEu4KWtuDwA.mp4,content/c01-t03/topic.js
+c01-t04,1.4,Substitutions,根的变换与代换,c01-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c01-t04/topic.js
+c01-review,R1,End-of-chapter review exercise 1,第 1 章章末复习,c01-t05,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c01-review/topic.js
+c02-intro,2·Intro,What are rational functions?,什么是有理函数？,c02-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c02-intro/topic.js
+c02-t01,2.1,Vertical asymptotes,垂直渐近线,c02-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c02-t01/topic.js
+c02-t02,2.2,Oblique asymptotes,斜渐近线,c02-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c02-t02/topic.js
+c02-t03,2.3,Inequalities,有理不等式,c02-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c02-t03/topic.js
+c02-t04,2.4,Relationships between curves,曲线之间的关系,c03-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c02-t04/topic.js
+c02-review,R2,End-of-chapter review exercise 2,第 2 章章末复习,c03-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c02-review/topic.js
+c03-intro,3·Intro,What is the summation of series?,什么是级数求和？,c03-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c03-intro/topic.js
+c03-t01,3.1,"The summation formulae Σr, Σr², Σr³",自然数、平方及立方和公式,c03-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c03-t01/topic.js
+c03-t02,3.2,Converging series,收敛级数,c04-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c03-t02/topic.js
+c03-review,R3,End-of-chapter review exercise 3,第 3 章章末复习,c04-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c03-review/topic.js
+c04-intro,4·Intro,What are matrices?,什么是矩阵？,c04-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c04-intro/topic.js
+c04-t01,4.1,Matrix operations,矩阵运算,c04-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c04-t01/topic.js
+c04-t02,4.2,The inverse matrix,逆矩阵,c04-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c04-t02/topic.js
+c04-t03,4.3,Determinants,行列式,c04-t05,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c04-t03/topic.js
+c04-t04,4.4,Matrix transformations,矩阵变换,c05-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c04-t04/topic.js
+c04-review,R4,End-of-chapter review exercise 4,第 4 章章末复习,c05-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c04-review/topic.js
+c05-intro,5·Intro,What are polar coordinates?,什么是极坐标？,c05-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c05-intro/topic.js
+c05-t01,5.1,The polar system,极坐标系统,c05-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c05-t01/topic.js
+c05-t02,5.2,Applications of polar coordinates,极坐标的应用,c05-t04,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c05-t02/topic.js
+c05-review,R5,End-of-chapter review exercise 5,第 5 章章末复习,c06-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c05-review/topic.js
+c06-intro,6·Intro,Why do we need vectors?,为什么需要向量？,c06-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c06-intro/topic.js
+c06-t01,6.1,The vector product rule,向量积（叉积）,c06-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c06-t01/topic.js
+c06-t02,6.2,Vector equation of a line,直线的向量方程,c06-t03,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c06-t02/topic.js
+c06-t03,6.3,Planes,平面,c07-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c06-t03/topic.js
+c06-review,R6,End-of-chapter review exercise 6,第 6 章章末复习,c07-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c06-review/topic.js
+c07-intro,7·Intro,What is proof?,什么是证明？,c07-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c07-intro/topic.js
+c07-t01,7.1,The inductive process,归纳证明过程,c08-review,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c07-t01/topic.js
+c07-t02,7.2,Proof by Induction for Divisibility,整除性的归纳证明,c08-t01,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4,content/c07-t02/topic.js
+c07-review,R7,End-of-chapter review exercise 7,第 7 章章末复习,c08-t02,https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4,content/c07-review/topic.js
