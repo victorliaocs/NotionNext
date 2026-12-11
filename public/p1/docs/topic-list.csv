@@ -1,0 +1,74 @@
+﻿ID,Number,English title,Chinese title,Textbook page,Type
+c01-t01,1.1,Solving quadratic equations by factorisation,因式分解法解二次方程,3,topic
+c01-t02,1.2,Completing the square,配方法,6,topic
+c01-t03,1.3,The quadratic formula,求根公式,10,topic
+c01-t04,1.4,Solving simultaneous equations (one linear and one quadratic),一次与二次联立方程,11,topic
+c01-t05,1.5,Solving more complex quadratic equations,解可化为二次方程的方程,15,topic
+c01-t06,1.6,Maximum and minimum values of a quadratic function,二次函数的最大值与最小值,17,topic
+c01-t07,1.7,Solving quadratic inequalities,解二次不等式,21,topic
+c01-t08,1.8,The number of roots of a quadratic equation,二次方程实根个数,24,topic
+c01-t09,1.9,Intersection of a line and a quadratic curve,直线与二次曲线的交点,27,topic
+c01-review,R1,End-of-chapter review exercise 1,第 1 章章末复习,31,review
+c02-t01,2.1,Definition of a function,函数的定义,34,topic
+c02-t02,2.2,Composite functions,复合函数,39,topic
+c02-t03,2.3,Inverse functions,反函数,43,topic
+c02-t04,2.4,The graph of a function and its inverse,函数与反函数的图像,48,topic
+c02-t05,2.5,Transformations of functions,函数的平移变换,51,topic
+c02-t06,2.6,Reflections,图像的对称变换,55,topic
+c02-t07,2.7,Stretches,图像的伸缩变换,57,topic
+c02-t08,2.8,Combined transformations,组合图像变换,59,topic
+c02-review,R2,End-of-chapter review exercise 2,第 2 章章末复习,67,review
+c03-t01,3.1,Length of a line segment and midpoint,线段长度与中点,72,topic
+c03-t02,3.2,Parallel and perpendicular lines,平行线与垂直线,75,topic
+c03-t03,3.3,Equations of straight lines,直线方程,78,topic
+c03-t04,3.4,The equation of a circle,圆的方程,82,topic
+c03-t05,3.5,Problems involving intersections of lines and circles,直线与圆的交点问题,88,topic
+c03-review,R3,End-of-chapter review exercise 3,第 3 章章末复习,92,review
+cross-01,X1,Cross-topic review exercise 1,跨章节复习 1,95,cross
+c04-t01,4.1,Radians,弧度,101,topic
+c04-t02,4.2,Length of an arc,弧长,104,topic
+c04-t03,4.3,Area of a sector,扇形面积,107,topic
+c04-review,R4,End-of-chapter review exercise 4,第 4 章章末复习,112,review
+c05-t01,5.1,Angles between 0° and 90°,锐角三角比,118,topic
+c05-t02,5.2,The general definition of an angle,角的推广,121,topic
+c05-t03,5.3,Trigonometric ratios of general angles,任意角的三角比,123,topic
+c05-t04,5.4,Graphs of trigonometric functions,三角函数图像,127,topic
+c05-t05,5.5,Inverse trigonometric functions,反三角函数,136,topic
+c05-t06,5.6,Trigonometric equations,三角方程,140,topic
+c05-t07,5.7,Trigonometric identities,三角恒等式,145,topic
+c05-t08,5.8,Further trigonometric equations,进阶三角方程,149,topic
+c05-review,R5,End-of-chapter review exercise 5,第 5 章章末复习,153,review
+c06-t01,6.1,Binomial expansion of (a + b)^n,二项式展开,156,topic
+c06-t02,6.2,Binomial coefficients,二项式系数,160,topic
+c06-t03,6.3,Arithmetic progressions,等差数列,166,topic
+c06-t04,6.4,Geometric progressions,等比数列,171,topic
+c06-t05,6.5,Infinite geometric series,无穷等比级数,175,topic
+c06-t06,6.6,Further arithmetic and geometric series,等差与等比级数进阶,180,topic
+c06-review,R6,End-of-chapter review exercise 6,第 6 章章末复习,183,review
+cross-02,X2,Cross-topic review exercise 2,跨章节复习 2,186,cross
+c07-t01,7.1,Derivatives and gradient functions,导数与斜率函数,191,topic
+c07-t02,7.2,The chain rule,链式法则,198,topic
+c07-t03,7.3,Tangents and normals,切线与法线,201,topic
+c07-t04,7.4,Second derivatives,二阶导数,205,topic
+c07-review,R7,End-of-chapter review exercise 7,第 7 章章末复习,209,review
+c08-t01,8.1,Increasing and decreasing functions,函数的增减性,213,topic
+c08-t02,8.2,Stationary points,驻点,216,topic
+c08-t03,8.3,Practical maximum and minimum problems,实际最优化问题,221,topic
+c08-t04,8.4,Rates of change,变化率,227,topic
+c08-t05,8.5,Practical applications of connected rates of change,相关变化率的实际应用,230,topic
+c08-review,R8,End-of-chapter review exercise 8,第 8 章章末复习,235,review
+c09-t01,9.1,Integration as the reverse of differentiation,积分是微分的逆运算,239,topic
+c09-t02,9.2,Finding the constant of integration,求积分常数,244,topic
+c09-t03,9.3,Integration of expressions of the form (ax + b)^n,线性式幂函数的积分,247,topic
+c09-t04,9.4,Further indefinite integration,不定积分进阶,249,topic
+c09-t05,9.5,Definite integration,定积分,250,topic
+c09-t06,9.6,Area under a curve,曲线下的面积,253,topic
+c09-t07,9.7,Area bounded by a curve and a line or by two curves,两曲线之间的面积,260,topic
+c09-t08,9.8,Improper integrals,反常积分,264,topic
+c09-t09,9.9,Volumes of revolution,旋转体体积,268,topic
+c09-review,R9,End-of-chapter review exercise 9,第 9 章章末复习,276,review
+cross-03,X3,Cross-topic review exercise 3,跨章节复习 3,280,cross
+practice-exam,EX,Practice exam-style paper,模拟考试,284,exam
+answers,REF,Answers,答案,286,reference
+glossary,REF,Glossary,术语表,317,reference
+index,REF,Index,索引,319,reference

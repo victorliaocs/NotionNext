@@ -1,0 +1,733 @@
+[
+  {
+    "en": "1  Algebra",
+    "zh": "1  代数",
+    "page": 1,
+    "items": [
+      {
+        "id": "c01-t01",
+        "num": "1.1",
+        "en": "The modulus function",
+        "zh": "绝对值函数",
+        "page": 2,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t02",
+        "num": "1.2",
+        "en": "Graphs of the modulus of a linear function",
+        "zh": "一次函数绝对值的图像",
+        "page": 7,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t03",
+        "num": "1.3",
+        "en": "Solving modulus inequalities",
+        "zh": "绝对值不等式",
+        "page": 8,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t04",
+        "num": "1.4",
+        "en": "Division of polynomials",
+        "zh": "多项式除法",
+        "page": 11,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t05",
+        "num": "1.5",
+        "en": "The factor theorem",
+        "zh": "因式定理",
+        "page": 14,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t06",
+        "num": "1.6",
+        "en": "The remainder theorem",
+        "zh": "余式定理",
+        "page": 18,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-review",
+        "num": "R1",
+        "en": "End-of-chapter review exercise 1",
+        "zh": "第 1 章章末复习",
+        "page": 22,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "2  Logarithmic and exponential functions",
+    "zh": "2  对数与指数函数",
+    "page": 25,
+    "items": [
+      {
+        "id": "c02-t01",
+        "num": "2.1",
+        "en": "Logarithms to base 10",
+        "zh": "常用对数",
+        "page": 26,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t02",
+        "num": "2.2",
+        "en": "Logarithms to base a",
+        "zh": "一般底数的对数",
+        "page": 30,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t03",
+        "num": "2.3",
+        "en": "The laws of logarithms",
+        "zh": "对数运算法则",
+        "page": 33,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t04",
+        "num": "2.4",
+        "en": "Solving logarithmic equations",
+        "zh": "对数方程",
+        "page": 35,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t05",
+        "num": "2.5",
+        "en": "Solving exponential equations",
+        "zh": "指数方程",
+        "page": 38,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t06",
+        "num": "2.6",
+        "en": "Solving exponential inequalities",
+        "zh": "指数不等式",
+        "page": 40,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t07",
+        "num": "2.7",
+        "en": "Natural logarithms",
+        "zh": "自然对数",
+        "page": 42,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t08",
+        "num": "2.8",
+        "en": "Transforming a relationship to linear form",
+        "zh": "关系式线性化",
+        "page": 44,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-review",
+        "num": "R2",
+        "en": "End-of-chapter review exercise 2",
+        "zh": "第 2 章章末复习",
+        "page": 50,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "3  Trigonometry",
+    "zh": "3  三角函数",
+    "page": 52,
+    "items": [
+      {
+        "id": "c03-t01",
+        "num": "3.1",
+        "en": "Cosecant, secant and cotangent",
+        "zh": "余割、正割、余切",
+        "page": 53,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t02",
+        "num": "3.2",
+        "en": "Compound angle formulae",
+        "zh": "和差角公式",
+        "page": 58,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t03",
+        "num": "3.3",
+        "en": "Double angle formulae",
+        "zh": "二倍角公式",
+        "page": 61,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t04",
+        "num": "3.4",
+        "en": "Further trigonometric identities",
+        "zh": "进一步的三角恒等式",
+        "page": 66,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t05",
+        "num": "3.5",
+        "en": "Expressing a sin θ + b cos θ in R form",
+        "zh": "辅助角公式",
+        "page": 68,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-review",
+        "num": "R3",
+        "en": "End-of-chapter review exercise 3",
+        "zh": "第 3 章章末复习",
+        "page": 74,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 1",
+    "zh": "跨章节复习 1",
+    "page": 76,
+    "items": [
+      {
+        "id": "cross-01",
+        "num": "X1",
+        "en": "Cross-topic review exercise 1",
+        "zh": "跨章节复习 1",
+        "page": 76,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "4  Differentiation",
+    "zh": "4  微分",
+    "page": 80,
+    "items": [
+      {
+        "id": "c04-t01",
+        "num": "4.1",
+        "en": "The product rule",
+        "zh": "乘积求导法则",
+        "page": 81,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t02",
+        "num": "4.2",
+        "en": "The quotient rule",
+        "zh": "商的求导法则",
+        "page": 84,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t03",
+        "num": "4.3",
+        "en": "Derivatives of exponential functions",
+        "zh": "指数函数求导",
+        "page": 87,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t04",
+        "num": "4.4",
+        "en": "Derivatives of natural logarithmic functions",
+        "zh": "自然对数函数求导",
+        "page": 91,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t05",
+        "num": "4.5",
+        "en": "Derivatives of trigonometric functions",
+        "zh": "三角函数求导",
+        "page": 95,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t06",
+        "num": "4.6",
+        "en": "Implicit differentiation",
+        "zh": "隐函数求导",
+        "page": 99,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t07",
+        "num": "4.7",
+        "en": "Parametric differentiation",
+        "zh": "参数方程求导",
+        "page": 103,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-review",
+        "num": "R4",
+        "en": "End-of-chapter review exercise 4",
+        "zh": "第 4 章章末复习",
+        "page": 108,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "5  Integration",
+    "zh": "5  积分",
+    "page": 111,
+    "items": [
+      {
+        "id": "c05-t01",
+        "num": "5.1",
+        "en": "Integration of exponential functions",
+        "zh": "指数函数积分",
+        "page": 112,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t02",
+        "num": "5.2",
+        "en": "Integration of 1/(ax+b)",
+        "zh": "线性式倒数积分",
+        "page": 115,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t03",
+        "num": "5.3",
+        "en": "Integration of sin(ax+b), cos(ax+b) and sec²(ax+b)",
+        "zh": "基本三角函数积分",
+        "page": 118,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t04",
+        "num": "5.4",
+        "en": "Further integration of trigonometric functions",
+        "zh": "三角函数积分进阶",
+        "page": 121,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-review",
+        "num": "R5",
+        "en": "End-of-chapter review exercise 5",
+        "zh": "第 5 章章末复习",
+        "page": 131,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "6  Numerical solutions of equations",
+    "zh": "6  方程的数值解",
+    "page": 133,
+    "items": [
+      {
+        "id": "c06-t01",
+        "num": "6.1",
+        "en": "Finding a starting point",
+        "zh": "数值解的初始区间",
+        "page": 135,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t02",
+        "num": "6.2",
+        "en": "Improving your solution",
+        "zh": "迭代改进近似解",
+        "page": 140,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t03",
+        "num": "6.3",
+        "en": "Iterative processes in other areas of mathematics",
+        "zh": "迭代法的综合应用",
+        "page": 149,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-review",
+        "num": "R6",
+        "en": "End-of-chapter review exercise 6",
+        "zh": "第 6 章章末复习",
+        "page": 155,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 2",
+    "zh": "跨章节复习 2",
+    "page": 158,
+    "items": [
+      {
+        "id": "cross-02",
+        "num": "X2",
+        "en": "Cross-topic review exercise 2",
+        "zh": "跨章节复习 2",
+        "page": 158,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "7  Further algebra",
+    "zh": "7  进阶代数",
+    "page": 165,
+    "items": [
+      {
+        "id": "c07-t01",
+        "num": "7.1",
+        "en": "Improper algebraic fractions",
+        "zh": "假分式",
+        "page": 166,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t02",
+        "num": "7.2",
+        "en": "Partial fractions",
+        "zh": "部分分式",
+        "page": 168,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t03",
+        "num": "7.3",
+        "en": "Binomial expansion of (1+x)^n for non-positive-integer exponents",
+        "zh": "广义二项式展开",
+        "page": 174,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t04",
+        "num": "7.4",
+        "en": "Binomial expansion of (a+x)^n",
+        "zh": "一般形式的广义二项式展开",
+        "page": 177,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t05",
+        "num": "7.5",
+        "en": "Partial fractions and binomial expansions",
+        "zh": "部分分式与二项式展开",
+        "page": 179,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-review",
+        "num": "R7",
+        "en": "End-of-chapter review exercise 7",
+        "zh": "第 7 章章末复习",
+        "page": 182,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "8  Further calculus",
+    "zh": "8  进阶微积分",
+    "page": 184,
+    "items": [
+      {
+        "id": "c08-t01",
+        "num": "8.1",
+        "en": "Derivative of tan⁻¹ x",
+        "zh": "反正切函数求导",
+        "page": 186,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t02",
+        "num": "8.2",
+        "en": "Integration of 1/(x²+a²)",
+        "zh": "反正切型积分",
+        "page": 187,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t03",
+        "num": "8.3",
+        "en": "Integration of k f′(x)/f(x)",
+        "zh": "对数型积分",
+        "page": 189,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t04",
+        "num": "8.4",
+        "en": "Integration by substitution",
+        "zh": "换元积分",
+        "page": 191,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t05",
+        "num": "8.5",
+        "en": "The use of partial fractions in integration",
+        "zh": "部分分式积分",
+        "page": 194,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t06",
+        "num": "8.6",
+        "en": "Integration by parts",
+        "zh": "分部积分",
+        "page": 197,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t07",
+        "num": "8.7",
+        "en": "Further integration",
+        "zh": "综合积分",
+        "page": 201,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-review",
+        "num": "R8",
+        "en": "End-of-chapter review exercise 8",
+        "zh": "第 8 章章末复习",
+        "page": 203,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 3",
+    "zh": "跨章节复习 3",
+    "page": 205,
+    "items": [
+      {
+        "id": "cross-03",
+        "num": "X3",
+        "en": "Cross-topic review exercise 3",
+        "zh": "跨章节复习 3",
+        "page": 205,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "9  Vectors",
+    "zh": "9  向量",
+    "page": 209,
+    "items": [
+      {
+        "id": "c09-t01",
+        "num": "9.1",
+        "en": "Displacement or translation vectors",
+        "zh": "位移向量",
+        "page": 211,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t02",
+        "num": "9.2",
+        "en": "Position vectors",
+        "zh": "位置向量",
+        "page": 220,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t03",
+        "num": "9.3",
+        "en": "The scalar product",
+        "zh": "数量积",
+        "page": 225,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t04",
+        "num": "9.4",
+        "en": "The vector equation of a line",
+        "zh": "直线的向量方程",
+        "page": 231,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t05",
+        "num": "9.5",
+        "en": "Intersection of two lines",
+        "zh": "两直线的交点",
+        "page": 236,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-review",
+        "num": "R9",
+        "en": "End-of-chapter review exercise 9",
+        "zh": "第 9 章章末复习",
+        "page": 240,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "10  Differential equations",
+    "zh": "10  微分方程",
+    "page": 243,
+    "items": [
+      {
+        "id": "c10-t01",
+        "num": "10.1",
+        "en": "The technique of separating the variables",
+        "zh": "分离变量法",
+        "page": 245,
+        "kind": "topic"
+      },
+      {
+        "id": "c10-t02",
+        "num": "10.2",
+        "en": "Forming a differential equation from a problem",
+        "zh": "实际问题建立微分方程",
+        "page": 252,
+        "kind": "topic"
+      },
+      {
+        "id": "c10-review",
+        "num": "R10",
+        "en": "End-of-chapter review exercise 10",
+        "zh": "第 10 章章末复习",
+        "page": 262,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "11  Complex numbers",
+    "zh": "11  复数",
+    "page": 265,
+    "items": [
+      {
+        "id": "c11-t01",
+        "num": "11.1",
+        "en": "Imaginary numbers",
+        "zh": "虚数",
+        "page": 267,
+        "kind": "topic"
+      },
+      {
+        "id": "c11-t02",
+        "num": "11.2",
+        "en": "Complex numbers",
+        "zh": "复数运算",
+        "page": 269,
+        "kind": "topic"
+      },
+      {
+        "id": "c11-t03",
+        "num": "11.3",
+        "en": "The complex plane",
+        "zh": "复平面",
+        "page": 273,
+        "kind": "topic"
+      },
+      {
+        "id": "c11-t04",
+        "num": "11.4",
+        "en": "Solving equations",
+        "zh": "复数方程",
+        "page": 283,
+        "kind": "topic"
+      },
+      {
+        "id": "c11-t05",
+        "num": "11.5",
+        "en": "Loci",
+        "zh": "复数轨迹",
+        "page": 288,
+        "kind": "topic"
+      },
+      {
+        "id": "c11-review",
+        "num": "R11",
+        "en": "End-of-chapter review exercise 11",
+        "zh": "第 11 章章末复习",
+        "page": 297,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 4",
+    "zh": "跨章节复习 4",
+    "page": 300,
+    "items": [
+      {
+        "id": "cross-04",
+        "num": "X4",
+        "en": "Cross-topic review exercise 4",
+        "zh": "跨章节复习 4",
+        "page": 300,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "Practice exam-style paper",
+    "zh": "模拟考试",
+    "page": 308,
+    "items": [
+      {
+        "id": "practice-exam",
+        "num": "EX",
+        "en": "Practice exam-style paper",
+        "zh": "模拟考试",
+        "page": 308,
+        "kind": "exam"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "Reference materials",
+    "zh": "附录与参考资料",
+    "items": [
+      {
+        "id": "answers",
+        "num": "REF",
+        "en": "Answers",
+        "zh": "答案",
+        "page": 310,
+        "kind": "reference"
+      },
+      {
+        "id": "glossary",
+        "num": "REF",
+        "en": "Glossary",
+        "zh": "术语表",
+        "page": 353,
+        "kind": "reference"
+      },
+      {
+        "id": "index",
+        "num": "REF",
+        "en": "Index",
+        "zh": "索引",
+        "page": 355,
+        "kind": "reference"
+      }
+    ]
+  }
+]

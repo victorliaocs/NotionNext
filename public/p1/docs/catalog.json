@@ -1,0 +1,687 @@
+[
+  {
+    "en": "1  Quadratics",
+    "zh": "1  二次函数与二次方程",
+    "page": 1,
+    "items": [
+      {
+        "id": "c01-t01",
+        "num": "1.1",
+        "en": "Solving quadratic equations by factorisation",
+        "zh": "因式分解法解二次方程",
+        "page": 3,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t02",
+        "num": "1.2",
+        "en": "Completing the square",
+        "zh": "配方法",
+        "page": 6,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t03",
+        "num": "1.3",
+        "en": "The quadratic formula",
+        "zh": "求根公式",
+        "page": 10,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t04",
+        "num": "1.4",
+        "en": "Solving simultaneous equations (one linear and one quadratic)",
+        "zh": "一次与二次联立方程",
+        "page": 11,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t05",
+        "num": "1.5",
+        "en": "Solving more complex quadratic equations",
+        "zh": "解可化为二次方程的方程",
+        "page": 15,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t06",
+        "num": "1.6",
+        "en": "Maximum and minimum values of a quadratic function",
+        "zh": "二次函数的最大值与最小值",
+        "page": 17,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t07",
+        "num": "1.7",
+        "en": "Solving quadratic inequalities",
+        "zh": "解二次不等式",
+        "page": 21,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t08",
+        "num": "1.8",
+        "en": "The number of roots of a quadratic equation",
+        "zh": "二次方程实根个数",
+        "page": 24,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-t09",
+        "num": "1.9",
+        "en": "Intersection of a line and a quadratic curve",
+        "zh": "直线与二次曲线的交点",
+        "page": 27,
+        "kind": "topic"
+      },
+      {
+        "id": "c01-review",
+        "num": "R1",
+        "en": "End-of-chapter review exercise 1",
+        "zh": "第 1 章章末复习",
+        "page": 31,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "2  Functions",
+    "zh": "2  函数",
+    "page": 33,
+    "items": [
+      {
+        "id": "c02-t01",
+        "num": "2.1",
+        "en": "Definition of a function",
+        "zh": "函数的定义",
+        "page": 34,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t02",
+        "num": "2.2",
+        "en": "Composite functions",
+        "zh": "复合函数",
+        "page": 39,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t03",
+        "num": "2.3",
+        "en": "Inverse functions",
+        "zh": "反函数",
+        "page": 43,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t04",
+        "num": "2.4",
+        "en": "The graph of a function and its inverse",
+        "zh": "函数与反函数的图像",
+        "page": 48,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t05",
+        "num": "2.5",
+        "en": "Transformations of functions",
+        "zh": "函数的平移变换",
+        "page": 51,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t06",
+        "num": "2.6",
+        "en": "Reflections",
+        "zh": "图像的对称变换",
+        "page": 55,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t07",
+        "num": "2.7",
+        "en": "Stretches",
+        "zh": "图像的伸缩变换",
+        "page": 57,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-t08",
+        "num": "2.8",
+        "en": "Combined transformations",
+        "zh": "组合图像变换",
+        "page": 59,
+        "kind": "topic"
+      },
+      {
+        "id": "c02-review",
+        "num": "R2",
+        "en": "End-of-chapter review exercise 2",
+        "zh": "第 2 章章末复习",
+        "page": 67,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "3  Coordinate geometry",
+    "zh": "3  坐标几何",
+    "page": 70,
+    "items": [
+      {
+        "id": "c03-t01",
+        "num": "3.1",
+        "en": "Length of a line segment and midpoint",
+        "zh": "线段长度与中点",
+        "page": 72,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t02",
+        "num": "3.2",
+        "en": "Parallel and perpendicular lines",
+        "zh": "平行线与垂直线",
+        "page": 75,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t03",
+        "num": "3.3",
+        "en": "Equations of straight lines",
+        "zh": "直线方程",
+        "page": 78,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t04",
+        "num": "3.4",
+        "en": "The equation of a circle",
+        "zh": "圆的方程",
+        "page": 82,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-t05",
+        "num": "3.5",
+        "en": "Problems involving intersections of lines and circles",
+        "zh": "直线与圆的交点问题",
+        "page": 88,
+        "kind": "topic"
+      },
+      {
+        "id": "c03-review",
+        "num": "R3",
+        "en": "End-of-chapter review exercise 3",
+        "zh": "第 3 章章末复习",
+        "page": 92,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 1",
+    "zh": "跨章节复习 1",
+    "page": 95,
+    "items": [
+      {
+        "id": "cross-01",
+        "num": "X1",
+        "en": "Cross-topic review exercise 1",
+        "zh": "跨章节复习 1",
+        "page": 95,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "4  Circular measure",
+    "zh": "4  弧度制",
+    "page": 99,
+    "items": [
+      {
+        "id": "c04-t01",
+        "num": "4.1",
+        "en": "Radians",
+        "zh": "弧度",
+        "page": 101,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t02",
+        "num": "4.2",
+        "en": "Length of an arc",
+        "zh": "弧长",
+        "page": 104,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-t03",
+        "num": "4.3",
+        "en": "Area of a sector",
+        "zh": "扇形面积",
+        "page": 107,
+        "kind": "topic"
+      },
+      {
+        "id": "c04-review",
+        "num": "R4",
+        "en": "End-of-chapter review exercise 4",
+        "zh": "第 4 章章末复习",
+        "page": 112,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "5  Trigonometry",
+    "zh": "5  三角函数",
+    "page": 116,
+    "items": [
+      {
+        "id": "c05-t01",
+        "num": "5.1",
+        "en": "Angles between 0° and 90°",
+        "zh": "锐角三角比",
+        "page": 118,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t02",
+        "num": "5.2",
+        "en": "The general definition of an angle",
+        "zh": "角的推广",
+        "page": 121,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t03",
+        "num": "5.3",
+        "en": "Trigonometric ratios of general angles",
+        "zh": "任意角的三角比",
+        "page": 123,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t04",
+        "num": "5.4",
+        "en": "Graphs of trigonometric functions",
+        "zh": "三角函数图像",
+        "page": 127,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t05",
+        "num": "5.5",
+        "en": "Inverse trigonometric functions",
+        "zh": "反三角函数",
+        "page": 136,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t06",
+        "num": "5.6",
+        "en": "Trigonometric equations",
+        "zh": "三角方程",
+        "page": 140,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t07",
+        "num": "5.7",
+        "en": "Trigonometric identities",
+        "zh": "三角恒等式",
+        "page": 145,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-t08",
+        "num": "5.8",
+        "en": "Further trigonometric equations",
+        "zh": "进阶三角方程",
+        "page": 149,
+        "kind": "topic"
+      },
+      {
+        "id": "c05-review",
+        "num": "R5",
+        "en": "End-of-chapter review exercise 5",
+        "zh": "第 5 章章末复习",
+        "page": 153,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "6  Series",
+    "zh": "6  数列与级数",
+    "page": 155,
+    "items": [
+      {
+        "id": "c06-t01",
+        "num": "6.1",
+        "en": "Binomial expansion of (a + b)^n",
+        "zh": "二项式展开",
+        "page": 156,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t02",
+        "num": "6.2",
+        "en": "Binomial coefficients",
+        "zh": "二项式系数",
+        "page": 160,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t03",
+        "num": "6.3",
+        "en": "Arithmetic progressions",
+        "zh": "等差数列",
+        "page": 166,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t04",
+        "num": "6.4",
+        "en": "Geometric progressions",
+        "zh": "等比数列",
+        "page": 171,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t05",
+        "num": "6.5",
+        "en": "Infinite geometric series",
+        "zh": "无穷等比级数",
+        "page": 175,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-t06",
+        "num": "6.6",
+        "en": "Further arithmetic and geometric series",
+        "zh": "等差与等比级数进阶",
+        "page": 180,
+        "kind": "topic"
+      },
+      {
+        "id": "c06-review",
+        "num": "R6",
+        "en": "End-of-chapter review exercise 6",
+        "zh": "第 6 章章末复习",
+        "page": 183,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 2",
+    "zh": "跨章节复习 2",
+    "page": 186,
+    "items": [
+      {
+        "id": "cross-02",
+        "num": "X2",
+        "en": "Cross-topic review exercise 2",
+        "zh": "跨章节复习 2",
+        "page": 186,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "7  Differentiation",
+    "zh": "7  微分",
+    "page": 190,
+    "items": [
+      {
+        "id": "c07-t01",
+        "num": "7.1",
+        "en": "Derivatives and gradient functions",
+        "zh": "导数与斜率函数",
+        "page": 191,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t02",
+        "num": "7.2",
+        "en": "The chain rule",
+        "zh": "链式法则",
+        "page": 198,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t03",
+        "num": "7.3",
+        "en": "Tangents and normals",
+        "zh": "切线与法线",
+        "page": 201,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-t04",
+        "num": "7.4",
+        "en": "Second derivatives",
+        "zh": "二阶导数",
+        "page": 205,
+        "kind": "topic"
+      },
+      {
+        "id": "c07-review",
+        "num": "R7",
+        "en": "End-of-chapter review exercise 7",
+        "zh": "第 7 章章末复习",
+        "page": 209,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "8  Further differentiation",
+    "zh": "8  微分进阶",
+    "page": 211,
+    "items": [
+      {
+        "id": "c08-t01",
+        "num": "8.1",
+        "en": "Increasing and decreasing functions",
+        "zh": "函数的增减性",
+        "page": 213,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t02",
+        "num": "8.2",
+        "en": "Stationary points",
+        "zh": "驻点",
+        "page": 216,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t03",
+        "num": "8.3",
+        "en": "Practical maximum and minimum problems",
+        "zh": "实际最优化问题",
+        "page": 221,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t04",
+        "num": "8.4",
+        "en": "Rates of change",
+        "zh": "变化率",
+        "page": 227,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-t05",
+        "num": "8.5",
+        "en": "Practical applications of connected rates of change",
+        "zh": "相关变化率的实际应用",
+        "page": 230,
+        "kind": "topic"
+      },
+      {
+        "id": "c08-review",
+        "num": "R8",
+        "en": "End-of-chapter review exercise 8",
+        "zh": "第 8 章章末复习",
+        "page": 235,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "9  Integration",
+    "zh": "9  积分",
+    "page": 238,
+    "items": [
+      {
+        "id": "c09-t01",
+        "num": "9.1",
+        "en": "Integration as the reverse of differentiation",
+        "zh": "积分是微分的逆运算",
+        "page": 239,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t02",
+        "num": "9.2",
+        "en": "Finding the constant of integration",
+        "zh": "求积分常数",
+        "page": 244,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t03",
+        "num": "9.3",
+        "en": "Integration of expressions of the form (ax + b)^n",
+        "zh": "线性式幂函数的积分",
+        "page": 247,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t04",
+        "num": "9.4",
+        "en": "Further indefinite integration",
+        "zh": "不定积分进阶",
+        "page": 249,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t05",
+        "num": "9.5",
+        "en": "Definite integration",
+        "zh": "定积分",
+        "page": 250,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t06",
+        "num": "9.6",
+        "en": "Area under a curve",
+        "zh": "曲线下的面积",
+        "page": 253,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t07",
+        "num": "9.7",
+        "en": "Area bounded by a curve and a line or by two curves",
+        "zh": "两曲线之间的面积",
+        "page": 260,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t08",
+        "num": "9.8",
+        "en": "Improper integrals",
+        "zh": "反常积分",
+        "page": 264,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-t09",
+        "num": "9.9",
+        "en": "Volumes of revolution",
+        "zh": "旋转体体积",
+        "page": 268,
+        "kind": "topic"
+      },
+      {
+        "id": "c09-review",
+        "num": "R9",
+        "en": "End-of-chapter review exercise 9",
+        "zh": "第 9 章章末复习",
+        "page": 276,
+        "kind": "review"
+      }
+    ]
+  },
+  {
+    "en": "Cross-topic review exercise 3",
+    "zh": "跨章节复习 3",
+    "page": 280,
+    "items": [
+      {
+        "id": "cross-03",
+        "num": "X3",
+        "en": "Cross-topic review exercise 3",
+        "zh": "跨章节复习 3",
+        "page": 280,
+        "kind": "cross"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "Practice exam-style paper",
+    "zh": "模拟考试",
+    "page": 284,
+    "items": [
+      {
+        "id": "practice-exam",
+        "num": "EX",
+        "en": "Practice exam-style paper",
+        "zh": "模拟考试",
+        "page": 284,
+        "kind": "exam"
+      }
+    ],
+    "single": true
+  },
+  {
+    "en": "Reference materials",
+    "zh": "附录与参考资料",
+    "items": [
+      {
+        "id": "answers",
+        "num": "REF",
+        "en": "Answers",
+        "zh": "答案",
+        "page": 286,
+        "kind": "reference"
+      },
+      {
+        "id": "glossary",
+        "num": "REF",
+        "en": "Glossary",
+        "zh": "术语表",
+        "page": 317,
+        "kind": "reference"
+      },
+      {
+        "id": "index",
+        "num": "REF",
+        "en": "Index",
+        "zh": "索引",
+        "page": 319,
+        "kind": "reference"
+      }
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+﻿ID,Number,Title,MCQ count,Lab count,Original practice cards,Video status
+c01-t01,1.1,The modulus function,10,2,3,Placeholder
+c01-t02,1.2,Graphs of the modulus of a linear function,10,2,3,Placeholder
+c01-t03,1.3,Solving modulus inequalities,10,2,3,Placeholder
+c01-t04,1.4,Division of polynomials,10,2,3,Placeholder
+c01-t05,1.5,The factor theorem,10,2,3,Placeholder
+c01-t06,1.6,The remainder theorem,10,2,3,Placeholder
+c01-review,R1,End-of-chapter review exercise 1,12,1,6,Placeholder
+c02-t01,2.1,Logarithms to base 10,10,2,3,Placeholder
+c02-t02,2.2,Logarithms to base a,10,2,3,Placeholder
+c02-t03,2.3,The laws of logarithms,10,2,3,Placeholder
+c02-t04,2.4,Solving logarithmic equations,10,2,3,Placeholder
+c02-t05,2.5,Solving exponential equations,10,2,3,Placeholder
+c02-t06,2.6,Solving exponential inequalities,10,2,3,Placeholder
+c02-t07,2.7,Natural logarithms,10,2,3,Placeholder
+c02-t08,2.8,Transforming a relationship to linear form,10,2,3,Placeholder
+c02-review,R2,End-of-chapter review exercise 2,16,1,8,Placeholder
+c03-t01,3.1,"Cosecant, secant and cotangent",10,2,3,Placeholder
+c03-t02,3.2,Compound angle formulae,10,2,3,Placeholder
+c03-t03,3.3,Double angle formulae,10,2,3,Placeholder
+c03-t04,3.4,Further trigonometric identities,10,2,3,Placeholder
+c03-t05,3.5,Expressing a sin θ + b cos θ in R form,10,2,3,Placeholder
+c03-review,R3,End-of-chapter review exercise 3,10,1,5,Placeholder
+cross-01,X1,Cross-topic review exercise 1,19,1,10,Placeholder
+c04-t01,4.1,The product rule,10,2,3,Placeholder
+c04-t02,4.2,The quotient rule,10,2,3,Placeholder
+c04-t03,4.3,Derivatives of exponential functions,10,2,3,Placeholder
+c04-t04,4.4,Derivatives of natural logarithmic functions,10,2,3,Placeholder
+c04-t05,4.5,Derivatives of trigonometric functions,10,2,3,Placeholder
+c04-t06,4.6,Implicit differentiation,10,2,3,Placeholder
+c04-t07,4.7,Parametric differentiation,10,2,3,Placeholder
+c04-review,R4,End-of-chapter review exercise 4,14,1,7,Placeholder
+c05-t01,5.1,Integration of exponential functions,10,2,3,Placeholder
+c05-t02,5.2,Integration of 1/(ax+b),10,2,3,Placeholder
+c05-t03,5.3,"Integration of sin(ax+b), cos(ax+b) and sec²(ax+b)",10,2,3,Placeholder
+c05-t04,5.4,Further integration of trigonometric functions,10,2,3,Placeholder
+c05-review,R5,End-of-chapter review exercise 5,8,1,4,Placeholder
+c06-t01,6.1,Finding a starting point,10,2,3,Placeholder
+c06-t02,6.2,Improving your solution,10,2,3,Placeholder
+c06-t03,6.3,Iterative processes in other areas of mathematics,10,2,3,Placeholder
+c06-review,R6,End-of-chapter review exercise 6,6,1,3,Placeholder
+cross-02,X2,Cross-topic review exercise 2,14,1,10,Placeholder
+c07-t01,7.1,Improper algebraic fractions,10,2,3,Placeholder
+c07-t02,7.2,Partial fractions,10,2,3,Placeholder
+c07-t03,7.3,Binomial expansion of (1+x)^n for non-positive-integer exponents,10,2,3,Placeholder
+c07-t04,7.4,Binomial expansion of (a+x)^n,10,2,3,Placeholder
+c07-t05,7.5,Partial fractions and binomial expansions,10,2,3,Placeholder
+c07-review,R7,End-of-chapter review exercise 7,10,1,5,Placeholder
+c08-t01,8.1,Derivative of tan⁻¹ x,10,2,3,Placeholder
+c08-t02,8.2,Integration of 1/(x²+a²),10,2,3,Placeholder
+c08-t03,8.3,Integration of k f′(x)/f(x),10,2,3,Placeholder
+c08-t04,8.4,Integration by substitution,10,2,3,Placeholder
+c08-t05,8.5,The use of partial fractions in integration,10,2,3,Placeholder
+c08-t06,8.6,Integration by parts,10,2,3,Placeholder
+c08-t07,8.7,Further integration,10,2,3,Placeholder
+c08-review,R8,End-of-chapter review exercise 8,14,1,7,Placeholder
+cross-03,X3,Cross-topic review exercise 3,12,1,10,Placeholder
+c09-t01,9.1,Displacement or translation vectors,10,2,3,Placeholder
+c09-t02,9.2,Position vectors,10,2,3,Placeholder
+c09-t03,9.3,The scalar product,10,2,3,Placeholder
+c09-t04,9.4,The vector equation of a line,10,2,3,Placeholder
+c09-t05,9.5,Intersection of two lines,10,2,3,Placeholder
+c09-review,R9,End-of-chapter review exercise 9,10,1,5,Placeholder
+c10-t01,10.1,The technique of separating the variables,10,2,3,Placeholder
+c10-t02,10.2,Forming a differential equation from a problem,10,2,3,Placeholder
+c10-review,R10,End-of-chapter review exercise 10,4,1,2,Placeholder
+c11-t01,11.1,Imaginary numbers,10,2,3,Placeholder
+c11-t02,11.2,Complex numbers,10,2,3,Placeholder
+c11-t03,11.3,The complex plane,10,2,3,Placeholder
+c11-t04,11.4,Solving equations,10,2,3,Placeholder
+c11-t05,11.5,Loci,10,2,3,Placeholder
+c11-review,R11,End-of-chapter review exercise 11,10,1,5,Placeholder
+cross-04,X4,Cross-topic review exercise 4,12,1,10,Placeholder
+practice-exam,EX,Practice exam-style paper,57,1,25,Placeholder
+answers,REF,Answers,0,0,0,N/A
+glossary,REF,Glossary,0,0,0,N/A
+index,REF,Index,0,0,0,N/A
