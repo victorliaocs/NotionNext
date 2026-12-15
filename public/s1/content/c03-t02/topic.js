@@ -7,7 +7,7 @@ window.MITS_CONTENT["c03-t02"] = {
         "zh": "四分位距与百分位数"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/dfc4dfc85001834830743793369/hVdL9UqguGwA.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/25b751775001834830710143837/3AcC4p7RfkkA.mp4",
       "description": {
         "en": "The interquartile range and percentiles · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "四分位距与百分位数 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
