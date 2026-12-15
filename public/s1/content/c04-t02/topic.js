@@ -7,7 +7,7 @@ window.MITS_CONTENT["c04-t02"] = {
         "zh": "互斥事件与加法法则"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/497078545001834832408028133/qoELFYdzRvUA.mp4",
       "description": {
         "en": "Mutually exclusive events and the addition law · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "互斥事件与加法法则 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
