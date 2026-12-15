@@ -7,7 +7,7 @@ window.MITS_CONTENT["c03-t01"] = {
         "zh": "极差"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/5aeb7ade5001834830762089900/NgTUsP5K1xkA.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/071bf0c95001834830706112003/n7I1OHnpqMIA.mp4",
       "description": {
         "en": "The range · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "极差 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
