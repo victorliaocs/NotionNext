@@ -7,7 +7,7 @@ window.MITS_CONTENT["c03-t03"] = {
         "zh": "方差与标准差"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/df6cb0285001834830743747955/K3JZoPHykE4A.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/861786765001834832491404018/KwOhgSLDkZMA.mp4",
       "description": {
         "en": "Variance and standard deviation · CIE 9709 S1 · Bilingual mathematics video by Math1234567.",
         "zh": "方差与标准差 · CIE 9709 S1 · Math1234567 双语数学教学视频。"
