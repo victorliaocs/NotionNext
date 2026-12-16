@@ -7,7 +7,7 @@ window.MITS_CONTENT["c10-t01"] = {
         "zh": "临时借用 S1 视频 · 待替换"
       },
       "type": "mp4",
-      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/d81af2bc5001834830736690314/5Td5ugmIdw0A.mp4",
+      "src": "https://1323554864.vod-qcloud.com/4f1788cbvodcq1323554864/796cae575001834832443001767/7Zt1v1CiYM0A.mp4",
       "description": {
         "en": "Temporary video from S1 (c08-t02), NOT the current Further Statistics lesson. Replace the src in this topic.js.",
         "zh": "临时借用 S1（c08-t02）视频，并非本节 Further Statistics 教学内容。请替换本 topic.js 的 src。"
