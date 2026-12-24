@@ -104,3 +104,6 @@ Read Notes.pdf, use Practice.pdf by lesson, and complete Review.pdf after the un
 Reference.pdf supplies formulae and exact critical values. Teacher.pdf contains all solutions.
 The 10-minute video is an overview, supported by a full six-lesson teaching unit.
 All questions and teaching explanations are original. Source links are in Sources.html.
+
+十、一键 TTS 重新配音（新增）
+完整解压后，双击 TTS_English.bat / TTS_Chinese.bat 生成对应语言的两段新视频，或 TTS_Both.bat 生成两种语言。需 Python 3.10+ 和互联网。详细步骤见 TTS_使用说明.txt。原始 MP4 不变；新视频输出至 TTS_Output，并可在 Video.html 切换。
