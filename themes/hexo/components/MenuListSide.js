@@ -13,9 +13,10 @@ export const MenuListSide = props => {
 
   let links = [
     {
-      icon: 'fas fa-archive',
-      name: locale.NAV.ARCHIVE,
-      href: '/archive',
+      icon: 'fas fa-book-open',
+      name: '数学词典',
+      href: 'https://dict.math1234567.com',
+      target: '_blank',
       show: siteConfig('HEXO_MENU_ARCHIVE', null, CONFIG)
     },
     {
