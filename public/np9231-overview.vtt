@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:07.841
+Ten of twelve sampled journeys lasted more than sixty minutes. Does that give convincing evidence that the population median exceeds sixty?
+
+00:00:08.121 --> 00:00:13.949
+A non-parametric test turns signs or ranks into a probability, without requiring a normal population.
+
+00:00:14.229 --> 00:00:19.117
+In this chapter overview, follow the data, choose a test, and explain the conclusion.
+
+00:00:25.600 --> 00:00:30.755
+Begin with the design, not with a formula. One sample can be compared with a proposed median.
+
+00:00:31.035 --> 00:00:36.991
+Measurements on the same people before and after form matched pairs. First calculate one difference for each pair.
+
+00:00:37.271 --> 00:00:43.392
+Two unrelated groups are independent samples. Their observations are pooled and ranked together for a rank-sum test.
+
+00:00:50.600 --> 00:00:58.541
+A sign test uses the direction of each difference. It does not require symmetry, but observations must be suitably sampled and independent.
+
+00:00:58.821 --> 00:01:06.159
+A signed-rank test also uses the sizes of differences. For a test about the median, the distribution of differences must be symmetric.
+
+00:01:06.439 --> 00:01:12.023
+In paired work, independence is needed between pairs, while dependence within each pair is expected.
+
+00:01:15.600 --> 00:01:22.508
+State the null and alternative hypotheses in terms of the population. Choose the significance level before examining the evidence.
+
+00:01:22.788 --> 00:01:28.799
+Calculate a statistic, then find the probability of a result at least as extreme in the direction of the alternative.
+
+00:01:29.079 --> 00:01:34.849
+Reject the null when the p value is at most alpha. Otherwise, report insufficient evidence against it.
+
+00:01:40.600 --> 00:01:46.150
+Return to the journey times. Compare every observation with sixty minutes. Ten are above, and two are below.
+
+00:01:46.430 --> 00:01:52.118
+Let S count observations above sixty. The observed value is ten, and the sample size is twelve.
+
+00:01:52.398 --> 00:01:59.103
+These examples contain no observations equal to the proposed median, so every observation contributes one sign.
+
+00:02:05.600 --> 00:02:12.574
+For a continuous population with median sixty, an observation is equally likely to lie above or below sixty under the null.
+
+00:02:12.854 --> 00:02:19.809
+With independent observations, S therefore has a binomial distribution with twelve trials and success probability one half.
+
+00:02:20.089 --> 00:02:25.737
+The alternative says the median is higher, so large values of S provide evidence against the null.
+
+00:02:30.600 --> 00:02:38.276
+At least as extreme means ten, eleven, or twelve positive signs. Add all three probabilities, including the observed value.
+
+00:02:38.556 --> 00:02:44.643
+The exact upper-tail probability is about zero point zero one nine three. This is less than five percent.
+
+00:02:44.923 --> 00:02:50.682
+At the five percent level, there is sufficient evidence that the population median journey time exceeds sixty minutes.
+
+00:02:55.600 --> 00:03:02.255
+If the alternative says different from sixty, evidence in either direction matters. Here the null distribution is symmetric.
+
+00:03:02.535 --> 00:03:10.456
+Double the smaller inclusive tail probability and cap the result at one. The two-sided p value is about zero point zero three eight six.
+
+00:03:10.736 --> 00:03:16.958
+Failure to reject would not prove equality. It would mean that this sample provides insufficient evidence of a difference.
+
+00:03:20.600 --> 00:03:29.760
+Now compare eight observations with a proposed median of fifty. Their differences are minus one, two, three, four, five, six, seven, and eight.
+
+00:03:30.040 --> 00:03:36.047
+Assume a continuous symmetric population. A signed-rank test can use the ordering of the absolute differences.
+
+00:03:36.327 --> 00:03:41.740
+Always rank the absolute differences, not the original observations and not the signed differences.
+
+00:03:45.600 --> 00:03:49.756
+The absolute differences already run from one to eight, so their ranks are one to eight.
+
+00:03:50.036 --> 00:03:57.502
+Restore the original signs. Only rank one is negative. The positive rank sum is thirty-five, and the negative rank sum is one.
+
+00:03:57.782 --> 00:04:02.554
+Check that the two sums add to eight times nine divided by two, which is thirty-six.
+
+00:04:10.600 --> 00:04:16.579
+Under the symmetric null model, each of the eight ranks is equally likely to receive a positive or negative sign.
+
+00:04:16.859 --> 00:04:23.940
+There are two hundred and fifty-six equally likely sign assignments. Only two give a positive rank sum of at least thirty-five.
+
+00:04:24.220 --> 00:04:32.301
+The one-sided p value is zero point zero zero seven eight one two five. At five percent, reject the null in favour of a larger median.
+
+00:04:35.600 --> 00:04:42.438
+The smaller of the two rank sums is useful when reading some critical-value tables. But it does not tell you which direction occurred.
+
+00:04:42.718 --> 00:04:49.651
+For a higher median, a large positive rank sum, or equivalently a small negative rank sum, is the relevant evidence.
+
+00:04:49.931 --> 00:04:55.980
+For these data, reversing every sign leaves the minimum unchanged, but removes the evidence for a higher median.
+
+00:05:00.600 --> 00:05:06.690
+Suppose the same ten students are measured before and after a programme. Define each difference as after minus before.
+
+00:05:06.970 --> 00:05:12.346
+The differences are two through ten, followed by minus one. Nine are positive and one is negative.
+
+00:05:12.626 --> 00:05:20.530
+The effective sample size is ten pairs, not twenty measurements. Under the null of median difference zero, count positives with a binomial model.
+
+00:05:25.600 --> 00:05:33.382
+For an improvement alternative, calculate the probability of nine or ten positive differences. It is about zero point zero one zero seven.
+
+00:05:33.662 --> 00:05:40.605
+At five percent, the data support a positive population median difference, with our chosen definition of after minus before.
+
+00:05:40.885 --> 00:05:48.094
+A paired comparison does not by itself prove that the programme caused the improvement. Interpretation still depends on the study design.
+
+00:05:50.600 --> 00:05:58.693
+For nine matched pairs, the differences are minus one, minus two, then three through nine. Assume the population of differences is continuous and symmetric.
+
+00:05:58.973 --> 00:06:04.741
+Rank their absolute values. The negative rank sum is three, and the positive rank sum is forty-two.
+
+00:06:05.021 --> 00:06:09.915
+This is a signed-rank test on the differences. Do not rank the before and after columns separately.
+
+00:06:15.600 --> 00:06:21.866
+With nine ranks, there are five hundred and twelve sign assignments. Five have a negative rank sum no greater than three.
+
+00:06:22.146 --> 00:06:29.124
+For a two-sided alternative, double this tail probability. The result is zero point zero one nine five three one two five.
+
+00:06:29.404 --> 00:06:35.116
+Reject the null at five percent. There is evidence that the population median paired difference is not zero.
+
+00:06:40.600 --> 00:06:50.422
+For independent samples, use the rank-sum test. Group A contains seven, eight, nine, and ten. Group B contains one, two, three, four, and six.
+
+00:06:50.702 --> 00:06:57.488
+Pool all nine observations and rank from smallest to largest. Group A receives ranks six, seven, eight, and nine.
+
+00:06:57.768 --> 00:07:04.203
+Its rank sum is thirty. The samples must be independent, and the no-tie formulas require distinct observations.
+
+00:07:05.600 --> 00:07:11.401
+Under the null of identical continuous populations, any four of the nine pooled ranks can belong to group A.
+
+00:07:11.681 --> 00:07:17.869
+There are one hundred and twenty-six equally likely allocations. Only the top four ranks give a rank sum of thirty.
+
+00:07:18.149 --> 00:07:24.709
+For the alternative that A tends to be larger, the exact p value is about zero point zero zero seven nine four.
+
+00:07:30.600 --> 00:07:37.002
+Some software reports a U statistic. Subtract the smallest possible group A rank sum from its observed rank sum.
+
+00:07:37.282 --> 00:07:45.004
+Here, thirty minus ten is twenty. With unequal sample sizes, do not simply choose the smaller raw rank sum without checking the definition.
+
+00:07:45.284 --> 00:07:53.645
+For this course, use continuous symmetric populations. To interpret a result as a median shift, also assume the same shape apart from location.
+
+00:07:55.600 --> 00:07:59.564
+For a sign count, the null mean is n over two and the variance is n over four.
+
+00:07:59.844 --> 00:08:07.886
+For a positive signed-rank sum, use mean n times n plus one over four, and variance n times n plus one times two n plus one over twenty-four.
+
+00:08:08.166 --> 00:08:16.052
+For group A rank sum, the formulas use both group sizes. Approximate the defined statistic and check that a large-sample method is appropriate.
+
+00:08:20.600 --> 00:08:27.259
+Suppose sixty observations give thirty-nine positive signs. Under the null, the mean is thirty and the variance is fifteen.
+
+00:08:27.539 --> 00:08:33.623
+For the inclusive upper tail, move the boundary down by one half. Standardise thirty-eight point five, not thirty-nine.
+
+00:08:33.903 --> 00:08:40.664
+The z value is about two point one nine five, giving an approximate upper-tail p value of zero point zero one four one.
+
+00:08:45.600 --> 00:08:52.641
+For thirty signed differences with positive rank sum three hundred and sixty, the corrected z value is about two point six one two.
+
+00:08:52.921 --> 00:09:00.659
+For independent groups of sizes fifteen and sixteen with group A rank sum three hundred, the corrected z value is about two point three five two.
+
+00:09:00.939 --> 00:09:09.146
+Upper tails use the observed boundary minus one half. Lower tails use it plus one half. These are approximations, not exact probabilities.
+
+00:09:10.600 --> 00:09:17.214
+Check the design first. Are the samples paired or independent? For paired data, write the subtraction order before calculating.
+
+00:09:17.494 --> 00:09:24.417
+For signed ranks, rank absolute differences. For rank sums, pool both groups. Keep the direction of the alternative throughout.
+
+00:09:24.697 --> 00:09:31.591
+Finally, distinguish an exact p value from an approximation, and never turn insufficient evidence into proof of the null.
+
+00:09:35.600 --> 00:09:41.300
+Open the interactive laboratory and first hide the answer. Predict which tail should contain the evidence.
+
+00:09:41.580 --> 00:09:48.193
+Then step through the signs or ranks, reveal the exact probability, and compare your conclusion with the worked example.
+
+00:09:48.473 --> 00:09:54.770
+Use the student notes for the full methods and the practice booklet for written solutions. This ten-minute video is your chapter map.
