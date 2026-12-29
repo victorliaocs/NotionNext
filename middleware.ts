@@ -97,5 +97,15 @@ export default function middleware(req: NextRequest, ev: NextFetchEvent) {
   if (pathname === '/article/golodquestionsentrance' || pathname === '/article/golodquestionsentrance/') {
     return NextResponse.redirect('https://quiz.math1234567.com/', 307)
   }
+  // Direct article entry links for the other Math1234567 teaching tools.
+  if (pathname === '/article/snapmark' || pathname === '/article/snapmark/') {
+    return NextResponse.redirect('https://snapmark.math1234567.com/', 307)
+  }
+  if (pathname === '/article/twowayEn' || pathname === '/article/twowayEn/') {
+    return NextResponse.redirect('https://inandout.math1234567.com/', 307)
+  }
+  if (pathname === '/article/mathdictionaryentrance' || pathname === '/article/mathdictionaryentrance/') {
+    return NextResponse.redirect('https://dict.math1234567.com/', 307)
+  }
   return authMiddleware(req, ev)
 }
