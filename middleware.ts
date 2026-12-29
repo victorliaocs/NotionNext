@@ -1,5 +1,5 @@
 import { clerkMiddleware, createRouteMatcher } from '@clerk/nextjs/server'
-import { NextRequest, NextResponse } from 'next/server'
+import { NextFetchEvent, NextRequest, NextResponse } from 'next/server'
 import { checkStrIsNotionId, getLastPartOfUrl } from '@/lib/utils'
 import { idToUuid } from 'notion-utils'
 import BLOG from './blog.config'
@@ -91,4 +91,11 @@ const authMiddleware = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
     })
   : noAuthMiddleware
 
-export default authMiddleware
+export default function middleware(req: NextRequest, ev: NextFetchEvent) {
+  // Golden question bank entry: keep the article card but open MQBE directly.
+  const pathname = req.nextUrl.pathname
+  if (pathname === '/article/golodquestionsentrance' || pathname === '/article/golodquestionsentrance/') {
+    return NextResponse.redirect('https://quiz.math1234567.com/', 307)
+  }
+  return authMiddleware(req, ev)
+}
